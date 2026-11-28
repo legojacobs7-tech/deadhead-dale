@@ -1022,3 +1022,122 @@ Dale says, don't you goddamn dare.
 Saxophone.
 Six months later, the bill is double.
 Dale calls the cable company...
+
+## Batch 2026-11-28
+
+Shaped by LEARNINGS.md: Parade Balloon got 20 shares ("someone who'd 100% take the shortcut"), so every idea starts from a habit people rib a friend for (A, B, C, E everyday; B and D open on the road/on the job for the trucking-opener lesson). Weirdest swerve sits at ~35–40% of each script. Swear-heavy per Bill. Italic line = suggested caption share line (not voiced).
+
+### 2026-11-28-A — The Fitted Sheet (relatable, goose callback)
+_Share line: Send this to someone who just balls up the fitted sheet and shoves it in the closet._
+Dale tries to fold a fitted sheet.
+It has four corners, and every goddamn one of them is inside out.
+He tucks one corner in, and another one pops out like a little bastard.
+The sheet says, you're doing it wrong, Dale.
+Dale says, nobody asked you, you stretchy piece of shit.
+He watches a video. The lady folds it in four seconds and smiles like an asshole.
+Dale tries again and gets his whole head stuck in a corner.
+Inside the corner it's dark, and there's a guy named Phil who's been in there since 2004.
+Phil also tried to fold the sheet. Phil never got out.
+Phil has a little couch in there and a TV that only plays golf, which is some sad shit.
+Phil says the pillowcases run this place, and they're mean as hell.
+A pillowcase floats by and calls Dale fat. Accurate, but rude as fuck.
+Dale and Phil dig out through the elastic with a spoon.
+It takes nine days. Phil cries the whole goddamn time.
+They pop out in a laundromat in Tulsa.
+A goose is folding a fitted sheet perfectly. It doesn't even look up, the smug son of a bitch.
+Phil moves in with the goose. They seem happy, which pisses Dale right off.
+Dale goes home, balls the sheet up, and shoves it in the closet.
+The closet says, oh hell no, and spits it back out.
+Dale tries to fold a fitted sheet...
+
+### 2026-11-28-B — The Bathroom Key (trucking, Gary + raccoon barber callback)
+_Share line: Send this to someone who'd rather hold it for 200 miles than ask for the bathroom key._
+Dale pulls into a gas station outside Amarillo and asks for the bathroom key.
+The cashier hands him a key chained to a whole goddamn canoe.
+Dale drags the canoe across the parking lot like a dumbass.
+The bathroom door says, password.
+Dale says, I gotta piss. The door says, close enough.
+Inside, the bathroom is a ballroom, with a chandelier and a string quartet, and it still smells like shit.
+A swan in a tuxedo asks Dale to dance.
+Dale doesn't dance, but the swan is very persuasive, the feathery bastard.
+They win the dance contest. The trophy is a urinal cake.
+One of the judges is the raccoon who cut off Dale's ear. Dale is still pissed the fuck off about that.
+The canoe gets jealous of the swan and starts a fight, which is petty as hell for a canoe.
+Somebody knocks. It's Gary. He's been holding it since Oklahoma.
+Dale tells him the line's long, Gary. The line is a goddamn waltz.
+Gary dances with the canoe. They're actually pretty fucking good.
+Dale finally finds the toilet behind the string quartet. Out of order. Of course it is.
+He drags the canoe back to the counter.
+The cashier says, you gotta buy something to use the bathroom, asshole.
+Dale buys the canoe.
+Two hundred miles later, he has to piss again.
+Dale pulls into a gas station outside Amarillo and asks for the bathroom key...
+
+### 2026-11-28-C — Gift Wrap (relatable, holiday, Gary callback)
+_Share line: Send this to someone who wraps every present in a grocery bag and calls it done._
+Dale wraps a present for Gary.
+It's a bowling ball, the worst goddamn shape there is to wrap.
+The paper's two inches short. It's always two inches short.
+He can't find the end of the tape. He picks at it with his thumbnail for forty fucking minutes.
+The tape says, you'll never find my end, Dale.
+Dale says, I'll find your end, you sticky bitch.
+He spins the roll so hard he takes off like a helicopter and hovers over Lubbock.
+A hawk flies up next to him and asks if he's single.
+Dale says, I'm wrapping a present, mind your own damn business.
+He lands in a mall Santa's lap. Santa asks what he wants for Christmas.
+Dale says, the end of the tape, you bearded asshole.
+Santa doesn't have it. Dale always knew Santa was a fraud.
+Back home, the bowling ball has wrapped itself in a grocery bag and a sock.
+It looks like shit, but it's proud of itself.
+Dale is jealous of a bowling ball, which is a new goddamn low.
+On Christmas, Gary opens it and says, oh, a bowling ball.
+It's the same ball Gary gave Dale last year, the cheap son of a bitch.
+That ball has been going back and forth since 1998. It's tired as hell.
+Gary goes in the back to wrap it up for Dale.
+Next December, Dale wraps a present for Gary...
+
+### 2026-11-28-D — Co-Driver (trucking, very random, talking squirrel, Gary callback)
+_Share line: Send this to someone who eats all the road trip snacks before the first exit._
+Dale's new co-driver is a squirrel named Maurice.
+Maurice doesn't have a CDL, but he's got a goddamn attitude.
+He eats every snack in the cab before they leave the lot.
+Dale says, those were for Nebraska, you furry little asshole.
+Maurice says Nebraska isn't real, and takes the wheel.
+Maurice drives with his feet, and his feet don't reach shit.
+They go off the highway straight into a tree, and the tree is Maurice's mom.
+She's pissed the fuck off. Maurice never calls.
+She makes them stay for dinner. Dinner is one acorn, split forty ways.
+Maurice's uncle tells the same story about a Prius four goddamn times.
+When Dale tries to leave, the squirrels have buried the whole fucking truck for winter.
+Dale digs for three days and finds eleven trucks. None of them are his.
+One of them is Gary's. Gary's still in it, eating a sandwich. He says, don't tell my wife.
+Dale finds his truck under a Taco Bell, which explains a lot of shit.
+Maurice's mom calls Dale a bad influence. Dale is a goddamn delight.
+Back on the road, Maurice says he's hungry.
+There are no snacks. There are never any snacks with Maurice, the little bastard.
+Dale fires him at a truck stop in Iowa.
+The next morning, there's a knock on the cab door.
+Dale's new co-driver is a squirrel named Maurice...
+
+### 2026-11-28-E — Snooze (relatable, geese callback)
+_Share line: Send this to someone who hits snooze nine times and is still surprised it's morning._
+Dale's alarm goes off at 4 AM.
+He hits snooze like it owes him money.
+Nine minutes later, the alarm says, Dale, get your ass up.
+He hits snooze harder, and the alarm clock files a goddamn complaint.
+By the fourth snooze, the alarm is crying.
+By the sixth, it has a lawyer. The lawyer is a rooster in a cheap-ass suit.
+The rooster crows a subpoena right in Dale's face.
+Court is in the bathroom. The judge is the toilet, and the toilet hates Dale for shit he did in 2014.
+The jury is twelve geese, and they've already made up their goddamn minds.
+Dale's defense is that it was dark as shit.
+The geese find him guilty of nine minutes, nine times.
+His sentence is being awake. Forever.
+Dale says that's cruel and unusual, you feathered assholes.
+The rooster bills him eleven hundred dollars and a muffin.
+Dale pays in muffin. The rooster's pissed, but a muffin is a muffin.
+Then the sun comes up and says, Dale, it's 3 PM, what the fuck.
+He missed his load. The load left without him and it's doing fine.
+Dale buys a new alarm clock. It says, hi, I've heard about you, asshole.
+He sets it for 4 AM and sleeps like a baby.
+Dale's alarm goes off at 4 AM...
