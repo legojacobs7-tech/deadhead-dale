@@ -409,7 +409,7 @@ Two hundred miles later, he has to piss again.
 Dale pulls into a gas station outside Amarillo and asks for the bathroom key...
 
 ## 2026-11-28-C — Gift Wrap
-status: approved
+status: scheduled 2026-12-02 10:00 CT (episode 20)
 caption share line: Send this to someone who wraps every present in a grocery bag and calls it done.
 script:
 Dale wraps a present for Gary.
