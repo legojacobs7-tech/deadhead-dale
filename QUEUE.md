@@ -382,3 +382,53 @@ Dale says, don't you goddamn dare.
 Saxophone.
 Six months later, the bill is double.
 Dale calls the cable company...
+
+## 2026-11-28-B — The Bathroom Key
+status: approved
+caption share line: Send this to someone who'd rather hold it for 200 miles than ask for the bathroom key.
+script:
+Dale pulls into a gas station outside Amarillo and asks for the bathroom key.
+The cashier hands him a key chained to a whole goddamn canoe.
+Dale drags the canoe across the parking lot like a dumbass.
+The bathroom door says, password.
+Dale says, I gotta piss. The door says, close enough.
+Inside, the bathroom is a ballroom, with a chandelier and a string quartet, and it still smells like shit.
+A swan in a tuxedo asks Dale to dance.
+Dale doesn't dance, but the swan is very persuasive, the feathery bastard.
+They win the dance contest. The trophy is a urinal cake.
+One of the judges is the raccoon who cut off Dale's ear. Dale is still pissed the fuck off about that.
+The canoe gets jealous of the swan and starts a fight, which is petty as hell for a canoe.
+Somebody knocks. It's Gary. He's been holding it since Oklahoma.
+Dale tells him the line's long, Gary. The line is a goddamn waltz.
+Gary dances with the canoe. They're actually pretty fucking good.
+Dale finally finds the toilet behind the string quartet. Out of order. Of course it is.
+He drags the canoe back to the counter.
+The cashier says, you gotta buy something to use the bathroom, asshole.
+Dale buys the canoe.
+Two hundred miles later, he has to piss again.
+Dale pulls into a gas station outside Amarillo and asks for the bathroom key...
+
+## 2026-11-28-C — Gift Wrap
+status: approved
+caption share line: Send this to someone who wraps every present in a grocery bag and calls it done.
+script:
+Dale wraps a present for Gary.
+It's a bowling ball, the worst goddamn shape there is to wrap.
+The paper's two inches short. It's always two inches short.
+He can't find the end of the tape. He picks at it with his thumbnail for forty fucking minutes.
+The tape says, you'll never find my end, Dale.
+Dale says, I'll find your end, you sticky bitch.
+He spins the roll so hard he takes off like a helicopter and hovers over Lubbock.
+A hawk flies up next to him and asks if he's single.
+Dale says, I'm wrapping a present, mind your own damn business.
+He lands in a mall Santa's lap. Santa asks what he wants for Christmas.
+Dale says, the end of the tape, you bearded asshole.
+Santa doesn't have it. Dale always knew Santa was a fraud.
+Back home, the bowling ball has wrapped itself in a grocery bag and a sock.
+It looks like shit, but it's proud of itself.
+Dale is jealous of a bowling ball, which is a new goddamn low.
+On Christmas, Gary opens it and says, oh, a bowling ball.
+It's the same ball Gary gave Dale last year, the cheap son of a bitch.
+That ball has been going back and forth since 1998. It's tired as hell.
+Gary goes in the back to wrap it up for Dale.
+Next December, Dale wraps a present for Gary...
