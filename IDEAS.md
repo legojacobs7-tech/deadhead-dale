@@ -1141,3 +1141,116 @@ He missed his load. The load left without him and it's doing fine.
 Dale buys a new alarm clock. It says, hi, I've heard about you, asshole.
 He sets it for 4 AM and sleeps like a baby.
 Dale's alarm goes off at 4 AM...
+
+## Batch 2026-11-29
+
+Shaped by LEARNINGS.md: Register Four (one situation, ever-weirder customers) held 52% and got 24 shares, so A, B and C are errands gone wrong that escalate on one line of weirdos before the big swerve at ~40%. Experiment 4 (job/road opening vs at-home opening): A, B, C open on an errand or the road; D and E open at home. Absurd image by line 3, a swear in line 2, swear-heavy per Bill. Italic line = suggested caption share line (not voiced).
+
+### 2026-11-29-A — The DMV (errand, goose callback)
+_Share line: Send this to someone whose license photo looks like a mugshot._
+Dale goes to the DMV to renew his license.
+He takes a number. It's nine thousand and four, which is some bullshit.
+The guy at window one is a tortoise, and he's on his lunch break till March.
+Window two is a fern, and the fern doesn't give a shit either.
+Window three is just a hole that breathes, and nobody goes near that goddamn thing.
+Dale waits so long his license expires again, and then his birth certificate expires.
+Legally, Dale is now a rumor.
+They finally call his number. Behind the counter is the goose with the 2009 coupon, and it remembers him, the petty bitch.
+The goose says, look at the camera. The flash goes off and the photo comes out angrier than Dale.
+Photo Dale climbs out of the license and says, I'll take it from here, fatass.
+Photo Dale drives the truck, pays the bills and goes to Gary's birthday, and everybody likes him more, the flat little asshole.
+Gary says Photo Dale is a better listener. He's two-dimensional, Gary.
+Real Dale has to live in the license now, behind the laminate, and it's cold as shit in there.
+He bangs on the plastic. Nobody hears him.
+A cop pulls Photo Dale over, looks at the license and says, Jesus, this guy looks like a goddamn mugshot.
+Then the license goes through the wash in Dale's jeans.
+Dale comes out clean, warm and fully three-dimensional. Photo Dale is just a smear.
+The goose mails him a letter. It says, your license is expired, dumbass.
+Dale goes to the DMV to renew his license...
+
+### 2026-11-29-B — The Drive-Thru (trucking, horse callback)
+_Share line: Send this to someone who panics at the drive-thru speaker and orders whatever._
+Dale pulls his semi into a burger drive-thru outside Tulsa.
+The speaker says, welcome, and then it sneezes all over his goddamn windshield.
+The menu board is forty feet tall, and every burger on it has a face.
+Dale asks for a number three. The speaker says number three moved to Ohio, asshole.
+Fine, a number four. Number four is a live horse in a paper bag.
+The speaker asks if he wants to make it a large. The horse gets bigger. Dale says, what the fuck.
+Dale panics and orders a salad, and the whole restaurant gasps like he shot somebody.
+Then the speaker says, Dale, this is your fourth-grade teacher, Mrs. Hendricks, and you still owe me a book report.
+Dale says, Mrs. Hendricks, how the hell are you in a speaker?
+She says it's a long story, and the benefits are shit.
+Dale writes the book report on a napkin at window one. It's about a pig. He never read it.
+Mrs. Hendricks gives him a D-minus and a free pie, which is the nicest shit anybody's done for him all year.
+At window two, they hand him the horse in the bag. The bag is soaked. Dale is pissed the fuck off.
+The horse rides shotgun to Amarillo and controls the radio, the bossy son of a bitch.
+The only song it likes is the speaker sneezing.
+A cop pulls them over and orders a number three.
+The horse says number three moved to Ohio, dumbass.
+Dale is starving. All he's eaten is a pie and a D-minus.
+He sees a drive-thru outside Tulsa, and his whole body says, don't you fucking dare.
+Dale pulls his semi into a burger drive-thru outside Tulsa...
+
+### 2026-11-29-C — The Tree Lot (errand, holiday, Gary callback)
+_Share line: Send this to someone who drags the whole family to nine tree lots for the perfect tree._
+Dale goes to buy a Christmas tree.
+The guy running the lot is a pine tree, and he's selling his own goddamn cousins.
+Every tree has a little sign with its name and its dreams.
+Dale picks a tree named Darlene. Darlene says, over my dead body, fatso.
+The next tree is Steve. Steve is missing half his branches and calls Dale a cheap-ass.
+Steve's not wrong. Steve is nineteen bucks.
+A big fir tries to bribe Dale to leave him alone. It's three acorns and a used scratch-off, the cheap bastard.
+Then the trees unionize. Their lawyer is a woodpecker, and he bills by the peck, the greedy little shit.
+The woodpecker says his clients only go home with people who have a fireplace and no cats.
+Dale has a truck and a George Foreman grill. The trees say, hell no.
+Gary shows up with a fake tree he bought online, and it already loves him, the plastic bitch.
+It came with its own lights, and it's smug as hell about it.
+The real trees riot. Pinecones everywhere. A wreath goes through the hot cocoa stand.
+Dale hides inside Steve. It's sticky as shit in there.
+Steve says he's been passed over six Christmases in a row.
+Dale buys Steve. Steve says, I still think you're a dumbass, but okay.
+Steve gets home, sees the George Foreman grill and calls a cab.
+By morning, Steve is gone. He took the star, the lights and Dale's good goddamn boots.
+Dale goes to buy a Christmas tree...
+
+### 2026-11-29-D — The Thermostat (at home, objects with lives)
+_Share line: Send this to someone who guards the thermostat like it's the nuclear codes._
+Dale turns the thermostat up one degree.
+The thermostat slaps his hand and says, touch me again and I'll fucking freeze you.
+The thermostat has a tiny mustache and a tiny badge.
+It's been guarding this house since 1979, and it has never lost a goddamn battle.
+Dale puts on four sweaters and a ski mask. The thermostat says, nice try, dumbass, and drops it to fifty.
+Dale's breath freezes in mid-air, falls on the floor and shatters like a dish.
+The furnace in the basement whispers, Dale, I'm on your side, but I'm scared shitless of that guy.
+Then a penguin knocks on the door. He heard about the house, and he wants the two-bedroom.
+The penguin moves in with his whole family, forty of them, and they all pay rent, which is more than Gary ever did, the bum.
+The thermostat loves the penguins. It gives them their own little remote, the kiss-ass.
+Dale moves into the oven with a blanket. The oven says, this is weird as hell, man.
+The penguins throw a party. A walrus DJs, and the walrus is an asshole to everybody.
+The house gets on the news as the newest neighborhood in Antarctica.
+Scientists come to study Dale's blubber. They say it's goddamn impressive.
+The electric bill comes. It's six dollars. Dale has never been so happy in his damn life.
+Then summer hits. The penguins go home, and the thermostat cries for a week.
+Dale hugs the thermostat. The thermostat says, don't make this weird, you sweaty bitch.
+Dale turns the thermostat up one degree...
+
+### 2026-11-29-E — The Remote (at home, goose + Gary callback)
+_Share line: Send this to someone who'd sit through three hours of infomercials before getting up to change the channel._
+Dale can't find the TV remote.
+He checks the couch cushions, and the couch bites his goddamn hand.
+Down in the cushions, there's a whole little town built out of lost pocket change.
+The mayor is a single cheese puff, and he's a real asshole about parking.
+The remote is sitting in a tiny bar, getting drunk with a bunch of loose batteries.
+Dale says, come on, we're going home. The remote says, make me, fatass.
+The remote says Dale only ever uses it for fishing shows, and it's sick of that shit.
+Then the TV turns itself on, all by itself, and starts watching Dale.
+The TV says Dale is the worst show it's ever seen, and he's canceled.
+Dale gets replaced on his own couch by a goose. The goose gets better ratings, the feathery bitch.
+Gary comes over, sits right on the goose and doesn't notice for an hour.
+The cheese puff mayor declares war on Gary's ass.
+The whole cushion town evacuates into the recliner, and the recliner charges them rent, the greedy son of a bitch.
+Dale gets up and changes the channel by hand, like a goddamn caveman.
+It's the fishing show. The fish looks right at Dale and says, get a life, man.
+At 3 AM, the remote stumbles home smelling like batteries and climbs back into the cushions.
+In the morning, Dale's on the couch with cold coffee, pissed as hell.
+Dale can't find the TV remote...
