@@ -384,7 +384,7 @@ Six months later, the bill is double.
 Dale calls the cable company...
 
 ## 2026-11-28-B — The Bathroom Key
-status: approved
+status: scheduled 2026-12-01 18:00 CT (episode 19)
 caption share line: Send this to someone who'd rather hold it for 200 miles than ask for the bathroom key.
 script:
 Dale pulls into a gas station outside Amarillo and asks for the bathroom key.
