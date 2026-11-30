@@ -1254,3 +1254,121 @@ It's the fishing show. The fish looks right at Dale and says, get a life, man.
 At 3 AM, the remote stumbles home smelling like batteries and climbs back into the cushions.
 In the morning, Dale's on the couch with cold coffee, pissed as hell.
 Dale can't find the TV remote...
+
+## Batch 2026-11-30
+
+Shaped by LEARNINGS.md: shares come from everyday outings (Register Four, Parade Balloon, League Night) and staying in one place held best (League Night 65%), so A–D are outings that stay put, swerve ~40% in and come back. Experiment 4: A–D open out somewhere, E opens at home. Freshness (Bill, 11-30): no geese, no horse, Gary only in B, no cops/courts/rent, one "since 19xx" (C), new towns, new shapes (A: "one or two?" choices, B: a tour, C: plate by plate, D: a chase, E: tracking updates). Endings lead into line 1, never repeat it. Italic line = suggested caption share line (not voiced).
+
+### 2026-11-30-A — The Eye Exam (errand, owl optometrist)
+_Share line: Send this to someone who panics and just says "one" every time at the eye doctor._
+Dale goes in for an eye exam, because he read a stop sign as "snacks."
+The eye chart starts with one giant E, and the E is staring right back at him like it wants to fucking fight.
+The eye doctor is a barn owl in a lab coat, and he hasn't blinked once, the creepy bastard.
+The owl swings the big goggle machine onto Dale's face. It smells like somebody else's damn forehead.
+Better one, or better two?
+Lens one is blurry as shit. Lens two shows Dale's truck, and it's cheating on him with a Honda.
+Better two, or better three?
+Lens three shows the inside of Dale's head. It's one hamster on a wheel, and the hamster's on his smoke break, the lazy little shit.
+Lens four, Dale can see sounds. The owl's voice is beige, and it's boring as hell.
+Lens five shows Dale at ninety-eight years old, still sitting in this goddamn chair.
+Old Dale leans in and whispers, just say one, you idiot, and we can go home.
+Dale says two. Old Dale flips him off with a shaky hand.
+The owl says, great, now read the bottom line.
+Dale reads it out loud: D, A, L, E, I, S, A, D, I, C, K.
+He gets every letter right. The owl says, perfect vision, and also, the chart's not wrong.
+The owl puts drops in his eyes, and Dale's pupils get so big he can see Wi-Fi.
+The neighbor's Wi-Fi password is "dalesucks," which is getting real fucking personal.
+Dale walks out in glasses so thick they have their own weather.
+He drives home, and for the first time in years, he can read every goddamn sign.
+Except the stop sign. It still says snacks, the lying bitch.
+Dale squints at it for an hour, sighs, and calls the owl to book another eye exam.
+
+### 2026-11-30-B — Karaoke Night (night out, Gary callback)
+_Share line: Tag the friend who grabs the karaoke mic and won't give it back._
+Dale goes to karaoke night at a dive bar in Duluth.
+He grabs the microphone, and it's shaking. It whispers, please don't pick a goddamn country song.
+The lyrics screen isn't a screen. It's a sweaty little man in a box holding up cue cards, and he's already drunk as hell.
+Dale picks a power ballad. His first note sets off the fire alarm, and the sprinklers come on, which is some bullshit.
+The cue card guy holds up a card that just says, sing about your feelings, dipshit.
+So Dale does. He sings about his truck, his bad back, and a waffle he dropped in 2004.
+The whole bar goes quiet. A biker in the front row is crying into his hot wings, the big soft bastard.
+Then Gary takes the mic and sings worse than a car alarm in a hailstorm, the tone-deaf shithead.
+The disco ball lowers itself from the ceiling and says it's been watching Dale, and it wants to be his manager.
+The disco ball books him a world tour: three bars, a funeral, and a kid's birthday party in Fargo.
+The kids boo him. One of them throws a juice box, and it fucking hurts.
+Then Dale's voice gets famous on its own and leaves him. It moves to Nashville, the ungrateful bitch.
+Now when Dale opens his mouth, only a dial-up modem noise comes out, and it's ugly as fuck.
+The disco ball drops him on the spot and spins away, the glittery prick.
+Dale hitchhikes back to Duluth on a snowplow, cold as shit and voiceless.
+The microphone is still waiting by the stage. It says, I missed you, big man.
+His voice is at the bar too, broke as hell, asking for a ride home.
+Dale sings one more time. It's still terrible. The bar gives him a standing ovation, because they're all shit-faced.
+Gary is asleep inside the speaker, snoring in perfect key, the asshole.
+All week Dale practices in the truck, and come Thursday, he irons his good flannel.
+
+### 2026-11-30-C — The Buffet (outing, plate by plate)
+_Share line: Send this to someone who goes back for a fifth plate and calls it "just a taste."_
+Dale walks into an all-you-can-eat buffet in Shreveport with an empty stomach and bad intentions.
+The sneeze guard takes one look at his belly and says, oh, hell no.
+The crab legs are running laps around the steam table like they've got somewhere to fucking be.
+Plate one: Dale tackles six crab legs and a dinner roll that bites him back, the crusty little bitch.
+Plate two: the mac and cheese has a skin so thick Dale has to knock. A voice inside says, we're closed, asshole.
+Plate three: the Jell-O wobbles in Morse code. It says, help, I've been out here since 1987.
+The carving station guy is a carving knife in a paper hat, and he's twitchy as shit.
+Plate four: Dale reaches for the last egg roll, and the soft-serve machine sucks him in headfirst.
+Inside the soft-serve machine is a frozen kingdom, and the king is one rainbow sprinkle with a huge goddamn ego.
+The sprinkle knights him Sir Fatass of the Chocolate Swirl.
+Dale rides out of the nozzle on a waffle cone in a perfect swirl, cold as hell and proud of it.
+Plate five: a guy in a visor elbows Dale for the last shrimp. He's built like a fridge and twice as damn mean.
+They fight. The shrimp picks the visor guy. Dale's heart breaks in half, and so does his plate.
+Plate six: Dale eats the plate.
+The manager says that's against the rules. Dale points at the sign: all you can eat. The manager says, well, shit.
+Dale eats the sign.
+They roll him out to the parking lot like a goddamn bowling ball.
+He lies there for four hours, staring at the clouds. Every cloud looks like a dinner roll.
+Then his stomach growls, and the buffet doors slide open on their own, like they fucking knew.
+
+### 2026-11-30-D — The Toll Booth (trucking, chase)
+_Share line: Send this to someone who still pays the toll in quarters._
+Dale rolls his semi up to a toll booth outside Albuquerque.
+The sign says the toll is four bucks. The booth says, for you, fatass, it's nine.
+The attendant is a rotten jack-o'-lantern left over from Halloween, and he's smug as hell about it.
+Dale pays in quarters. The pumpkin counts every single one, real slow, the petty bastard.
+Halfway through, he loses count and starts the fuck over.
+Dale offers him a beef jerky. The pumpkin says, now we're talking, and raises it to twelve.
+Then the toll booth stands up on two big chicken legs and walks off into the desert.
+The pumpkin is still inside, yelling, you didn't pay, you cheap shit.
+Dale chases the booth down the shoulder for two goddamn miles in his flip-flops.
+The booth climbs a mesa and sits up there like a cat on a fridge, being a real dick about it.
+A tumbleweed rolls up. It's been trying to get through that booth for eleven years, and it hates that pumpkin's guts.
+Dale climbs the mesa with the tumbleweed on his back, and it scratches like a bitch.
+At the top, the toll booth is crying. It says nobody ever says hi. They just throw quarters at its face.
+Dale says hi. The booth says, that's all I fucking wanted.
+The booth walks him back down, and the pumpkin is furious, the moldy jackass.
+The gate goes up for free. The pumpkin collapses into pie filling out of pure spite.
+Dale drives through honking, with the tumbleweed riding on the hood, screaming with joy.
+Fifty miles later, the tumbleweed blows off to Vegas without saying goodbye, the drifting asshole.
+Up ahead there's another toll booth, and a fresh pumpkin is climbing into the window, grinning like a goddamn shark.
+
+### 2026-11-30-E — The Package (at home, screw callback)
+_Share line: Send this to someone who refreshes the tracking page every five minutes._
+Dale's phone dings. Your package is out for delivery.
+He ordered one screw. One. He's been waiting nine goddamn days.
+The little truck on the tracking map is swerving all over the place, drunk as shit.
+Dale sits at the front window in his robe, staring at the street like a creepy-ass cat.
+Update: your package is at the beach. Someone rubbed sunscreen on it.
+Update: your package got a tattoo. It says Mom, and the package doesn't even have a fucking mom.
+Update: your package is in Pensacola and has met someone.
+The mailbox at the end of the driveway says it's sick of this shit, rips itself out of the ground and hops off to find the package.
+Now Dale has no mailbox, and the bills come anyway, straight through the goddamn window.
+Update: your package and your mailbox got married on a pier. Dale wasn't invited, which is some bullshit.
+Update: delivery attempted, nobody home. Dale was home. He was home the whole damn time, staring at the door.
+There's a sticky note on the door anyway. It says, sorry we missed you, dumbass.
+Dale sees the van and chases it down the street in his robe and one slipper.
+The driver is just a pair of pants with nobody in them, and they run like hell.
+Update: package delivered. It's on the roof.
+Dale climbs up there. The box is the size of a goddamn fridge.
+Inside are four thousand packing peanuts with tiny suitcases, and one screw with a tan.
+The screw says, sorry, I had a hell of a week.
+Dale uses the screw to fix the shelf. The shelf collapses anyway, the cheap piece of shit.
+So Dale orders one more screw, puts the phone down, and stares at it until it dings.
