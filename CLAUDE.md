@@ -5,10 +5,12 @@ Instagram: @deadhead.dale, TikTok: @deadhead_dale, YouTube channel UCo6C8Hw84NQG
 ## Format
 - Deadpan absurd comedy, low-poly 3D, like @semigenius. Star: Dale (trucker, red DALE cap, mustache, plaid, belly).
 - Mix trucking stories and totally random ones (Bill loves the geese / hardware-store episode). Lots of swearing is wanted (fuck, goddamn, shit, bitch, asshole).
-- Script: 15–25 short sentences, escalating absurdity, last line loops into the first line.
+- Script: 15–25 short sentences, escalating absurdity, last line leads into the first line (see Endings).
 - Swearing (Bill, 2026-11-24): more swears per script, but each must fit naturally where it sits (insults aimed at someone, "for shit", "pissed the fuck off") — never tacked on.
 - Swearing (Bill, 2026-11-26, on the Parade Balloon draft): "add more swear words, as always you got to do better" — the first drafts are still too clean. Aim for a swear in most lines (ep14 had 14 in 22 lines), still placed naturally.
 - Randomness (Bill, 2026-11-24): scripts must be MUCH more random — non-sequitur jumps (talking animals, objects with lives, surreal swerves), not a linear cause-and-effect plot. Aim 35–50 s after processing.
+- Freshness (Bill, 2026-11-30): "you kinda lean towards some of the same few things... we don't want them to get stale." Before writing, skim the last ~10 scripts in IDEAS.md/EPISODES.md and don't reuse their beats. Per batch of 5: Gary in at most 1 script, geese in at most 1, the horse retired for now; cops/courts/lawyers/unions/"charges rent" at most 1; the "been in there since 19xx" gag at most once; vary towns (not Tulsa/Amarillo/Ohio/Kansas every time); vary the insults (not "the ___ son of a bitch" / "pissed the fuck off" in every script); and vary the shape (not always "object talks back -> someone moves in -> Dale ends up somewhere else").
+- Endings (Bill, 2026-11-30): the loop must be a transition, not a repeat. Never end by restating line 1. The last line sets up line 1, so when the video restarts the first line plays as the natural next beat (Thermostat: "...his hand starts creeping toward the dial." -> "Dale turns the thermostat up one degree.").
 - Voice: ElevenLabs "Monotone Mike" voice_id aWSwMfJOK8iYZivczje6, model eleven_v4, prompt starts "[deadpan, flat, matter-of-fact]", 1 take.
 - Caption: hook line + share prompt ("Tag/Send this to someone who...") + ~10 hashtags incl #deadheaddale. Mark isAiGenerated true.
 

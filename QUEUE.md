@@ -455,8 +455,7 @@ The only song it likes is the speaker sneezing.
 A cop pulls them over and orders a number three.
 The horse says number three moved to Ohio, dumbass.
 Dale is starving. All he's eaten is a pie and a D-minus.
-He sees a drive-thru outside Tulsa, and his whole body says, don't you fucking dare.
-Dale pulls his semi into a burger drive-thru outside Tulsa...
+The horse says it knows a place that's open all night, best goddamn burgers in Oklahoma.
 
 ## 2026-11-29-D — The Thermostat
 status: approved
@@ -479,4 +478,4 @@ Scientists come to study Dale's blubber. They say it's goddamn impressive.
 The electric bill comes. It's six dollars. Dale has never been so happy in his damn life.
 Then summer hits. The penguins go home, and the thermostat cries for a week.
 Dale hugs the thermostat. The thermostat says, don't make this weird, you sweaty bitch.
-Dale turns the thermostat up one degree...
+Then it's November again, Dale's freezing his ass off, and his hand starts creeping toward the dial.
