@@ -434,7 +434,7 @@ Gary goes in the back to wrap it up for Dale.
 Next December, Dale wraps a present for Gary...
 
 ## 2026-11-29-B — The Drive-Thru
-status: approved
+status: scheduled 2026-12-02 18:00 CT (episode 21)
 caption share line: Send this to someone who panics at the drive-thru speaker and orders whatever.
 script:
 Dale pulls his semi into a burger drive-thru outside Tulsa.
