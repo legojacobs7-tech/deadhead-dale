@@ -458,7 +458,7 @@ Dale is starving. All he's eaten is a pie and a D-minus.
 The horse says it knows a place that's open all night, best goddamn burgers in Oklahoma.
 
 ## 2026-11-29-D — The Thermostat
-status: approved
+status: scheduled 2026-12-03 10:00 CT (episode 22)
 caption share line: Send this to someone who guards the thermostat like it's the nuclear codes.
 script:
 Dale turns the thermostat up one degree.
