@@ -432,3 +432,51 @@ It's the same ball Gary gave Dale last year, the cheap son of a bitch.
 That ball has been going back and forth since 1998. It's tired as hell.
 Gary goes in the back to wrap it up for Dale.
 Next December, Dale wraps a present for Gary...
+
+## 2026-11-29-B — The Drive-Thru
+status: approved
+caption share line: Send this to someone who panics at the drive-thru speaker and orders whatever.
+script:
+Dale pulls his semi into a burger drive-thru outside Tulsa.
+The speaker says, welcome, and then it sneezes all over his goddamn windshield.
+The menu board is forty feet tall, and every burger on it has a face.
+Dale asks for a number three. The speaker says number three moved to Ohio, asshole.
+Fine, a number four. Number four is a live horse in a paper bag.
+The speaker asks if he wants to make it a large. The horse gets bigger. Dale says, what the fuck.
+Dale panics and orders a salad, and the whole restaurant gasps like he shot somebody.
+Then the speaker says, Dale, this is your fourth-grade teacher, Mrs. Hendricks, and you still owe me a book report.
+Dale says, Mrs. Hendricks, how the hell are you in a speaker?
+She says it's a long story, and the benefits are shit.
+Dale writes the book report on a napkin at window one. It's about a pig. He never read it.
+Mrs. Hendricks gives him a D-minus and a free pie, which is the nicest shit anybody's done for him all year.
+At window two, they hand him the horse in the bag. The bag is soaked. Dale is pissed the fuck off.
+The horse rides shotgun to Amarillo and controls the radio, the bossy son of a bitch.
+The only song it likes is the speaker sneezing.
+A cop pulls them over and orders a number three.
+The horse says number three moved to Ohio, dumbass.
+Dale is starving. All he's eaten is a pie and a D-minus.
+He sees a drive-thru outside Tulsa, and his whole body says, don't you fucking dare.
+Dale pulls his semi into a burger drive-thru outside Tulsa...
+
+## 2026-11-29-D — The Thermostat
+status: approved
+caption share line: Send this to someone who guards the thermostat like it's the nuclear codes.
+script:
+Dale turns the thermostat up one degree.
+The thermostat slaps his hand and says, touch me again and I'll fucking freeze you.
+The thermostat has a tiny mustache and a tiny badge.
+It's been guarding this house since 1979, and it has never lost a goddamn battle.
+Dale puts on four sweaters and a ski mask. The thermostat says, nice try, dumbass, and drops it to fifty.
+Dale's breath freezes in mid-air, falls on the floor and shatters like a dish.
+The furnace in the basement whispers, Dale, I'm on your side, but I'm scared shitless of that guy.
+Then a penguin knocks on the door. He heard about the house, and he wants the two-bedroom.
+The penguin moves in with his whole family, forty of them, and they all pay rent, which is more than Gary ever did, the bum.
+The thermostat loves the penguins. It gives them their own little remote, the kiss-ass.
+Dale moves into the oven with a blanket. The oven says, this is weird as hell, man.
+The penguins throw a party. A walrus DJs, and the walrus is an asshole to everybody.
+The house gets on the news as the newest neighborhood in Antarctica.
+Scientists come to study Dale's blubber. They say it's goddamn impressive.
+The electric bill comes. It's six dollars. Dale has never been so happy in his damn life.
+Then summer hits. The penguins go home, and the thermostat cries for a week.
+Dale hugs the thermostat. The thermostat says, don't make this weird, you sweaty bitch.
+Dale turns the thermostat up one degree...
