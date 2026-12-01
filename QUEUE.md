@@ -479,3 +479,52 @@ The electric bill comes. It's six dollars. Dale has never been so happy in his d
 Then summer hits. The penguins go home, and the thermostat cries for a week.
 Dale hugs the thermostat. The thermostat says, don't make this weird, you sweaty bitch.
 Then it's November again, Dale's freezing his ass off, and his hand starts creeping toward the dial.
+
+## 2026-11-30-B — Karaoke Night
+status: approved
+caption share line: Tag the friend who grabs the karaoke mic and won't give it back.
+script:
+Dale goes to karaoke night at a dive bar in Duluth.
+He grabs the microphone, and it's shaking. It whispers, please don't pick a goddamn country song.
+The lyrics screen isn't a screen. It's a sweaty little man in a box holding up cue cards, and he's already drunk as hell.
+Dale picks a power ballad. His first note sets off the fire alarm, and the sprinklers come on, which is some bullshit.
+The cue card guy holds up a card that just says, sing about your feelings, dipshit.
+So Dale does. He sings about his truck, his bad back, and a waffle he dropped in 2004.
+The whole bar goes quiet. A biker in the front row is crying into his hot wings, the big soft bastard.
+Then Gary takes the mic and sings worse than a car alarm in a hailstorm, the tone-deaf shithead.
+The disco ball lowers itself from the ceiling and says it's been watching Dale, and it wants to be his manager.
+The disco ball books him a world tour: three bars, a funeral, and a kid's birthday party in Fargo.
+The kids boo him. One of them throws a juice box, and it fucking hurts.
+Then Dale's voice gets famous on its own and leaves him. It moves to Nashville, the ungrateful bitch.
+Now when Dale opens his mouth, only a dial-up modem noise comes out, and it's ugly as fuck.
+The disco ball drops him on the spot and spins away, the glittery prick.
+Dale hitchhikes back to Duluth on a snowplow, cold as shit and voiceless.
+The microphone is still waiting by the stage. It says, I missed you, big man.
+His voice is at the bar too, broke as hell, asking for a ride home.
+Dale sings one more time. It's still terrible. The bar gives him a standing ovation, because they're all shit-faced.
+Gary is asleep inside the speaker, snoring in perfect key, the asshole.
+All week Dale practices in the truck, and come Thursday, he irons his good flannel.
+
+## 2026-11-30-C — The Buffet
+status: approved
+caption share line: Send this to someone who goes back for a fifth plate and calls it "just a taste."
+script:
+Dale walks into an all-you-can-eat buffet in Shreveport with an empty stomach and bad intentions.
+The sneeze guard takes one look at his belly and says, oh, hell no.
+The crab legs are running laps around the steam table like they've got somewhere to fucking be.
+Plate one: Dale tackles six crab legs and a dinner roll that bites him back, the crusty little bitch.
+Plate two: the mac and cheese has a skin so thick Dale has to knock. A voice inside says, we're closed, asshole.
+Plate three: the Jell-O wobbles in Morse code. It says, help, I've been out here since 1987.
+The carving station guy is a carving knife in a paper hat, and he's twitchy as shit.
+Plate four: Dale reaches for the last egg roll, and the soft-serve machine sucks him in headfirst.
+Inside the soft-serve machine is a frozen kingdom, and the king is one rainbow sprinkle with a huge goddamn ego.
+The sprinkle knights him Sir Fatass of the Chocolate Swirl.
+Dale rides out of the nozzle on a waffle cone in a perfect swirl, cold as hell and proud of it.
+Plate five: a guy in a visor elbows Dale for the last shrimp. He's built like a fridge and twice as damn mean.
+They fight. The shrimp picks the visor guy. Dale's heart breaks in half, and so does his plate.
+Plate six: Dale eats the plate.
+The manager says that's against the rules. Dale points at the sign: all you can eat. The manager says, well, shit.
+Dale eats the sign.
+They roll him out to the parking lot like a goddamn bowling ball.
+He lies there for four hours, staring at the clouds. Every cloud looks like a dinner roll.
+Then his stomach growls, and the buffet doors slide open on their own, like they fucking knew.
