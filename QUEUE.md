@@ -481,7 +481,7 @@ Dale hugs the thermostat. The thermostat says, don't make this weird, you sweaty
 Then it's November again, Dale's freezing his ass off, and his hand starts creeping toward the dial.
 
 ## 2026-11-30-B — Karaoke Night
-status: approved
+status: scheduled 2026-12-03 18:00 CT (episode 23)
 caption share line: Tag the friend who grabs the karaoke mic and won't give it back.
 script:
 Dale goes to karaoke night at a dive bar in Duluth.
