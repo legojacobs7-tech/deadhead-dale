@@ -1372,3 +1372,122 @@ Inside are four thousand packing peanuts with tiny suitcases, and one screw with
 The screw says, sorry, I had a hell of a week.
 Dale uses the screw to fix the shelf. The shelf collapses anyway, the cheap piece of shit.
 So Dale orders one more screw, puts the phone down, and stares at it until it dings.
+
+## Batch 2026-12-01
+
+Shaped by LEARNINGS.md: shares come from outings the viewer has done themselves (Register Four 26, Parade Balloon 23, League Night 19) and one setting holds best (League Night 64%), so A, B, C and E are everyday outings (laundromat, deli counter, helping a buddy move, the gym) that stay in one place and swerve ~40% in; Weather Man showed unusual jobs don't share, so none here. Experiment 4: A/B/C/E open on an outing, D opens at home; B tries the "relatable feeling" line 1 (Tuesday's 76.7% hook). Freshness (Bill, 11-30): Gary only in C, a goose only in B, no horse, no cops/courts/rent, one "since 19xx" (A), towns Boise / Little Rock / Des Moines, new shapes (A: washer countdown, B: "now serving" numbers, C: stair landings, D: standoff with a spider, E: reps with a trainer). Endings lead into line 1, never repeat it. Italic line = suggested caption share line (not voiced).
+
+### 2026-12-01-A — The Laundromat (errand, countdown)
+_Share line: Send this to someone who sits and watches their laundry spin like it's a TV show._
+Dale hauls three garbage bags of dirty-ass laundry into a laundromat in Boise.
+He crams it all into washer number nine. The display says: forty-one minutes.
+Washer nine burps, and a voice inside goes, Jesus Christ, what the hell did you do in these jeans?
+Thirty-eight minutes. The change machine eats Dale's five-dollar bill and spits out one quarter and a dirty look.
+Thirty-one minutes. The folding table is folding somebody else's underwear all by itself, snotty as shit about it.
+The lady at the next machine is washing one single sock, and she's been sitting there since 1994, waiting on that damn thing.
+Twenty-six minutes. Dale's good flannel presses its face to the glass and mouths, help me, you dumbass.
+Twenty minutes. Dale opens dryer six to check for coins, and there's a staircase going down inside it, which is some weird shit.
+He goes down. At the bottom is a tiny casino, and every table is a spinning dryer.
+The dealer is a ball of lint named Ronnie, crusty, gray, and rude as hell.
+Ronnie deals blackjack with old receipts. Dale bets his one quarter.
+Dale wins. He wins again. He wins three hundred loose socks, two wedding rings and a gum wrapper, and Ronnie's getting real fucking twitchy.
+Ronnie says he's counting cards. Dale can't even count to twenty without taking his goddamn boots off.
+Security is two dryer sheets in sunglasses, and they throw Dale out through the lint trap, ass-first.
+Twelve minutes. Dale's back on the laundromat floor, smelling like Spring Meadow, and nobody even noticed he was gone.
+He gives one of his three hundred socks to the single-sock lady. It's not hers. She takes it anyway and cries like hell.
+Five minutes. The change machine coughs up his five bucks, all in pennies, the passive-aggressive prick.
+Zero minutes. Dale opens washer nine. Everything he owns has shrunk to doll size, including his good goddamn boxers.
+His flannel fits a hamster now, and the hamster in the corner already has it on, strutting around like a little shit.
+Dale drives home with all his clothes in one sandwich bag, and his washer takes one look at him, spits out a bolt and quits for good, the useless bastard.
+
+### 2026-12-01-B — Take a Number (store run, deli counter, goose callback)
+_Share line: Send this to someone who orders deli meat "thin... no, thinner."_
+Dale hates taking a number.
+He pulls one at the deli counter in Little Rock. It's ninety-two. They're on four, for fuck's sake.
+The ticket in his hand starts sweating and says, buddy, we're gonna be here a goddamn while.
+Now serving five. A goose orders a pound of honey ham, sliced thin, no, thinner, no, thinner, the picky bitch.
+The guy behind the slicer is just a mustache with no face, and he's slicing so thin you can read the newspaper through the ham.
+Now serving nineteen. A man orders one olive and asks to sample it first, the cheap jackass.
+Dale's ticket grows a little gray beard. It says it used to have dreams, damn it.
+Now serving thirty-one. The rotisserie chickens behind the glass do a slow, sad line dance, and it's honestly fucking beautiful.
+Dale leans over to look at the potato salad. The potato salad tells him to mind his own goddamn business.
+Now serving forty. The ticket machine has a baby. It's a tiny ticket machine, and it's already handing out numbers, the little shit.
+The line gets so long it snakes into the frozen aisle, and Dale ends up next to a bag of frozen peas who won't shut up about her ex, a can of creamed corn, the lumpy asshole.
+Dale's mustache goes gray. He has his whole retirement party right there in the freezer aisle, and nobody brings a cake, the cheapskate bastards.
+Now serving seventy. The peas get back together with the creamed corn. Dale is happy for them, and also sick as hell about it.
+Now serving ninety-one. The guy with ninety-one orders every single thing in the case, one slice at a time, each in its own bag, the motherfucker.
+Now serving ninety-two. Dale's knees pop like fireworks. The ticket screams, go, go, go, you big dumb son of a gun.
+The mustache says, what can I get you, hon? And Dale forgets what the hell he came for.
+The ticket whispers, half a pound of turkey, dumbass. You've been saying it for six hours.
+Dale orders half a pound of turkey. The mustache flips the sign. Sorry, sweetheart, we just ran the fuck out.
+The goose waddles past with the last of the turkey under its wing, honking like a smug little prick.
+Dale pulls a brand-new ticket from the machine, looks down, and it says six hundred and eight.
+
+### 2026-12-01-C — Pivot (helping a buddy move, Gary callback)
+_Share line: Tag the friend who only calls you when they're moving._
+Gary calls Dale for the first time in two years, and of course the bastard is moving.
+Fifth floor, no elevator, and the stairwell smells like old soup and bad decisions, holy shit.
+The couch is a big brown sectional, and it's breathing, and it does not want to fucking go.
+Gary yells, pivot! Dale pivots. The couch pivots the other way on purpose, the stubborn asshole.
+First landing: the couch wedges itself in sideways and lights a cigarette.
+Gary says, I said pivot, dipshit, holding one throw pillow, the same throw pillow he's held for twenty minutes.
+Second landing: a rooster in a bathrobe opens his door and says keep it the hell down, some of us work nights.
+Dale shoves the cushions, and the couch unfolds. It's a pullout, and there's a family of mice living inside it, watching a TV the size of a cracker.
+The mouse dad says, close the goddamn couch, we're in the middle of our show.
+Dale climbs in to reason with them, and the couch slams shut behind him.
+Inside the couch is a whole town: loose change for money, a Cheeto as tall as a tree, and a pen cap for a mayor, the crooked little shit.
+The pen cap makes Dale pay a quarter to leave. Dale pays in a Tic Tac. They take it, desperate as hell.
+Dale crawls out the far armrest, and now he's pinned on the third landing with the couch on his chest and the rooster filming it.
+A moving company shows up. It's two ants carrying a piano. They look at the couch, say, nope, and leave with the piano, the cocky pricks.
+Gary goes to get pizza. He's gone four hours. He comes back with one breadstick and no fucking explanation.
+Fourth landing. The couch sighs, stands up, and walks the last flight by itself, like it could've done that the whole damn time.
+Gary's front door. The couch doesn't fit. Not even close. Not even a goddamn little bit.
+Gary says, oh, I measured wrong, and eats the breadstick.
+So Dale and Gary carry the couch back down all five flights, and the mice wave at them out the armrest like assholes.
+Two years later, Dale's phone rings, and it's Gary.
+
+### 2026-12-01-D — The Spider (at home, standoff)
+_Share line: Send this to the person who makes you deal with every spider in the house._
+There's a spider in Dale's bathtub.
+It's not even big. It's just looking at him like it knows his goddamn PIN number.
+The spider's wearing a tiny shower cap and holding a tiny loofah, and it says, do you fucking mind?
+Dale backs out slowly and shuts the door calmly, like a grown man, by which I mean screaming.
+He comes back with a shoe. The spider has eight shoes, the show-off bastard.
+Dale tries the cup-and-paper trick. The spider just lifts the cup and walks out under it like a little turtle, the smartass.
+Out of the drain come its cousins: a centipede in a tracksuit and a silverfish who won't shut the hell up.
+They hang a bead curtain, and the centipede starts selling knockoff cologne out of the medicine cabinet, the shady prick.
+Dale hasn't showered in three days. He smells like a wet goddamn hamper, and the dog won't sit next to him.
+He goes in to negotiate. The spider's behind a desk made of a bar of soap, with a web shaped like a pie chart.
+The spider says Dale gets the bathroom Saturdays, two to two-fifteen, take it or leave it, fatass.
+Dale says hell no and goes down the drain after them.
+Down there is a whole city made of hair clogs, and the mayor is a wad of Dale's own back hair, and it's thrilled to see him, the clingy bastard.
+The back hair says the spider's been running this house for years, and Dale's just been visiting, dumbass.
+The back hair will help him take the bathroom back, but only if Dale stops shaving it, which, fair as shit.
+Dale climbs out the faucet with an army of hair, and the spider takes one look and faints into the soap dish.
+The centipede grabs his cologne and runs for the vent, all his feet slapping like a damn drumline.
+Dale finally showers. Hot water, all alone, beautiful as hell. He cries a little.
+The hair army moves into his ears. They swore they'd be quiet. They are not fucking quiet.
+Down in the drain, something with eight legs and a brand-new shower cap starts climbing back up.
+
+### 2026-12-01-E — Leg Day (the gym, reps with a trainer)
+_Share line: Tag the gym buddy who always skips leg day._
+Dale signs up at a gym in Des Moines, because his belt is now load-bearing.
+The front desk says his first session with a trainer is free, and smirks like she knows some shit.
+The trainer is a kettlebell named Brent, with a headset mic and a spray tan, and he's already yelling, let's fucking go!
+Brent says, ten pushups. Dale does one. Brent says, that's zero, big man.
+The treadmill next to him is doing ninety miles an hour, and nobody's on it, just a pair of shorts sweating like hell.
+Every mirror in the gym says Dale looks great, except the one by the squat rack, who says he looks like a melting snowman, the honest asshole.
+Brent puts him on the leg press. Dale's knees pop like microwave popcorn, the traitors.
+Brent says, ten more. Dale's legs stand up on their own and walk out without him, the disloyal bastards.
+Now Dale's just a torso with a towel and a two-year goddamn contract.
+He drags himself down the hall and finds his legs in the yoga room, doing downward dog, flexible as shit and happier than they've ever been.
+The yoga teacher is a calm old tortoise who says the legs can stay, but the rest of Dale breathes too damn loud.
+Dale crawls into the sauna to cry. Inside it's a whole desert, and a camel's selling bottled water for twelve bucks, the greedy dick.
+Dale buys four. He's broke as hell now, and he still has no legs.
+Brent finds him and says, you want your legs back, big man? Earn them. One sit-up.
+The sit-up takes forty-five minutes. The whole gym crowds around. The shorts stop running. The mean mirror holds its breath.
+Dale sits up, and everyone screams like it's the goddamn Super Bowl.
+His legs come jogging back from yoga, crying, and snap back on, saying they're sorry they ever left, the drama queens.
+Brent hands him a protein shake that tastes like chalk and wet dog, and it winks at him, which is some creepy shit.
+Dale goes home and sleeps nineteen hours. Everything hurts, even his eyebrows, even his goddamn mustache.
+He wakes up, eats two waffles out of pure spite, and his belt creaks like an old bridge about to give.
