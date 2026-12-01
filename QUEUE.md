@@ -506,7 +506,7 @@ Gary is asleep inside the speaker, snoring in perfect key, the asshole.
 All week Dale practices in the truck, and come Thursday, he irons his good flannel.
 
 ## 2026-11-30-C — The Buffet
-status: approved
+status: scheduled 2026-12-04 10:00 CT (episode 24)
 caption share line: Send this to someone who goes back for a fifth plate and calls it "just a taste."
 script:
 Dale walks into an all-you-can-eat buffet in Shreveport with an empty stomach and bad intentions.
