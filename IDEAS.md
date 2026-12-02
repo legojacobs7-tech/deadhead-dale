@@ -1551,7 +1551,7 @@ The moose gives it two hooves down and throws a Junior Mint at the back of Dale'
 Preview two hundred. Dale's soda has grown a mustache, and it's thicker than his, the show-off.
 The ushers plant corn in the aisle, grow it, pop it, and sell it back to him for nineteen bucks.
 The real movie finally starts. It's eleven seconds long and ends on a fucking cliffhanger.
-The credits roll for forty minutes, and every single name is Gary. Even the horse wrangler. Even the dog.
+The credits roll for forty minutes, and every single name is Gary. Even the stunt double. Even the dog.
 Dale limps out to the lot. It's spring, and a family of deer has moved into his truck and hung curtains, which is some bullshit.
 He storms back in to complain. The moose is behind the concession stand now, grinning like a damn crocodile.
 The moose leans over the popcorn machine and says, you're gonna want a snack for the sequel, big man.
