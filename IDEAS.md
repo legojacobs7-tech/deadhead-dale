@@ -1596,3 +1596,25 @@ She goes through that wall like a wet napkin, and the gift shop lands in the nex
 Rick screams like a teakettle, and every guy runs home. The shovel waves from her cab, smug as hell.
 Dale digs until midnight. The end of the driveway is flat, clear and fucking beautiful.
 He goes inside, pulls off one boot, and hears the plow coming back.
+
+### 2026-12-02-F — Return the Cart (Dale turns into an object; Bill asked for one, 12-02)
+_Share line: Tag someone who never puts their cart back in the corral._
+Dale leaves his shopping cart in the middle of the parking lot in Billings, because the corral is way the hell over there.
+The cart yells, really, fatass? It's thirty feet.
+Dale gets in his truck and blinks. Now he's the shopping cart, and the cart is behind the wheel wearing his red cap.
+The cart drives off honking, and it's a better driver than Dale ever was, the smug little prick.
+Dale has one wobbly front wheel, and it clicks like a goddamn metronome.
+There's a half-eaten rotisserie chicken in his kid seat. It's not his, and it won't stop fucking staring.
+The wind shoves him across the lot into a minivan, and the lady calls him a piece-of-shit cart.
+The corral is right there. Every cart inside glares at him like he's a damn disgrace.
+The old cart at the end has three wheels and a duct-taped handle. He says, kid, you don't walk in here. You get dragged in.
+Then a gust takes Dale across four lanes and down a hill for a mile, screaming and wobbling like hell.
+He lands in a ditch next to a feral cart from a store that closed in 1998. She's got moss, raccoons and zero fucking patience.
+She teaches him to ride the wind. They catch the draft off a passing semi and fly back up the hill, the best goddamn day of Dale's life.
+Back in the lot, a teenager in a vest is pushing a long snake of carts and hating his whole damn life.
+He slams Dale onto the end of the line, and the wobbly wheel finally shuts the hell up.
+Inside the corral it's warm and quiet. The three-wheeled cart nods and says, welcome home, dumbass.
+Then a lady rolls him into the store, and the self-checkout says, unexpected trucker in the bagging area, the snotty bitch.
+Out in the lot, Dale's truck pulls up. The cart rolls out in his cap, says, your turn, asshole, and parks itself neatly in the corral.
+Dale blinks, and he's Dale again, holding a bag of groceries next to an empty cart.
+He looks at the corral, way the hell over there, and gives the cart a little shove.
