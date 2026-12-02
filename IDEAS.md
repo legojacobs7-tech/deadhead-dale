@@ -1491,3 +1491,108 @@ His legs come jogging back from yoga, crying, and snap back on, saying they're s
 Brent hands him a protein shake that tastes like chalk and wet dog, and it winks at him, which is some creepy shit.
 Dale goes home and sleeps nineteen hours. Everything hurts, even his eyebrows, even his goddamn mustache.
 He wakes up, eats two waffles out of pure spite, and his belt creaks like an old bridge about to give.
+
+## Batch 2026-12-02
+
+Shaped by LEARNINGS.md: shares come from outings the viewer has done themselves (Register Four 26, Parade Balloon 23, League Night 21) and one setting holds best (League Night 64%), so A, C and D are everyday outings (the quick lube, the movies, the motel breakfast) that stay put and swerve ~45% in. Experiment 4 (outing vs at-home opening) is still running, so B and E open on a small annoyance at home (lesson 8: best hooks). Length rule (45–60 s, 60+ s loses viewers): 17–18 short lines each. Freshness (Bill, 11-30): no geese, no horse, Gary only in C, no cops/courts/rent (B's private eye is a dog), no "since 19xx", no hidden-world-inside-an-object swerve (used by Laundromat, Pivot, Spider, Buffet), new towns (Joplin, Wichita Falls/Lawton, Monaco), new shapes (A: upsell spiral, B: whodunit stakeout, C: endless previews, D: heist, E: rallying an army). Endings lead into line 1, never repeat it. Italic line = suggested caption share line (not voiced).
+
+### 2026-12-02-A — The Oil Change (errand, upsell spiral)
+_Share line: Send this to someone who always says yes to the cabin air filter._
+Dale pulls into a quick lube in Joplin for one plain-ass oil change.
+The mechanic rolls out from under the truck. He's a possum in coveralls, already shaking his damn head.
+He holds up the dipstick, and it's dripping gravy. Somebody's been dunking biscuits in Dale's engine.
+Dale says, just the oil. The possum says, sure, but your wiper blades are depressed as shit.
+The wiper blades nod. They haven't gotten out of bed in four goddamn years.
+Dale's a total pushover. Blinker fluid, yes. New muffler, hell yes. Truck nuts with a tiny mustache, fuck yes.
+By minute forty, the truck has a hot tub, a chandelier and a goddamn moat.
+Then the truck clears its throat and says, in a deep British voice, I've outgrown you, Dale.
+It rolls off the lift and leaves for Monaco, honking a little goodbye, the snooty bastard.
+Dale sits in the waiting room. The TV only plays golf, and the free coffee tastes like a tire fire.
+A postcard comes from Monaco. The truck's dating a yacht, way out of its fucking league.
+The possum brings the bill: eleven thousand dollars, plus thirty bucks for the oil change they never did.
+Dale pays in quarters and beef jerky. The possum plays dead so he doesn't have to count it, the lazy shit.
+Three weeks later, the truck comes crawling back up Main Street. The yacht dumped its ass.
+It's sunburned as hell, the hot tub's full of seaweed, and it pawned the chandelier.
+Dale hugs the grille. The truck sniffles and whispers, my oil light's on, bud.
+
+### 2026-12-02-B — Who Ate the Lasagna (at home, whodunit stakeout)
+_Share line: Send this to the roommate who swears they didn't eat your leftovers._
+Dale opens the fridge, and his leftover lasagna is gone.
+Dale lives alone. Somebody in this goddamn kitchen is a thief.
+He lines up the suspects on the counter: a mustard, a jar of pickles, and one egg sweating like hell.
+The mustard says he was in the door all night with the ketchup, and the ketchup's a lying bitch.
+The pickles won't talk without their brine, the shady green shitheads.
+The egg cracks under pressure. Literally. Dale feels like shit about it.
+On the floor, Dale finds one clue: a tiny cocktail fork, covered in sauce.
+He hires a private eye. It's a basset hound in a trench coat who calls everybody doll and drinks gravy straight from the damn boat.
+The hound sniffs the fork and says, doll, this is an inside job. Then he eats the butter, the sloppy mutt.
+They stake out the kitchen from a van in the driveway for three goddamn weeks.
+The hound bills four hundred bucks a day, plus bacon, plus the van, which was Dale's van, which is some bullshit.
+They play cards. The hound cheats. Dale cheats worse. It gets ugly as fuck.
+Night twenty-one, the fridge light clicks on, and the hound whispers, here we go, doll.
+The hound looks over. Dale's side of the van is empty. Dale is in the kitchen, in a robe, eyes shut, mumbling about ricotta.
+Sleepwalking Dale bakes a whole new lasagna and eats it with the tiny fork, pinky out, classy as hell.
+The hound says, well, shit. Case closed. He takes his bacon and the van and drives off, the smug furry jackass.
+Dale wakes up on the kitchen floor, starving, and reaches for the fridge door.
+
+### 2026-12-02-C — The Previews (night out, movie theater, Gary cameo)
+_Share line: Send this to someone who HAS to get there in time for the previews._
+Dale goes to the movies, and a small popcorn costs nineteen goddamn dollars.
+His seat is broken. It leans him all the way back like a fucking dentist chair.
+The guy behind him is a moose, and he's kicking Dale's seat with all four damn legs.
+The lights go down. The first preview is a drama about a sad fax machine, and it looks like shit.
+Preview two: a romantic comedy about two lawn mowers. Dale's crying already, goddamn it.
+Preview three: an action movie where every explosion is just Gary yelling boom, the lazy-ass hack.
+The moose takes a phone call at full volume and tells somebody named Linda to kiss his furry ass.
+Preview ninety is called DALE. It's about a fat trucker in a broken movie seat, and it's him, right now, live.
+Screen Dale waves. Dale waves back. Screen Dale flips him off, the smug prick.
+The whole theater boos. Somebody yells, this looks boring as hell. It's Dale's mom.
+The moose gives it two hooves down and throws a Junior Mint at the back of Dale's real head, the antlered asshole.
+Preview two hundred. Dale's soda has grown a mustache, and it's thicker than his, the show-off.
+The ushers plant corn in the aisle, grow it, pop it, and sell it back to him for nineteen bucks.
+The real movie finally starts. It's eleven seconds long and ends on a fucking cliffhanger.
+The credits roll for forty minutes, and every single name is Gary. Even the horse wrangler. Even the dog.
+Dale limps out to the lot. It's spring, and a family of deer has moved into his truck and hung curtains, which is some bullshit.
+He storms back in to complain. The moose is behind the concession stand now, grinning like a damn crocodile.
+The moose leans over the popcorn machine and says, you're gonna want a snack for the sequel, big man.
+
+### 2026-12-02-D — Continental Breakfast (motel, heist)
+_Share line: Tag the friend who leaves the hotel breakfast with muffins in every pocket._
+Dale wakes up at a motel in Wichita Falls, and the free breakfast closes in six goddamn minutes.
+He sprints down the hall in his boxers and one boot.
+The breakfast room is guarded by a seagull in a cardigan, and she does not give a single shit.
+The sign says one muffin per guest. Dale needs nineteen for the road, damn it.
+So he puts a crew together: a cinnamon roll who knows the vents, a carton of milk with nothing to lose, and a hard-boiled egg, cold as hell.
+The plan: the milk fakes going sour, and in the chaos, Dale loads up.
+The milk drops on the floor curdling like a pro, and the whole room screams like it's a fucking shark attack.
+Dale stuffs muffins in every pocket, in his boot, and in both cheeks like a fat goddamn chipmunk.
+Then the waffle iron hisses, I want in. It's sick of making waffles for assholes in pajamas.
+They wheel the waffle iron out the side door in a laundry cart.
+In the parking lot, the seagull is waiting with four hundred more seagulls, and they look pissed.
+The egg rolls across the lot screaming, and the whole flock chases him. Dale salutes, the brave little shit.
+The cinnamon roll grabs half the muffins and jumps in a minivan with a youth soccer team, the sticky-ass traitor.
+Dale drives off with the waffle iron riding shotgun, plugged into the cigarette lighter.
+It makes him one perfect waffle, then catches fire outside Lawton. Hell of a waffle, though.
+Dale eats a muffin out of his boot on the shoulder. It tastes like feet and freedom.
+That night he checks into another motel, sets his alarm for six, and sleeps right through it, the dumbass.
+
+### 2026-12-02-E — The End of the Driveway (at home, snow, rallying an army)
+_Share line: Send this to someone who just finished shoveling and heard the plow coming._
+Dale grabs his shovel and heads back out to the end of the driveway.
+It's the part the plow buries, packed harder than a goddamn brick.
+Every snowflake is unique, and this one keeps calling Dale a fat-ass.
+He digs for an hour. His mustache freezes solid and snaps off like a damn icicle.
+He gets it clear. Then, down the road, he hears the plow, and his ass clenches like a fist.
+The plow driver is a tiny old lady named Dot, sitting on three phone books, flipping him off with both mittens.
+She buries the driveway eight feet high and honks shave-and-a-haircut, and never does the two bits, the mean old bitch.
+Dale's shovel says, I'm done, man, and climbs into Dot's cab for the seat warmer, the backstabbing piece of shit.
+Dale climbs the snow pile with a spatula, and from the top, he can see the whole town.
+At the end of every driveway stands a fat guy in a robe, staring down the road, scared shitless.
+They raise their spatulas. They've been waiting for a leader, those poor frozen bastards.
+Dale gives a speech about the goddamn plow, and a guy named Rick cries so hard his tears freeze into BBs.
+They build one giant wall of snow across Main Street, four stories high, with a gift shop.
+Dot pulls up, cracks her knuckles, and lowers the blade.
+She goes through that wall like a wet napkin, and the gift shop lands in the next county.
+Rick screams like a teakettle, and every guy runs home. The shovel waves from her cab, smug as hell.
+Dale digs until midnight. The end of the driveway is flat, clear and fucking beautiful.
+He goes inside, pulls off one boot, and hears the plow coming back.
