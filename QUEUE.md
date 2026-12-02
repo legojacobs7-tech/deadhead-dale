@@ -528,3 +528,29 @@ Dale eats the sign.
 They roll him out to the parking lot like a goddamn bowling ball.
 He lies there for four hours, staring at the clouds. Every cloud looks like a dinner roll.
 Then his stomach growls, and the buffet doors slide open on their own, like they fucking knew.
+
+
+## 2026-12-01-A — The Laundromat
+status: approved
+caption share line: Send this to someone who sits and watches their laundry spin like it's a TV show.
+script:
+Dale hauls three garbage bags of dirty-ass laundry into a laundromat in Boise.
+He crams it all into washer number nine. The display says: forty-one minutes.
+Washer nine burps, and a voice inside goes, Jesus Christ, what the hell did you do in these jeans?
+Thirty-eight minutes. The change machine eats Dale's five-dollar bill and spits out one quarter and a dirty look.
+Thirty-one minutes. The folding table is folding somebody else's underwear all by itself, snotty as shit about it.
+The lady at the next machine is washing one single sock, and she's been sitting there since 1994, waiting on that damn thing.
+Twenty-six minutes. Dale's good flannel presses its face to the glass and mouths, help me, you dumbass.
+Twenty minutes. Dale opens dryer six to check for coins, and there's a staircase going down inside it, which is some weird shit.
+He goes down. At the bottom is a tiny casino, and every table is a spinning dryer.
+The dealer is a ball of lint named Ronnie, crusty, gray, and rude as hell.
+Ronnie deals blackjack with old receipts. Dale bets his one quarter.
+Dale wins. He wins again. He wins three hundred loose socks, two wedding rings and a gum wrapper, and Ronnie's getting real fucking twitchy.
+Ronnie says he's counting cards. Dale can't even count to twenty without taking his goddamn boots off.
+Security is two dryer sheets in sunglasses, and they throw Dale out through the lint trap, ass-first.
+Twelve minutes. Dale's back on the laundromat floor, smelling like Spring Meadow, and nobody even noticed he was gone.
+He gives one of his three hundred socks to the single-sock lady. It's not hers. She takes it anyway and cries like hell.
+Five minutes. The change machine coughs up his five bucks, all in pennies, the passive-aggressive prick.
+Zero minutes. Dale opens washer nine. Everything he owns has shrunk to doll size, including his good goddamn boxers.
+His flannel fits a hamster now, and the hamster in the corner already has it on, strutting around like a little shit.
+Dale drives home with all his clothes in one sandwich bag, and his washer takes one look at him, spits out a bolt and quits for good, the useless bastard.
