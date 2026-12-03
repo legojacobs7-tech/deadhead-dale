@@ -531,7 +531,7 @@ Then his stomach growls, and the buffet doors slide open on their own, like they
 
 
 ## 2026-12-01-A — The Laundromat
-status: approved
+status: scheduled 2026-12-04 18:00 CT (episode 25)
 caption share line: Send this to someone who sits and watches their laundry spin like it's a TV show.
 script:
 Dale hauls three garbage bags of dirty-ass laundry into a laundromat in Boise.
