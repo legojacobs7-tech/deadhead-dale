@@ -20,9 +20,9 @@ Compare episodes at the same age (e.g. 48 h after posting), not raw totals — o
 
 Ages as of the date in "Checked". IG = Instagram, TT = TikTok, YT = YouTube Shorts, FB = Facebook Reels.
 
-**Data freshness (12-02 07:40 CT):** Instagram fresh through On Hold (12-01 10:00, ~22 h → early); Bathroom Key (12-01 18:00, ~14 h) not synced.
-**TikTok synced again** (first new data since 11-27) — now through Christmas Lights (11-30 18:00). **Facebook stuck**: same numbers as yesterday, nothing newer than Tuesday (11-30 10:00); Weather Man still 1 FB view.
-**YouTube: still no analytics at all (7 days)**, subscribers last read 0 on 11-26. Every post through 12-01 18:00 shows PUBLISHED on all four networks; Gift Wrap (12-02 10:00) and Drive-Thru (12-02 18:00) pending.
+**Data freshness (12-03 07:40 CT): nothing new on any platform.** **Instagram is disconnected from Metricool** (the brand no longer lists it; IG analytics return nothing).
+Because of that, **Gift Wrap (12-02 10:00) and Drive-Thru (12-02 18:00) failed to publish on Instagram** (a manual IG retry of Gift Wrap at 11:05 failed too: "Instagram was disconnected"). Both went out fine on TikTok, YouTube and Facebook.
+Thermostat (12-03 10:00) and every later post will miss IG until Bill reconnects it. IG numbers below are the last ones read (12-02). TikTok and Facebook returned exactly yesterday's numbers (TT through Christmas Lights, FB through Tuesday 11-30); YouTube still has never synced (8 days).
 Retention (IGRE27) comes back empty, so "Retention" = avg watch ÷ video length. FB reels give no share/save counts; TikTok gives no watch time.
 
 | Ep | Title | Style | Length | Posted (CT) | Platform | Views | Reach | Likes | Comments | Shares | Saves | Avg watch | Retention | 3-s hold | Checked |
@@ -73,7 +73,10 @@ Retention (IGRE27) comes back empty, so "Retention" = avg watch ÷ video length.
 | 8 | Tuesday | | 39 s | 11-30 10:07 | FB | 179 | — | 1 | 0 | — | — | 3 s | 8% | — | 12-02 (no new sync) |
 | 17, 18, 19 | Christmas Lights, On Hold, Bathroom Key | | | 11-30 → 12-01 | FB | published, not synced | | | | | | | | | 12-02 |
 | all | every YouTube Short | | | 11-26 → 12-01 | YT | published, Metricool not synced (7 days) | | | | | | | | | 12-02 |
-| 20–24 | Gift Wrap → The Buffet | | 63–86 s | 12-02 → 12-04 | all 4 | scheduled | | | | | | | | | — |
+| 20 | Gift Wrap | very random, holiday chore at home | 63 s | 12-02 10:00 | IG | **failed to publish** (Instagram disconnected) | | | | | | | | | 12-03 |
+| 21 | Drive-Thru | trucking + very random, drive-thru errand | 75 s | 12-02 18:00 | IG | **failed to publish** (Instagram disconnected) | | | | | | | | | 12-03 |
+| 18–21 | On Hold → Drive-Thru | | | 12-01 → 12-02 | TT, YT, FB | published, not synced yet | | | | | | | | | 12-03 |
+| 22–25 | Thermostat → Laundromat | | 79–111 s | 12-03 → 12-04 | all 4 | scheduled (IG will fail unless reconnected) | | | | | | | | | — |
 
 **All-platform totals so far (IG + TT + FB; YT unknown):** Register Four 3,147 · One Screw 2,565 · Parade Balloon 2,372 ·
 Thanksgiving 2,287 · League Night 2,000 · Haircut 1,976 · Memory Foam 1,937 · Tuesday 1,869 · Unexpected Goose 1,789 ·
@@ -96,8 +99,9 @@ Christmas Lights 8 · Tuesday 7 · Microwave 7 · Thanksgiving 5 · Haircut 3 ·
 | 11-30 | 8 (latest count dated 11-28; 0/0 on 11-30) | 3 (latest 11-27) | no reading (0 on 11-26) | 1 (latest 11-28, 0/0) | no change; follower counts lag 2–3 days |
 | 12-01 | **11** (+3, count dated 11-29) | 3 (latest 11-27) | no reading (0 on 11-26) | 1 (latest 11-29, 0/0) | IG +3 over the League Night / Sushi weekend |
 | 12-02 | **13** (+2, count dated 11-30) | **5** (+2, count dated 11-30) | no reading (0 on 11-26) | 1 (latest 11-29, 0/0) | IG and TikTok both +2 over Sunday/Monday |
+| 12-03 | no reading (IG disconnected; last 13) | 5 (latest 11-30) | no reading (0 on 11-26) | 1 (latest 11-29) | no new follower data anywhere |
 
-## Lessons (re-checked 2026-12-02 — 14 IG reels aged 1–9 days, 14 TikToks, 13 FB reels; still no YT data, FB sync stuck since 11-30)
+## Lessons (re-checked 2026-12-03 — no new numbers on any platform, so every lesson stays as it was on 12-02; 14 IG reels, 14 TikToks, 13 FB reels; still no YT data)
 
 1. **Shares come from an outing the viewer has done themselves — a shift at work, an errand, a night out — with an absurd image early.**
    Top sharers (IG + TT): Register Four 26 (retail shift), Parade Balloon 23 (shortcut), League Night 21 (bowling), One Screw 17
@@ -150,10 +154,10 @@ Christmas Lights 8 · Tuesday 7 · Microwave 7 · Thanksgiving 5 · Haircut 3 ·
 | # | Started | Test | How we'll judge | Status |
 |---|---------|------|-----------------|--------|
 | 1 | 11-25 | Very random vs story-with-twist | Shares + avg watch at 48 h | **closed 11-27**: no difference in views; shares follow the relatable premise, not the style. |
-| 2 | 11-26 | Same video on IG, TikTok, YouTube Shorts and Facebook Reels | Views + followers per post, per platform, at 48 h | running — IG strongest on views and watch time, TikTok erratic (lesson 7), FB weakest (lesson 6). TikTok sync came back 12-02; **YouTube has never synced in Metricool (7 days)** — needs Bill to reconnect YouTube in Metricool before this can be judged. |
+| 2 | 11-26 | Same video on IG, TikTok, YouTube Shorts and Facebook Reels | Views + followers per post, per platform, at 48 h | running — IG strongest on views and watch time, TikTok erratic (lesson 7), FB weakest (lesson 6). TikTok sync came back 12-02; **YouTube has never synced in Metricool (7 days)** — needs Bill to reconnect YouTube in Metricool before this can be judged. **12-03: Instagram is now disconnected too** (2 IG posts failed); only TikTok/FB publishing + stale data left. |
 | 3 | 11-27 | Habit-style captions vs role/event captions | Shares at 48 h on IG | **closed 11-29**: no clear effect. |
 | 4 | 11-29 | Job/road opening vs at-home/annoyance opening | 3-s hold + shares at 48 h, IG | running — at-home openings hook better so far (Tuesday 73.8%, Christmas Lights 75.7%, On Hold 78.4% vs 71–72% for Sushi/Weather Man); road/job openings still win on shares. Still to come: Bathroom Key (road, 12-01 6 PM), Gift Wrap (at home, 12-02). Close ~12-04. |
-| 5 | 12-02 | Long cuts (63–94 s: Christmas Lights, On Hold, Bathroom Key, Gift Wrap, Drive-Thru, Thermostat, Karaoke Night, The Buffet — already made) vs the 39–56 s episodes | IG views at 24 h and 48 h, avg watch, retention, shares | running — first two: Christmas Lights 1,303 views at 38 h / 43%, On Hold 528 at 22 h / 40%, vs 1,326–1,550 and 40–64% for 39–53 s reels (On Hold's IG views hit by the 12-02 Instagram outage — judge it on retention only). Close ~12-06 once Karaoke Night (94 s) has 48 h. |
+| 5 | 12-02 | Long cuts (63–94 s: Christmas Lights, On Hold, Bathroom Key, Gift Wrap, Drive-Thru, Thermostat, Karaoke Night, The Buffet — already made) vs the 39–56 s episodes | IG views at 24 h and 48 h, avg watch, retention, shares | running — first two: Christmas Lights 1,303 views at 38 h / 43%, On Hold 528 at 22 h / 40%, vs 1,326–1,550 and 40–64% for 39–53 s reels (On Hold's IG views hit by the 12-02 Instagram outage — judge it on retention only). Close ~12-06 once Karaoke Night (94 s) has 48 h. **Paused 12-03**: it is judged on IG, and Gift Wrap/Drive-Thru never reached IG — restarts when Instagram is reconnected. |
 
 ## Change log
 
@@ -167,3 +171,4 @@ Christmas Lights 8 · Tuesday 7 · Microwave 7 · Thanksgiving 5 · Haircut 3 ·
 - 2026-12-01: Fresh IG/FB numbers through Tuesday. IG followers 8 → 11. Weather Man: 54% retention (2nd best, one setting) but only 2 shares; Tuesday: best hook ever (76.7% 3-s hold), most likes (88) and saves (5) in 22 h, 1 share. Gas Station Sushi stalled at 1,474. Facebook shows 1 view for Weather Man (published). TikTok sync still stalled (4 days), YouTube never synced (6 days). Lesson 1 narrowed (outing the viewer has done; unusual jobs don't share), lesson 4 → medium-high, lesson 6 → high, lesson 8 flipped to "no clear effect" (Tuesday), new lesson 9 (relatable feelings → likes/saves, not shares). Rules: outing rule clarified, "open out on the road" rule replaced by "line 1 can be a relatable feeling".
 - 2026-12-02: TikTok synced again (through Christmas Lights); FB stuck at 11-30; YouTube still never synced (7 days). IG 11 → 13, TikTok 3 → 5 followers. On Hold: best 3-s hold ever (78.4%) but only 528 IG views at 22 h (vs 1,300+ for every earlier reel) and 0 shares. Christmas Lights 1,303 IG views at 38 h, 43% of 63 s. Lesson 3 flipped to '45–55 s works, 60+ s looks worse' (low), lesson 7 rewritten with 14 TikToks, lesson 8 → at-home annoyance openings hook best (low-medium), lesson 9 (feelings → likes not shares) deleted. Rules: new length rule (45–60 s, inside Bill's 35–50 s aim), line-1 rule reworded. Experiment 5 started (long cuts 63–94 s).
 - 2026-12-02 (later): Bill says Instagram was down this morning (back within the hour). On Hold's low IG views (528 at 22 h) put down to the outage, not the video: removed as evidence from lessons 2 and 3 and experiment 5. Length rule kept (backed by Christmas Lights and Bill's own 35–50 s aim).
+- 2026-12-03: No new numbers from any platform. Instagram is disconnected from Metricool: Gift Wrap and Drive-Thru failed on IG (TT/YT/FB fine), Thermostat onward will fail on IG too until Bill reconnects; push sent. Lessons and rules unchanged (no new evidence). Experiment 5 paused (judged on IG); experiment 2 note updated.
