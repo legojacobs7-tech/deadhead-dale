@@ -1618,3 +1618,112 @@ Then a lady rolls him into the store, and the self-checkout says, unexpected tru
 Out in the lot, Dale's truck pulls up. The cart rolls out in his cap, says, your turn, asshole, and parks itself neatly in the corral.
 Dale blinks, and he's Dale again, holding a bag of groceries next to an empty cart.
 He looks at the corral, way the hell over there, and gives the cart a little shove.
+
+## Batch 2026-12-03
+
+Shaped by LEARNINGS.md: shares come from outings the viewer has done themselves (Register Four 26, Parade Balloon 23, League Night 21), and one setting holds best (League Night 64%), so A, B, C and E are everyday outings (a flight, a car dealership, the dentist, a kid's birthday party) that stay put and swerve ~40–45% in. Experiment 4 (outing vs at-home opening) is still running, so D opens on a small annoyance at home (lesson 8: On Hold's 78.4% hook). Length rule (45–60 s): 17–18 short lines each. Freshness (Bill, 11-30): goose only in A, Gary only in E, no horse, no cops/courts/rent, one "since 19xx" (D), new towns (Albuquerque/Denver, Chattanooga, Fargo), no hidden-world-inside-an-object swerve, new shapes (A: seatmates from hell, B: chain of managers, C: questions with hands in your mouth, D: escalating attempts, E: launched out of a bounce house). Endings lead into line 1, never repeat it. Italic line = suggested caption share line (not voiced).
+
+### 2026-12-03-A — The Middle Seat (outing, a flight, goose cameo)
+_Share line: Tag the friend who always steals both armrests._
+Dale's on a flight to Albuquerque, and he got the middle seat, goddamn it.
+On his left is a goose in a neck pillow. On his right, a cactus, already asleep on his shoulder, the prickly bastard.
+The goose takes both armrests and stares straight ahead like it paid extra, the feathery jackass.
+The guy behind him kicks his seat. It's a kangaroo, and he's not one damn bit sorry.
+The guy in front reclines into Dale's lap. It's a walrus, and he weighs a fucking ton.
+The flight attendant is an octopus, serving eight rows at once and hating every single one of them.
+Dale asks for the whole can of soda. She gives him one ice cube and a look that says, eat shit.
+His legs go numb, so Dale climbs out the emergency exit to stretch on the wing, like a total dumbass.
+Out on the wing, a crow with a cooler is selling hot dogs, seven bucks, cash only, the feathered crook.
+Dale eats three at thirty thousand feet. Best damn hot dogs of his life.
+He climbs back in. The goose has spread out across all three seats, and the cactus is in the overhead bin, crying like a little bitch.
+Dale sits on the goose anyway. The goose bites his ass, and they fight like hell for twenty minutes.
+The octopus breaks it up with six arms, pours coffee with the other two, and calls them both dickheads.
+Turbulence. The bin pops open, the cactus lands in Dale's lap, and now he's a goddamn pincushion.
+The pilot comes on and says, folks, I've never landed one of these, so pray or whatever the hell you do.
+They land. Everybody claps. The pilot says, holy shit, it worked.
+The goose stands up before the seatbelt sign goes off and blocks the aisle for forty minutes, the selfish turd.
+That was just Denver. Dale runs to his connecting flight, checks his boarding pass, and his heart sinks into his boots.
+
+### 2026-12-03-B — Let Me Talk to My Manager (outing, car dealership, chain of managers)
+_Share line: Send this to someone who's spent six hours at a car dealership._
+Dale walks into a car dealership in Chattanooga to buy one used pickup, and that's his first goddamn mistake.
+The salesman is a gerbil in a sport coat, standing on the desk, sweating through his tiny-ass tie.
+Dale offers nine grand. The gerbil goes, ooh, let me talk to my manager, and scurries off.
+Forty minutes. The free coffee is hot water with one bean floating in it, the cheapskate assholes.
+The gerbil's back. His manager says eleven, plus a forty-dollar fee for breathing the showroom air, which is some shady shit.
+Dale says ten. The gerbil goes, ooh, let me talk to my manager's manager.
+That one's a turtle. He takes ninety minutes to cross the showroom, then laughs at Dale's credit score till he coughs up lettuce, the wrinkly prick.
+Dale says, fuck it, take me to the top guy.
+The gerbil leads him down a hallway behind the showroom. It's six miles long, and halfway down it starts snowing.
+At the end, in a leather chair, sits the big boss: the inflatable tube man from the parking lot, perfectly still, dead-eyed as hell.
+He says he flails out there all day so he doesn't have to feel anything. Dale says, damn, buddy. Same.
+They split a bottle of whiskey, and the tube man cries so hard he deflates, the poor floppy dumbass.
+Dale blows him back up with a leaf blower, and he signs off on nine grand, on a napkin, in crayon.
+Back in the showroom, the gerbil says, great, now let's talk rustproofing, you big dumb sucker.
+Six more hours of paperwork. Dale signs his name so many times his hand quits and walks the hell out.
+They hand him the keys. It's his own old truck, the one he traded in, washed, with a bow on it, the sneaky shitheads.
+Dale drives off the lot, and at the first red light the whole goddamn transmission falls out.
+So he leaves it in the intersection and walks back across the street, toward the tube man waving out front.
+
+### 2026-12-03-C — The Cleaning (errand, the dentist)
+_Share line: Send this to someone who only flosses the night before the dentist._
+The dentist is tomorrow, so Dale flosses for the first time all goddamn year.
+The hygienist is a pelican, and she keeps all her tools in her big damn beak.
+She jams both wings in his mouth and asks, so, any fun plans this weekend?
+Dale says, ahh hoo-hah hah. She says, oh, that's nice. She has no fucking clue what he said.
+She asks if he flosses. Dale says yes. His gums rat him out and bleed all over her, the little snitches.
+She starts scraping. It sounds like a shovel on a parking lot, and Dale grips the armrests so hard they whimper, holy shit.
+On the ceiling, a poster says Hang In There, and the kitten has lost its grip and is screaming like hell.
+The spit sucker slurps up his tongue, his gum, and a nickel he swallowed in second grade, which is some nasty shit.
+Then the dentist walks in. He's a beaver, and he looks at Dale's teeth like a car he wants to steal.
+He says, two cavities, one cracked molar, and the best goddamn chompers he's seen in thirty years.
+He offers Dale four grand cash for his front teeth, no questions, the bucktoothed little weasel.
+Dale says, hell no. The beaver cranks up the laughing gas and says, we'll see, big guy.
+Dale laughs so hard he floats out of the chair and bumps along the ceiling like a fat-ass party balloon.
+He grabs the kitten. Now they're both hanging in there, and honestly, it's beautiful as shit.
+The pelican lassos him with floss and straps him back down, the bossy old bird.
+He wakes up at the front desk. They charge him three hundred bucks, and nobody will say what the hell for.
+Dale smiles in the rearview. His two front teeth are gone.
+In his goodie bag: a toothbrush, floss, and a photo of the beaver's new dam, with two big white teeth in it, the thieving prick.
+Six months later, a postcard comes, time for your cleaning, and Dale goes digging for the floss.
+
+### 2026-12-03-D — The Pickle Jar (at home, escalating attempts)
+_Share line: Send this to the person you hand every jar to._
+Dale can't open the pickle jar.
+He twists till his face turns purple and a little fart squeaks out, goddamn it.
+Inside, the pickles press their faces to the glass and laugh at him, the smug green bastards.
+He runs the lid under hot water. The lid moans, ooh yeah, little to the left, which is some creepy-ass shit.
+He taps it with a spoon, then a hammer, then backs his truck over it. The jar's fine. The truck's fucked.
+He puts on a rubber glove. It slides off, crawls under the fridge, and won't come out, the chickenshit.
+So Dale drives the jar to a strongman contest in Fargo. Guys who pull airplanes with their teeth hand it back and say, nope, fuck that.
+One guy cries. One quits the sport. One walks into the woods and never speaks again, the big soft baby.
+Back home, day three. Dale has a beard, and the pickles have started a podcast about what a dipshit he is.
+He hires a guy online: a lobster in a tank top who charges by the claw.
+The lobster grunts, twists, and both claws pop clean off and roll under the couch. Now he's just a pissed-off shrimp.
+The lid says, Dale, I've been on this jar since 1987. You're not the first, buddy, and you sure as hell won't be the last.
+Dale gets down on his knees and begs. Please. I just want one goddamn pickle.
+Then Marge from next door walks in, eighty-four years old, pops it with two fingers, and doesn't even put down her cigarette.
+She says, you're welcome, sweet cheeks, and walks out with the whole jar, the thieving old bat.
+Dale licks the pickle juice off the counter. It's the best damn thing he's ever tasted.
+So he drives to the store and buys the biggest jar they've got, and the lid's already tightening itself on the ride home, the cocky prick.
+
+### 2026-12-03-E — Bounce House (outing, kid's birthday party, Gary cameo)
+_Share line: Tag the grown adult who always ends up in the bounce house._
+It's Gary's kid's birthday party, and Gary's backyard has exactly zero goddamn chairs.
+There's a bounce house shaped like a castle, and it's breathing heavy, like it just ran a mile.
+The sign says No Adults, and the bouncer is a badger in a tight black T-shirt, checking IDs.
+Dale's forty-eight. The badger lets him in anyway, because he's got a soft spot for big sad assholes.
+Dale jumps once and goes nine feet up. Every kid screams, there's a bear in here, and runs like hell.
+He jumps again, smacks the roof, and the castle wheezes, watch the belly, you heavy-ass ox.
+Gary's at the grill, burning hot dogs and cussing out the propane tank like it owes him money.
+Dale's third jump launches him over the fence, over the Walmart, and into a trampoline park three towns over, which is some bullshit.
+Every trampoline there is a retired bounce house, gray and saggy, smoking and telling war stories about kids with juice boxes.
+One says it worked a bachelor party in Vegas once and still won't talk about what the fuck happened.
+Dale bounces home trampoline to trampoline like a big plaid skipping stone, scared shitless the whole way.
+He lands back in the castle, and the castle's furious he cheated on it with some cheap-ass trampoline.
+It deflates out of spite. Every kid gets out but Dale.
+He's trapped in collapsing vinyl that smells like feet and cake, flopping around like a dumbass in a garbage bag.
+The badger drags him out by one boot and drops him on the lawn like a sack of shit.
+The birthday kid stares at him the exact way Dale's ex-wife used to.
+Gary hands him a burnt hot dog and says, Dale, you're a goddamn embarrassment, same as every year.
+Dale gets home, and there's an invitation in the mailbox: Gary's other kid, next Saturday, bounce house.
