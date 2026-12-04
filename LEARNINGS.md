@@ -20,7 +20,7 @@ Compare episodes at the same age (e.g. 48 h after posting), not raw totals — o
 
 Ages as of the date in "Checked". IG = Instagram, TT = TikTok, YT = YouTube Shorts, FB = Facebook Reels.
 
-**Data freshness (12-03 07:40 CT): nothing new on any platform.** **Instagram is disconnected from Metricool** (the brand no longer lists it; IG analytics return nothing).
+**Data freshness (12-03 07:40 CT): nothing new on any platform.** **Instagram is disconnected from Metricool** (the brand no longer lists it; IG analytics return nothing). **Update 12-03 (evening): Bill reconnected Instagram; Metricool lists deadhead.dale again.** Gift Wrap, Drive-Thru, Thermostat and Karaoke Night never reached IG; the Buffet (12-04 10:00) onward is pending on IG as normal.
 Because of that, **Gift Wrap (12-02 10:00) and Drive-Thru (12-02 18:00) failed to publish on Instagram** (a manual IG retry of Gift Wrap at 11:05 failed too: "Instagram was disconnected"). Both went out fine on TikTok, YouTube and Facebook.
 Thermostat (12-03 10:00) and every later post will miss IG until Bill reconnects it. IG numbers below are the last ones read (12-02). TikTok and Facebook returned exactly yesterday's numbers (TT through Christmas Lights, FB through Tuesday 11-30); YouTube still has never synced (8 days).
 Retention (IGRE27) comes back empty, so "Retention" = avg watch ÷ video length. FB reels give no share/save counts; TikTok gives no watch time.
