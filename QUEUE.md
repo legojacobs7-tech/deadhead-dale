@@ -600,3 +600,25 @@ Six more hours of paperwork. Dale signs his name so many times his hand quits an
 They hand him the keys. It's his own old truck, the one he traded in, washed, with a bow on it, the sneaky shitheads.
 Dale drives off the lot, and at the first red light the whole goddamn transmission falls out.
 So he leaves it in the intersection and walks back across the street, toward the tube man waving out front.
+
+## 2026-12-03-D — The Pickle Jar
+status: approved
+caption share line: Send this to the person you hand every jar to.
+script:
+Dale can't open the pickle jar.
+He twists till his face turns purple and a little fart squeaks out, goddamn it.
+Inside, the pickles press their faces to the glass and laugh at him, the smug green bastards.
+He runs the lid under hot water. The lid moans, ooh yeah, little to the left, which is some creepy-ass shit.
+He taps it with a spoon, then a hammer, then backs his truck over it. The jar's fine. The truck's fucked.
+He puts on a rubber glove. It slides off, crawls under the fridge, and won't come out, the chickenshit.
+So Dale drives the jar to a strongman contest in Fargo. Guys who pull airplanes with their teeth hand it back and say, nope, fuck that.
+One guy cries. One quits the sport. One walks into the woods and never speaks again, the big soft baby.
+Back home, day three. Dale has a beard, and the pickles have started a podcast about what a dipshit he is.
+He hires a guy online: a lobster in a tank top who charges by the claw.
+The lobster grunts, twists, and both claws pop clean off and roll under the couch. Now he's just a pissed-off shrimp.
+The lid says, Dale, I've been on this jar since 1987. You're not the first, buddy, and you sure as hell won't be the last.
+Dale gets down on his knees and begs. Please. I just want one goddamn pickle.
+Then Marge from next door walks in, eighty-four years old, pops it with two fingers, and doesn't even put down her cigarette.
+She says, you're welcome, sweet cheeks, and walks out with the whole jar, the thieving old bat.
+Dale licks the pickle juice off the counter. It's the best damn thing he's ever tasted.
+So he drives to the store and buys the biggest jar they've got, and the lid's already tightening itself on the ride home, the cocky prick.
