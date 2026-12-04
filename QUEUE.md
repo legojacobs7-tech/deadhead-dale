@@ -577,3 +577,26 @@ The pilot comes on and says, folks, I've never landed one of these, so pray or w
 They land. Everybody claps. The pilot says, holy shit, it worked.
 The goose stands up before the seatbelt sign goes off and blocks the aisle for forty minutes, the selfish turd.
 That was just Denver. Dale runs to his connecting flight, checks his boarding pass, and his heart sinks into his boots.
+
+## 2026-12-03-B — Let Me Talk to My Manager
+status: approved
+caption share line: Send this to someone who's spent six hours at a car dealership.
+script:
+Dale walks into a car dealership in Chattanooga to buy one used pickup, and that's his first goddamn mistake.
+The salesman is a gerbil in a sport coat, standing on the desk, sweating through his tiny-ass tie.
+Dale offers nine grand. The gerbil goes, ooh, let me talk to my manager, and scurries off.
+Forty minutes. The free coffee is hot water with one bean floating in it, the cheapskate assholes.
+The gerbil's back. His manager says eleven, plus a forty-dollar fee for breathing the showroom air, which is some shady shit.
+Dale says ten. The gerbil goes, ooh, let me talk to my manager's manager.
+That one's a turtle. He takes ninety minutes to cross the showroom, then laughs at Dale's credit score till he coughs up lettuce, the wrinkly prick.
+Dale says, fuck it, take me to the top guy.
+The gerbil leads him down a hallway behind the showroom. It's six miles long, and halfway down it starts snowing.
+At the end, in a leather chair, sits the big boss: the inflatable tube man from the parking lot, perfectly still, dead-eyed as hell.
+He says he flails out there all day so he doesn't have to feel anything. Dale says, damn, buddy. Same.
+They split a bottle of whiskey, and the tube man cries so hard he deflates, the poor floppy dumbass.
+Dale blows him back up with a leaf blower, and he signs off on nine grand, on a napkin, in crayon.
+Back in the showroom, the gerbil says, great, now let's talk rustproofing, you big dumb sucker.
+Six more hours of paperwork. Dale signs his name so many times his hand quits and walks the hell out.
+They hand him the keys. It's his own old truck, the one he traded in, washed, with a bow on it, the sneaky shitheads.
+Dale drives off the lot, and at the first red light the whole goddamn transmission falls out.
+So he leaves it in the intersection and walks back across the street, toward the tube man waving out front.
