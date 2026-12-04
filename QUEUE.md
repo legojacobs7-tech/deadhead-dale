@@ -556,7 +556,7 @@ His flannel fits a hamster now, and the hamster in the corner already has it on,
 Dale drives home with all his clothes in one sandwich bag, and his washer takes one look at him, spits out a bolt and quits for good, the useless bastard.
 
 ## 2026-12-03-A — The Middle Seat
-status: approved
+status: scheduled 2026-12-05 10:00 CT (episode 26)
 caption share line: Tag the friend who always steals both armrests.
 script:
 Dale's on a flight to Albuquerque, and he got the middle seat, goddamn it.
