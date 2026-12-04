@@ -554,3 +554,26 @@ Five minutes. The change machine coughs up his five bucks, all in pennies, the p
 Zero minutes. Dale opens washer nine. Everything he owns has shrunk to doll size, including his good goddamn boxers.
 His flannel fits a hamster now, and the hamster in the corner already has it on, strutting around like a little shit.
 Dale drives home with all his clothes in one sandwich bag, and his washer takes one look at him, spits out a bolt and quits for good, the useless bastard.
+
+## 2026-12-03-A — The Middle Seat
+status: approved
+caption share line: Tag the friend who always steals both armrests.
+script:
+Dale's on a flight to Albuquerque, and he got the middle seat, goddamn it.
+On his left is a goose in a neck pillow. On his right, a cactus, already asleep on his shoulder, the prickly bastard.
+The goose takes both armrests and stares straight ahead like it paid extra, the feathery jackass.
+The guy behind him kicks his seat. It's a kangaroo, and he's not one damn bit sorry.
+The guy in front reclines into Dale's lap. It's a walrus, and he weighs a fucking ton.
+The flight attendant is an octopus, serving eight rows at once and hating every single one of them.
+Dale asks for the whole can of soda. She gives him one ice cube and a look that says, eat shit.
+His legs go numb, so Dale climbs out the emergency exit to stretch on the wing, like a total dumbass.
+Out on the wing, a crow with a cooler is selling hot dogs, seven bucks, cash only, the feathered crook.
+Dale eats three at thirty thousand feet. Best damn hot dogs of his life.
+He climbs back in. The goose has spread out across all three seats, and the cactus is in the overhead bin, crying like a little bitch.
+Dale sits on the goose anyway. The goose bites his ass, and they fight like hell for twenty minutes.
+The octopus breaks it up with six arms, pours coffee with the other two, and calls them both dickheads.
+Turbulence. The bin pops open, the cactus lands in Dale's lap, and now he's a goddamn pincushion.
+The pilot comes on and says, folks, I've never landed one of these, so pray or whatever the hell you do.
+They land. Everybody claps. The pilot says, holy shit, it worked.
+The goose stands up before the seatbelt sign goes off and blocks the aisle for forty minutes, the selfish turd.
+That was just Denver. Dale runs to his connecting flight, checks his boarding pass, and his heart sinks into his boots.
