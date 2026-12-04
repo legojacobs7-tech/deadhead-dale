@@ -579,7 +579,7 @@ The goose stands up before the seatbelt sign goes off and blocks the aisle for f
 That was just Denver. Dale runs to his connecting flight, checks his boarding pass, and his heart sinks into his boots.
 
 ## 2026-12-03-B — Let Me Talk to My Manager
-status: approved
+status: scheduled 2026-12-05 18:00 CT (episode 27)
 caption share line: Send this to someone who's spent six hours at a car dealership.
 script:
 Dale walks into a car dealership in Chattanooga to buy one used pickup, and that's his first goddamn mistake.
