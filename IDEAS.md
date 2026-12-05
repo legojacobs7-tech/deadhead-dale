@@ -1830,3 +1830,104 @@ The fifth pair fits perfect. The mirror wolf-whistles. Dale feels like a sexy-as
 The tag says three hundred and forty bucks. Dale says, fuck that, and hangs them back up.
 He leaves in his old jeans, held together with duct tape and prayer.
 Halfway across the parking lot, they split right down the ass, so Dale turns around and walks back into the mall.
+
+## Batch 2026-12-05
+
+Shaped by LEARNINGS.md: the two IG breakouts are public places everyone has been (Register Four 2,043, Bathroom Key 1,966) and one setting holds best on IG and YouTube (League Night 64% / 67%), so A, B, C and E are everyday outings (waiting for a table, chaining up on a pass, the paint counter, adult skate night) that stay put, show the absurd image by line 3, swerve ~40% in and come back; D is the at-home one. Length: recent cuts ran 76–111 s, past Bill's 35–50 s aim, so these are 16–17 short lines. Freshness (Bill, 11-30): no Gary, no geese, no horse, no cops/courts/rent, no "since 19xx", no "son of a bitch"/"pissed the fuck off"; new towns (Billings, Colorado pass, Pensacola, Erie); new shapes (A: waiting + abduction, B: training montage, C: Dale turns into the product, D: counting, E: the skates fall in love). Only callback: the moon from Tuesday (D). Endings lead into line 1, never repeat it. Italic line = suggested caption share line (not voiced).
+
+### 2026-12-05-A — The Buzzer (night out, waiting for a table)
+_Share line: Send this to the friend who stares at the restaurant buzzer like it owes them money._
+Dale's waiting for a table at a chain restaurant in Billings, and the hostess hands him a little buzzer.
+Twenty minutes, she says, smiling like a goddamn liar.
+The buzzer has a tiny face, and it whispers, don't get your hopes up, fatso.
+A family that came in after him gets buzzed. Then a guy in a full suit of armor clanks off to his booth, the shiny jackass.
+Dale shakes the buzzer. It says, shaking me won't help, numbnuts.
+By hour nine, Dale's grown a beard, and the hostess gives the beard its own buzzer.
+The beard gets seated first. Dale loses his whole damn mind.
+Then the buzzer lights up, lifts off his hand, and flies out the front door like a tiny UFO.
+Ten thousand lost buzzers are hovering over the parking lot, blinking red, and they beam his fat ass up.
+Inside the mothership is every buzzer nobody ever came back for, and they're pissed as hell about it.
+Their leader is an old beeper with a cracked screen. He says, you waited. Nobody waits anymore, you beautiful dumb bastard.
+They crown him King of the Lobby and drop him through the restaurant roof, straight into a booth.
+The waiter is a possum in a bow tie. He says the kitchen closes in two minutes, so hurry the hell up.
+Dale orders everything. The possum brings one breadstick, then lies down and plays dead, the lazy little shit.
+In the next booth, his beard is on a date, and it's going better than any date Dale's ever had, the cocky hairball.
+Dale tips the dead possum twenty percent anyway, because he's not an asshole.
+Out front, the hostess says they open for breakfast in seven hours, and she holds out a buzzer.
+
+### 2026-12-05-B — Chain Up (trucking, chain-up lane in a blizzard)
+_Share line: Send this to the trucker who'd rather drive off the mountain than put on chains._
+It's snowing sideways at the bottom of a mountain pass in Colorado, and the sign says chains required, the bossy-ass sign.
+Dale drags his tire chains out of the box, and they're tangled into one big knot that's snoring.
+A snowman by the chain-up lane is waving traffic through with a carrot, and he hates every damn one of you.
+Dale lies down in the slush, and a pound of snow goes straight down his ass crack.
+The first chain wraps around the tire, then around Dale, then around a guy in a passing Prius. In Colorado, that makes them legally married.
+The Prius guy is named Todd. Todd says this is not how he pictured his wedding. Dale says, me neither, Todd, shut the fuck up and push.
+Then a yeti walks out of the blizzard with a clipboard. He's the chain inspector, and he flunks Dale in one look, the big furry dickhead.
+He drags Dale up the mountain to chain school, which is a cave with a whiteboard that smells like wet dog and shit decisions.
+For a week, Dale chains up everything. A pine tree. A moose. A hot tub full of drunk dentists who did not ask for this.
+The moose is still pissed about it.
+By Sunday, Dale can chain up a tire in four seconds, blindfolded, using only his teeth, like a feral bastard.
+He slides back down to the truck, and Todd's still chained to his mud flap, with a beard and a whole new outlook on life.
+Dale chains all eighteen tires in eleven seconds flat. The snowman drops his goddamn carrot.
+One mile up the pass, the snowplow coming down flashes its lights: road's clear, dumbass, chains off.
+So Dale lies back down in the slush to take them off, and the snow goes right back down his ass crack.
+At the top, Todd waves goodbye, honking. They'll always have the chain-up lane.
+Down the other side, it starts snowing sideways again, and there's another goddamn sign.
+
+### 2026-12-05-C — The Paint Counter (errand, home store)
+_Share line: Tag the person who has forty paint chips taped to the wall and still can't pick one._
+Dale's at the home store in Pensacola, and all he wants is plain goddamn beige.
+The paint chip wall has four thousand beiges, and every one has a name like Whispering Oat.
+Whispering Oat actually whispers. Sandy Regret is crying. Muted Biscuit tells him to fuck off.
+The guy at the paint counter is a mole in tiny glasses who loves his mixing machine more than his own kids.
+Dale hands him a chip. The mole says, that's not beige, that's Tuesday Afternoon, you uncultured ass.
+The mole hits shake, and the shaker grabs Dale too. Ninety seconds, full speed. Holy shit.
+He comes out beige. All of him. Mustache, belly, boots. Whispering Oat, top to bottom.
+He leans on a wall outside and disappears completely. A guy staples a Lost Dog poster right to his face.
+An art dealer in a turtleneck slaps a frame around him and ships his beige ass to a gallery in New York.
+Rich people stare at him for weeks. One says he's about the emptiness of the American dad, and another one cries, the pretentious dipshit.
+Dale sneezes at the big opening. The whole room screams, and the critics call it his best damn work.
+He hitchhikes home to Pensacola, and the mole says, well, you're beige now. Isn't that what you wanted, princess?
+So Dale paints the living room Whispering Oat, sits on his beige couch, and vanishes.
+His dog sits on him. The pizza guy sets the pizza on him. The walls whisper about him, the gossipy bitches.
+By the weekend the paint dries a shade darker, and now there's a big fat Dale-shaped spot on the wall.
+Dale sighs, grabs his keys and one paint chip, and heads back to the home store.
+
+### 2026-12-05-D — Counting Sheep (at home, 3 AM, moon callback)
+_Share line: Send this to someone who's wide awake at 3 AM right now._
+It's three AM, Dale can't sleep, so he starts counting sheep.
+Sheep one jumps the fence. Sheep two jumps the fence. Sheep three trips and eats shit.
+Sheep four stops in mid-air and asks if he's tried melatonin, the smug little bitch.
+Sheep eleven is a goat in a sheep costume, and everybody's too damn polite to say anything.
+By sheep forty, they're in the bedroom for real, and sheep fifty-two lands on his bladder, so now he's gotta piss too.
+Then the fence pulls up its posts and walks off to the kitchen for a sandwich, the selfish prick.
+With nothing to jump, the sheep panic and jump over the moon instead, and Dale rides sheep ninety up there in his underwear.
+The moon still hasn't forgiven him for Tuesday. It says, well, look who it is, you fat bastard.
+Dale says, good to see you too, you big cheesy asshole.
+A cow is up there jumping the moon for a living, and she's a stuck-up pain in the ass about it.
+The sheep hold a vote on the moon, and they elect Dale the new fence.
+Back in the bedroom, Dale stands in his underwear with his arms out while two hundred sheep jump over him.
+Sheep two hundred and one kicks him square in the nuts. He counts it anyway.
+The alarm clock says, you've got forty minutes, champ. Even the clock's a dick.
+The sheep fall asleep in a pile on his bed, snoring like diesel engines.
+Dale lies on the floor, wide goddamn awake, stares at the ceiling, and pictures one fluffy little fence.
+
+### 2026-12-05-E — Adult Skate (night out, roller rink)
+_Share line: Tag the friend who spends all of skate night holding the wall._
+It's adult skate night at the roller rink in Erie, and Dale's renting a pair of skates.
+The left skate wants to go left. The right skate wants to go to Canada. They bitch at each other like an old married couple.
+Dale rolls onto the floor and lands flat on his ass in front of forty people.
+A grandma in sequins laps him eleven times, backwards, flipping him off every single lap.
+He grabs the wall. The wall says, everybody grabs me, I'm not your goddamn mother.
+The DJ is a lava lamp in headphones, and it only plays the Hokey Pokey, the one-song jackass.
+Then the right skate wins. Dale shoots out the fire exit, down the hill and onto frozen Lake Erie at sixty miles an hour.
+A team of beavers playing hockey out there uses him as the goal, and they score on him all night, the toothy little shits.
+He crashes through an ice-fishing shack. The guy inside says, you scared off every fish in the lake, you rolling dumbass.
+It takes Dale four hours to waddle back up the hill, and when he gets inside, it's couples skate.
+Nobody will skate with him. Not the grandma. Not the lava lamp. Not even the damn wall.
+Then the left skate and the right skate unbuckle themselves and roll off together under the disco lights, the two-faced little bastards.
+Dale stands at the rail in his socks, a big sad man, watching his own shoes fall in love.
+They kiss. The grandma cries. The lava lamp finally plays something else, and it's the Chicken Dance, for fuck's sake.
+At closing, the skate guy says they do this every Thursday, and the deposit's non-refundable, big guy.
+Next Thursday, Dale's first in line, with his size-fifteen foot already up on the counter.
