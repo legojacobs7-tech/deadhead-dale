@@ -20,12 +20,12 @@ Compare episodes at the same age (e.g. 48 h after posting), not raw totals — o
 
 Ages as of the date in "Checked". IG = Instagram, TT = TikTok, YT = YouTube Shorts, FB = Facebook Reels.
 
-**Data freshness (12-04 07:40 CT):** **YouTube synced in Metricool for the first time** (all 18 Shorts through Drive-Thru; Thermostat and
-Karaoke Night not yet). **Instagram is back** (reconnected 12-03 evening): IG numbers refreshed through Bathroom Key; On Hold recovered
-from the 12-02 outage (528 → 1,352). TikTok synced through Thermostat, Facebook through Karaoke Night.
-Gift Wrap, Drive-Thru, Thermostat and Karaoke Night failed on IG (disconnected) and go up as IG-only reposts at 2 PM on 12-04..12-07.
-Retention (IGRE27) comes back empty, so "Retention" = avg watch ÷ video length. FB reels give no share/save counts; TikTok gives no
-watch time; FB "reach" reads 0 for every reel (ignored).
+**Data freshness (12-05 07:40 CT): no new numbers from any platform since the 12-04 run** — every IG, TikTok, YouTube and Facebook row
+came back identical, and no follower counts are newer than 12-03 (IG), 12-02 (TT), 12-04 (YT). Ages in "Checked" are from the 12-04 pull.
+Publishing is fine: Buffet (12-04 10:00) and Laundromat (12-04 18:00) went live on all 4; the Gift Wrap IG-only repost went live 12-04 2 PM;
+Drive-Thru / Thermostat / Karaoke IG reposts pending 12-05..12-07 2 PM. (Notes from 12-04: YouTube's first sync covered all 18 Shorts
+through Drive-Thru; retention (IGRE27) comes back empty, so "Retention" = avg watch ÷ video length. FB reels give no share/save counts;
+TikTok gives no watch time; FB "reach" reads 0 for every reel and is ignored.)
 
 | Ep | Title | Style | Length | Posted (CT) | Platform | Views | Reach | Likes | Comments | Shares | Saves | Avg watch | Retention | 3-s hold | Checked |
 |----|-------|-------|--------|-------------|----------|-------|-------|-------|----------|--------|-------|-----------|-----------|----------|---------|
@@ -102,7 +102,10 @@ watch time; FB "reach" reads 0 for every reel (ignored).
 | 21 | The Drive-Thru | | 75 s | | FB | 195 | — | 1 | 0 | — | — | 11 s | 15% | — | 12-04 |
 | 22 | The Thermostat | | 79 s | | FB | 86 | — | 0 | 0 | — | — | 11 s | 14% | — | 12-04 |
 | 23 | Karaoke Night | | 94 s | | FB | 163 | — | 0 | 0 | — | — | 9 s | 10% | — | 12-04 |
-| 24–27 | Buffet → Let Me Talk to My Manager | | 86–111 s | 12-04 → 12-05 | all 4 | scheduled (pending) | | | | | | | | | 12-04 |
+| 20 | Gift Wrap (IG repost) | | 63 s | 12-04 14:00 | IG | published, not synced yet | | | | | | | | | 12-05 |
+| 24 | The Buffet | | 86 s | 12-04 10:00 | all 4 | published, not synced yet | | | | | | | | | 12-05 |
+| 25 | The Laundromat | | 111 s | 12-04 18:00 | all 4 | published, not synced yet | | | | | | | | | 12-05 |
+| 26–29 | Middle Seat → Mini Golf | | 76–98 s | 12-05 → 12-06 | all 4 | scheduled (pending) | | | | | | | | | 12-05 |
 
 **All-platform views (IG + TT + YT + FB):** Register Four 4,395 · One Screw 3,855 · Parade Balloon 3,539 · The Bathroom Key 3,445 · Thanksgiving 3,300 · Haircut 3,179 · League Night 3,147 · Memory Foam 3,137 · Gas Station Sushi 3,082 · Unexpected Goose 2,950 · Tuesday 2,907 · The Microwave 2,884 · On Hold 2,869 · The Stampede 2,848 · Christmas Lights 2,688 · Weather Man 2,657 · The Drive-Thru 1,565 · Gift Wrap 1,301 · The Thermostat 385 · Karaoke Night 163.
 
@@ -124,8 +127,9 @@ watch time; FB "reach" reads 0 for every reel (ignored).
 | 12-02 | **13** (+2, count dated 11-30) | **5** (+2, count dated 11-30) | no reading (0 on 11-26) | 1 (latest 11-29, 0/0) | IG and TikTok both +2 over Sunday/Monday |
 | 12-03 | no reading (IG disconnected; last 13) | 5 (latest 11-30) | no reading (0 on 11-26) | 1 (latest 11-29) | no new follower data anywhere |
 | 12-04 | **14** (+1, count dated 12-03) | **7** (+2, count dated 12-02) | **25** (first reading since 11-26; +21 net 11-26→12-01) | 1 | **YouTube is the biggest follower platform** |
+| 12-05 | 14 (no newer count) | 7 (no newer count) | 25 (no newer count) | 1 | no new follower data anywhere |
 
-## Lessons (re-checked 2026-12-04 with the first YouTube data and fresh IG/TT/FB numbers: 16 IG reels, 19 TikToks, 18 Shorts, 20 FB reels)
+## Lessons (re-checked 2026-12-04; unchanged 12-05 — no new data with the first YouTube data and fresh IG/TT/FB numbers: 16 IG reels, 19 TikToks, 18 Shorts, 20 FB reels)
 
 1. **Shares come from an outing the viewer has done themselves — a shift at work, an errand, a night out — with an absurd image early.**
    Top sharers (IG + TT + YT): Register Four 26 (retail shift), Parade Balloon 26 (shortcut), League Night 22 (bowling), One Screw 18
@@ -138,7 +142,7 @@ watch time; FB "reach" reads 0 for every reel (ignored).
    1,352 / 27 s, **Bathroom Key (68 s) 1,966 / 34.4 s — most seconds watched of any reel**; 39–56 s reels sit at 1,282–2,043 / 14–31 s.
    Retention % is lower (40–51%), but the seconds and the views hold up. YouTube is the one hint the other way: long Shorts 842–1,057 vs
    1,008–1,313 for short ones, but those are 2–3 days old vs 4–8. Nothing past 75 s has data yet (Thermostat 79 s, Karaoke 94 s reach IG
-   on 12-06/07). *Confidence: low-medium (replaces 12-02's "60+ s looks worse").*
+   on 12-06/07; Buffet 86 s and Laundromat 111 s are live on all 4 but unsynced). *Confidence: low-medium (replaces 12-02's "60+ s looks worse").*
 4. **Staying in one place/situation and escalating holds viewers.** League Night (bowling alley) has the best hold on IG (64%) **and on
    YouTube (32 s, 67%)**; Weather Man (54%), Register Four (52%), Bathroom Key (one bathroom, 51% of 68 s) vs location-hoppers Gas
    Station Sushi, Parade Balloon, Stampede (34–40% on IG). *Confidence: high (holds on two platforms).*
@@ -199,3 +203,4 @@ watch time; FB "reach" reads 0 for every reel (ignored).
 - 2026-12-02 (later): Bill says Instagram was down this morning (back within the hour). On Hold's low IG views (528 at 22 h) put down to the outage, not the video: removed as evidence from lessons 2 and 3 and experiment 5. Length rule kept (backed by Christmas Lights and Bill's own 35–50 s aim).
 - 2026-12-03: No new numbers from any platform. Instagram is disconnected from Metricool: Gift Wrap and Drive-Thru failed on IG (TT/YT/FB fine), Thermostat onward will fail on IG too until Bill reconnects; push sent. Lessons and rules unchanged (no new evidence). Experiment 5 paused (judged on IG); experiment 2 note updated.
 - 2026-12-04: **YouTube synced for the first time**: 18 Shorts, 842–1,313 views each (~20k total), 25 subscribers (biggest follower count). Instagram back: Bathroom Key 1,966 IG views at ~62 h (2nd best ever, 34 s avg watch = best), On Hold recovered to 1,352 (0 IG shares). IG 13 → 14, TikTok 5 → 7. Lesson 3 flipped to "60–75 s cuts don't lose views" (low-medium), lesson 4 → high (League Night best hold on YT too), lesson 8 rewritten (hook ≠ views, closes exp 4), new lesson 9 (YouTube steady + main follower source), lesson 7 updated (TikTok floor rising). Rules: line-1 rule now "name the relatable place", length rule reworded (no cutting strong lines to hit 60 s; 79–111 s flagged to Bill), YT rule added. Experiments 2 and 4 closed, 5 resumed.
+- 2026-12-05: No new numbers from any platform (all rows identical to 12-04) and no newer follower counts. All posts published OK (Buffet + Laundromat on all 4, Gift Wrap IG repost). Lessons, rules and experiments unchanged; experiment 5 waits for the first 80+ s cuts (Buffet, Laundromat) to sync.
