@@ -602,7 +602,7 @@ Dale drives off the lot, and at the first red light the whole goddamn transmissi
 So he leaves it in the intersection and walks back across the street, toward the tube man waving out front.
 
 ## 2026-12-03-D — The Pickle Jar
-status: approved
+status: scheduled 2026-12-06 10:00 CT (episode 28)
 caption share line: Send this to the person you hand every jar to.
 script:
 Dale can't open the pickle jar.
