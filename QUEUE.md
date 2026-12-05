@@ -624,7 +624,7 @@ Dale licks the pickle juice off the counter. It's the best damn thing he's ever 
 So he drives to the store and buys the biggest jar they've got, and the lid's already tightening itself on the ride home, the cocky prick.
 
 ## 2026-12-04-B — Mini Golf
-status: approved
+status: scheduled 2026-12-06 18:00 CT (episode 29)
 caption share line: Tag the friend who cheats at mini golf and swears they didn't.
 script:
 Dale and Gary play mini golf in Myrtle Beach, and Gary's cheating before they even pay.
