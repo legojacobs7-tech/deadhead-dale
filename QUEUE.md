@@ -622,3 +622,68 @@ Then Marge from next door walks in, eighty-four years old, pops it with two fing
 She says, you're welcome, sweet cheeks, and walks out with the whole jar, the thieving old bat.
 Dale licks the pickle juice off the counter. It's the best damn thing he's ever tasted.
 So he drives to the store and buys the biggest jar they've got, and the lid's already tightening itself on the ride home, the cocky prick.
+
+## 2026-12-04-B — Mini Golf
+status: approved
+caption share line: Tag the friend who cheats at mini golf and swears they didn't.
+script:
+Dale and Gary play mini golf in Myrtle Beach, and Gary's cheating before they even pay.
+Hole one is a windmill smoking a cigarette, and it hates every goddamn person here.
+Every time Dale putts, the windmill swats his ball into the parking lot, the spinning asshole.
+Gary kicks his ball in with his boot and writes down a one, the lying sack of shit.
+Hole six is a giant clown head. It chews Dale's ball, spits it out and says, needs salt, fatso.
+Hole nine is a pirate ship with real pirates, retired, and bitter as hell they ended up at a putt-putt.
+On hole twelve, Dale's ball rolls into the fake volcano, and the volcano erupts for real.
+Lava, ash, screaming families. The whole damn Pompeii thing.
+Two thousand years later, archaeologists dig Dale up, still crouched over his putter.
+They put him in a museum. The plaque says, Big Man, Losing At Mini Golf.
+A kid on a field trip taps the glass and says his grip's all wrong. The little shit's right.
+Dale cracks out of the ash, back on hole twelve. Gary didn't even notice he was gone, the self-centered prick.
+Hole eighteen eats the ball for good. The sign says Thanks For Playing, the thieving bastard.
+Dale reaches in up to his shoulder, and something down there shakes his hand. Hell of a grip.
+Final score: Gary eighteen, Dale four hundred and twelve. Gary gets the scorecard laminated.
+In the parking lot, Gary says, best two out of three, and pays for the next round with Dale's wallet.
+
+## 2026-12-04-C — Garbage Day
+status: approved
+caption share line: Send this to someone who's chased the garbage truck in their bathrobe.
+script:
+It's garbage day, Dale hears the truck two streets over, and he's still in his goddamn robe.
+He grabs the bin. There's a skunk inside in reading glasses, doing a crossword, mad as hell to be interrupted.
+One wheel falls off. Now he's dragging the bin down the street like a dead body.
+The garbage truck sees him coming, flips on its blinker and speeds up, the smelly bastard.
+Dale chases it in slippers. The skunk rides on the lid like a damn parade float, waving.
+The neighbors watch from their windows, sipping coffee and taking bets. Even the mailman bets against him, that two-faced shit.
+At the end of the block, the garbage truck spreads two big wings and takes off, honking, headed south for the winter.
+Dale follows it on foot for six hundred miles, the bin bumping behind him the whole goddamn way.
+He finds it at a landfill in Mississippi, where all the garbage trucks spend the winter.
+They're lying in the sun in a big circle, beeping softly whenever one of them rolls over.
+The lead truck says, buddy, it's December. We don't do pickups in December, so fuck off.
+Dale cries. The skunk sprays out of sympathy, and that's some nasty-ass sympathy.
+The trucks feel bad. They let him toss in one bag. It's the most beautiful crunch he's ever heard.
+He rides home on a recycling truck that lectures him about plastic the whole way, the preachy little prick.
+Back home, the bin is somehow full again, and the skunk finished the crossword, the smug striped asshole.
+Dale sits on the curb all night in his robe, staring down the road.
+Around six in the morning, two streets over, something starts beeping.
+
+## 2026-12-04-D — Backing In
+status: approved
+caption share line: Send this to someone who can't park when people are watching.
+script:
+It's two AM at a packed truck stop, and there's one parking spot left.
+It's between a cattle hauler and a trailer full of fireworks, and it's narrow as a goddamn hallway.
+Dale starts backing in, and every driver in the lot flips on his cab light to watch, like it's the fucking Super Bowl.
+A guy in a lawn chair does commentary on the CB, whispering like it's golf, the nosy bastard.
+Attempt one, Dale taps the fireworks. A rocket goes off and spells LOL over Rawlins, Wyoming.
+Attempt six, the cows start booing. One throws a beer can, the mouthy heifer.
+Attempt fourteen, Dale backs up so far he backs right into 1986.
+Same truck stop, same spot, and there's young Dale, full head of hair, backing in like a dumbass.
+Young Dale looks at old Dale and says, holy shit, I get fat?
+Old Dale says, and you never learn to back up, you mullet-headed punk.
+He shows him how and jackknifes into the diner. They're both terrible. It's genetic, goddamn it.
+Dale pulls forward hard, and he's back in tonight, with every cab light still on him.
+The CB guy whispers, he's lining it up... oh no. Oh hell no.
+He hits the cattle hauler. The cows climb out and wave him back like airport ground crew, the bossy bastards.
+He slides in perfect. Dead center. The whole lot honks, and the fireworks go off all at once out of pure damn joy.
+Then a trucker taps on his window: you're in my spot, pal. I just went in to take a shit.
+So Dale pulls out, drives eight hundred miles, and his butthole puckers at the next packed truck stop.
