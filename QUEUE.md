@@ -645,7 +645,7 @@ Final score: Gary eighteen, Dale four hundred and twelve. Gary gets the scorecar
 In the parking lot, Gary says, best two out of three, and pays for the next round with Dale's wallet.
 
 ## 2026-12-04-C — Garbage Day
-status: approved
+status: scheduled 2026-12-07 10:00 CT (episode 30)
 caption share line: Send this to someone who's chased the garbage truck in their bathrobe.
 script:
 It's garbage day, Dale hears the truck two streets over, and he's still in his goddamn robe.
