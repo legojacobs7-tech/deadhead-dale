@@ -667,7 +667,7 @@ Dale sits on the curb all night in his robe, staring down the road.
 Around six in the morning, two streets over, something starts beeping.
 
 ## 2026-12-04-D — Backing In
-status: approved
+status: scheduled 2026-12-07 18:00 CT (episode 31)
 caption share line: Send this to someone who can't park when people are watching.
 script:
 It's two AM at a packed truck stop, and there's one parking spot left.
