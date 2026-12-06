@@ -37,7 +37,7 @@ def lib(name, maxdur=2.2):
             a = a[:L].copy(); fade = int(0.3 * SR); a[-fade:] *= np.linspace(1, 0, fade)
         _lib[name] = a
     return _lib[name]
-LIBNAMES = ["honk", "flock", "crash", "cha", "ding", "buzz", "whoosh", "chomp", "ring", "burp", "horn", "siren", "party", "grind", "picfall", "sob", "sneeze"]
+LIBNAMES = ["honk", "flock", "crash", "cha", "ding", "buzz", "whoosh", "chomp", "ring", "burp", "horn", "siren", "party", "grind", "picfall", "sob", "sneeze", "beep"]
 SFX_SYN = {"crash": E.sfx_crash, "horn": E.sfx_horn, "whoosh": E.sfx_whoosh, "ding": E.sfx_ding, "buzz": E.sfx_buzz,
        "chomp": E.sfx_chomp, "ring": E.sfx_ring, "burp": E.sfx_burp, "pop": E.sfx_pop, "honk": sfx_honk, "cha": sfx_cha}
 
