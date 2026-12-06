@@ -1931,3 +1931,108 @@ Dale stands at the rail in his socks, a big sad man, watching his own shoes fall
 They kiss. The grandma cries. The lava lamp finally plays something else, and it's the Chicken Dance, for fuck's sake.
 At closing, the skate guy says they do this every Thursday, and the deposit's non-refundable, big guy.
 Next Thursday, Dale's first in line, with his size-fifteen foot already up on the counter.
+
+## Batch 2026-12-06
+
+Shaped by LEARNINGS.md: the two IG breakouts are public places everyone has been (Register Four 2,043, Bathroom Key 1,966) and one setting holds best on IG and YouTube (League Night 64% / 67%), so A, B, D and E are everyday outings (a mall parking garage, motel checkout, a pump that says "see cashier", the work white elephant) that stay put, show the absurd image by line 3, swerve ~35–45% in and come back; C is the at-home one (a frozen windshield). Length: recent cuts ran 76–111 s, past Bill's 35–50 s aim, so these are 17–18 short lines. Freshness (Bill, 11-30): Gary only in E, no geese, no horse, no cops/courts/lawyers/rent, no "since 19xx", no "son of a bitch"/"pissed the fuck off"; new towns (Knoxville, Reno, Bismarck, Barstow, Green Bay); new shapes (A: the car plays Marco Polo + climb to a guru, B: a siege, C: Dale is the giant monster to a tiny town + peace treaty, D: Dale as go-between for a divorced couple, E: gift steals turn into trench war + truce). Endings lead into line 1, never repeat it. Italic line = suggested caption share line (not voiced).
+
+### 2026-12-06-A — Level Four (outing, mall parking garage)
+_Share line: Tag the friend who has never once remembered where they parked._
+Dale walks out of the mall in Knoxville with one shopping bag and no goddamn clue where he parked.
+The garage has six levels, and every damn one of them looks exactly the same.
+He hits the panic button on his keys, and from somewhere far away, his truck yells, Marco.
+Dale yells, Polo. The truck yells back, colder, dumbass.
+On level two, every minivan in the row honks at once just to screw with him, the lying little shits.
+On level three, a family has been hunting for their Honda since Thanksgiving. They've got a campfire going and a dog they adopted out here.
+The dad draws Dale a map on a napkin. It's just a circle that says, fuck it.
+So Dale takes the stairs, and the stairs keep going. Level nine. Level forty. Level two hundred, and it's snowing.
+At the very top, a bearded old man in a robe sits cross-legged on the hood of a Buick, glowing like hell.
+He says, my son, the car is never lost. You are lost. Also, it's on level four, you absolute turd.
+Back on level four, Dale's spot is empty except for a note: went to the food court, you took too goddamn long.
+He finds his truck in line at the pretzel place, ordering a large, the greedy chrome hog.
+They have it out by the fountain. Fifteen years, the truck says, and Dale has never once remembered where the hell he left it.
+Dale says sorry. The truck says sorry. The pretzel guy cries into the cheese, and the mall walkers slow-clap like jackasses.
+At the exit, the ticket says four hundred bucks for four days, and the gate arm goes up halfway and laughs at him, the skinny little prick.
+Ten miles down the road, Dale realizes he left his shopping bag at the pretzel place, goddamn it.
+So he drives back, parks without looking at a single sign, and heads inside to get it.
+
+### 2026-12-06-B — Late Checkout (outing, motel)
+_Share line: Send this to the friend who treats checkout time like a suggestion._
+It's ten fifty-eight at a motel in Reno, checkout's at eleven, and Dale is not getting his ass out of this bed.
+Somebody knocks. Housekeeping. Dale yells, five more minutes, which is a goddamn lie and they both know it.
+The Do Not Disturb sign turns around on the doorknob and says, buddy, I'm a piece of cardboard, I can only do so much.
+Knock two. It's a badger in a tiny apron who's cleaned forty rooms today, and she does not have time for this shit.
+Dale shoves the dresser in front of the door. The dresser says, oh, now you need me, after you put your nasty-ass boots on me all night.
+The front desk calls: the bill goes up a dollar a minute, you freeloading dingus.
+By noon, every housekeeper in Nevada is in the parking lot, carts lined up like tanks, and they are not fucking around.
+They build a catapult and fire ten thousand tiny shampoo bottles at room one-fourteen.
+Dale fights back with the coffee maker, but it only shoots brown water about four inches, the useless plastic shit.
+The siege lasts three days. Dale lives on the complimentary mint. It's the worst damn mint in America.
+On day three, the ice bucket waves a white washcloth and walks out on him, the spineless little shit bucket.
+Dale finally opens the door. The badger walks in, slow, and grabs the corner of his blanket.
+She rips it off in one move, like a magician with a tablecloth, and there's Dale in his boxers in front of all of Nevada.
+The housekeepers lower their carts. Somebody plays taps on a kazoo. Hell of a moment.
+The bill is eleven hundred dollars, plus forty for the mint, the money-grubbing shitheads.
+Dale works it off cleaning rooms with the badger for a week, scrubbing shit he will never talk about.
+On his last morning, he face-plants into the bed in room one-fourteen, and the clock says ten fifty-eight.
+
+### 2026-12-06-C — The Windshield (at home, frozen morning)
+_Share line: Send this to someone scraping their windshield with a credit card right now._
+It's six AM in Bismarck, Dale's late for work, and his windshield is frozen solid.
+The ice is four inches thick, and the scraper is inside the truck, which is some real dumbass planning.
+He starts hacking at it with a spatula, and a tiny man in a parka pops out of a hole in the ice, fishing.
+The tiny man says, hey, asshole, you're scaring the fish.
+There's a whole tiny town up there: little shacks, a little bar, a little church, and a guy on a tiny snowmobile flipping Dale off.
+Every time Dale scrapes, they scream and run. The tiny mayor names him the Spatula of Doom, the dramatic little shit.
+They send in the tiny army. Tiny tanks roll up the hood and fire frozen peas at his belly, and it stings like hell.
+Dale hides behind the mailbox and calls his mom. She's eighty-one. She says, use the defrost, dumbass, and hangs up.
+But the defrost would melt the whole damn town. The bar. The church. The tiny guy who still hasn't caught a goddamn fish.
+Dale crawls in through the passenger window ass-first and stares at that defrost button for an hour, sweating.
+The tiny mayor climbs onto the wiper with a white flag and asks for peace talks, the sneaky little weasel.
+They sign a treaty on a gum wrapper: Dale gets one hole the size of a quarter to see through, and they keep the rest of the windshield forever.
+He drives to work looking through the quarter, doing seventy, scared shitless.
+He takes out a snowman, two mailboxes, and the front window of a donut shop, and the donuts were fucking delicious.
+His boss says he's three hours late and he's fired. The tiny mayor leans out the hole and tells the boss to go fuck himself.
+That night it's twenty below, and Dale can't sleep, worrying about his little bastards out there.
+Next morning, he oversleeps, grabs the spatula and a thermos of cocoa, and runs out the front door.
+
+### 2026-12-06-D — See Cashier (outing, gas pump)
+_Share line: Tag someone whose card gets "see cashier" at the pump every single time._
+Dale's at a gas station outside Barstow, he swipes his card at pump six, and the screen says, see cashier.
+Inside, the cashier is an old parrot on a perch who says, card's fine, go pump, fatass.
+Back outside, the pump says, see cashier, with a little frowny face, the passive-aggressive bitch.
+Trip three, the parrot says, oh, she's doing this again? Tell her I'm not talking to her.
+Turns out pump six and the parrot were married for eleven years, and it ended like shit.
+Now Dale's walking messages back and forth across the lot like a fat, sweaty, goddamn mailman.
+The pump says he never once changed her receipt paper. The parrot says she never once shut the hell up about it.
+Dale books them couples therapy, and the only therapist in town is the automatic car wash out back.
+So all three of them roll through on the deluxe. Hot wax. Spinning brushes. The car wash asks, and how does that make you feel?
+Everybody comes out soaking wet and bawling their goddamn eyes out.
+Then the ice chest out front admits it's been in love with the pump this whole time, the creepy frozen shit.
+The parrot throws a roll of quarters at it. The air hose tries to break it up and gets beaned with a can of jerky.
+Dale stands in the middle of the lot and yells, I just want forty bucks of diesel, you crazy assholes!
+Silence. Even the hot dog roller stops rolling.
+The pump and the parrot renew their vows by the propane cage, and Dale is the best man, for fuck's sake.
+The ice chest cries all night. Hell, everybody cries.
+As a wedding gift, the pump fills Dale's tank for free, and it lasts exactly four hundred miles in one big dumb circle.
+He coasts back in on fumes, rolls up to pump six, and pulls out his card.
+
+### 2026-12-06-E — White Elephant (night out, the work Christmas party, Gary)
+_Share line: Tag the coworker who steals the good gift at white elephant every year._
+It's the trucking company Christmas party in Green Bay, and it's time for the goddamn white elephant.
+Twenty-dollar limit, three steals per gift, and dispatch takes it way too fucking seriously.
+Gary opens a singing fish on a plaque, and it sings a whole song about what a cheap bastard Gary is.
+Dale unwraps a fruitcake. It's breathing. Heavy.
+Linda from billing steals it in two seconds and cradles it like a baby, the crazy-ass psycho.
+Dale gets stuck with a candle that smells exactly like Gary's left boot, and the candle knows it, the stinky waxy shit.
+Then the last gift gets opened: a heated toilet seat. The whole room goes dead quiet.
+It gets stolen once. Twice. On the third steal, a dispatcher tackles a forklift driver, and holy shit, it's war.
+They dig trenches between the buffet tables. The cheese ball is a land mine. Nobody's safe, not even the damn intern.
+Dale spends the night in a foxhole behind the punch bowl with Gary's singing fish, who sings to keep his spirits up, the brave little bastard.
+At midnight, somebody on the other side starts singing Silent Night, and both sides climb out and split the cheese ball like civilized assholes.
+But the heated toilet seat is sick of being fought over. It unplugs itself and walks right out into the snow.
+Dale finds it in the parking lot, steaming in the dark, warm as hell.
+It says, every year it's the same shit. Nobody wants me for me.
+Dale sits down on it. It's the warmest, most beautiful moment of his whole goddamn life.
+Back inside, Gary goes home with the fruitcake, the fish, the candle, and Dale's truck keys, the sticky-fingered dickweed.
+So next December, Dale shows up an hour early, with a heated toilet seat under his arm and a plan.
