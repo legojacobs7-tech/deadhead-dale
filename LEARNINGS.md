@@ -23,8 +23,10 @@ Ages as of the date in "Checked". IG = Instagram, TT = TikTok, YT = YouTube Shor
 **Data freshness (12-07 07:40 CT): no platform synced since yesterday — every IG, TikTok, Facebook and YouTube row is identical to 12-06.**
 IG reels are frozen at 12-04 for the 5th day (nothing after Bathroom Key); YouTube Shorts frozen at the 12-04 first sync; TikTok through Manager,
 Facebook through Middle Seat. Followers: no newer counts (IG 14 dated 12-03, TikTok 8 dated 12-05, YT 25 dated 12-04, FB 2 dated 12-04).
-Publishing is fine: Pickle Jar (12-06 10:00) and Mini Golf (12-06 18:00) live on all 4; Thermostat IG repost live 12-06 2 PM; Garbage Day,
-Backing In and the Karaoke IG repost pending today. (Standing notes: IGRE27 retention comes back empty, so "Retention" = avg watch ÷ length.
+**Publishing problem (corrected 12-07 10:30 after Bill checked):** Metricool marks Pickle Jar and Mini Golf "Published" on TikTok with links, but
+Bill says nothing new has appeared on TikTok for over a day (TikTok analytics also stop at Manager, 12-05 18:04) → UNCONFIRMED. Garbage Day (12-07 10:00)
+stuck at "publishing" on all 4 for 25+ min and not on IG → FAILED so far. Bill says Metricool shows 5 posts left on his plan. From now on the stats run
+checks each post per network and never trusts Metricool's "Published" label. (Standing notes: IGRE27 retention comes back empty, so "Retention" = avg watch ÷ length.
 FB reels give no share/save counts; TikTok gives no watch time; FB "reach" reads 0 and is ignored.)
 
 | Ep | Title | Style | Length | Posted (CT) | Platform | Views | Reach | Likes | Comments | Shares | Saves | Avg watch | Retention | 3-s hold | Checked |
@@ -222,3 +224,4 @@ FB reels give no share/save counts; TikTok gives no watch time; FB "reach" reads
 - 2026-12-05: No new numbers from any platform (all rows identical to 12-04) and no newer follower counts. All posts published OK (Buffet + Laundromat on all 4, Gift Wrap IG repost). Lessons, rules and experiments unchanged; experiment 5 waits for the first 80+ s cuts (Buffet, Laundromat) to sync.
 - 2026-12-06: TikTok and Facebook synced (TikTok through Manager, FB through Middle Seat); Instagram reels and YouTube Shorts still frozen at the 12-04 numbers. TikTok 7 → 8, FB 1 → 2 followers. First 80+ s numbers: Karaoke/Buffet/Laundromat get 270–293 on TikTok (same band as 63–79 s cuts) but 2–7 s avg watch on FB. Lesson 3 gets the TikTok read (confidence unchanged), lesson 6 updated, lesson 7 → medium (11 straight TikToks at 259–398). Length rule reworded; experiment 5 still open (needs IG/YT). All posts published OK. Queue has nothing approved after Backing In (12-07 18:00).
 - 2026-12-07: No new numbers from any platform (all rows identical to 12-06) and no newer follower counts; IG reels and YT Shorts frozen at 12-04 for a 3rd straight day. All posts published OK (Pickle Jar + Mini Golf on all 4, Thermostat IG repost). Lessons, rules and experiments unchanged; experiment 5 still waits on IG/YT. Queue: Adult Skate + Counting Sheep scheduled 12-08.
+- 2026-12-07 (10:30): Correction — Bill reports TikTok hasn't shown a new post for over a day and Garbage Day isn't on Instagram. Pickle Jar/Mini Golf TikTok marked unconfirmed, Garbage Day stuck "publishing" on all 4. Stats run now verifies every post per network instead of trusting "Published" (Bill's call).
