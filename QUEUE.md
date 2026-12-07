@@ -689,7 +689,7 @@ Then a trucker taps on his window: you're in my spot, pal. I just went in to tak
 So Dale pulls out, drives eight hundred miles, and his butthole puckers at the next packed truck stop.
 
 ## 2026-12-05-E — Adult Skate
-status: approved
+status: scheduled 2026-12-08 10:00 CT (episode 32)
 caption share line: Tag the friend who spends all of skate night holding the wall.
 script:
 It's adult skate night at the roller rink in Erie, and Dale's renting a pair of skates.
