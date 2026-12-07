@@ -2036,3 +2036,107 @@ It says, every year it's the same shit. Nobody wants me for me.
 Dale sits down on it. It's the warmest, most beautiful moment of his whole goddamn life.
 Back inside, Gary goes home with the fruitcake, the fish, the candle, and Dale's truck keys, the sticky-fingered dickweed.
 So next December, Dale shows up an hour early, with a heated toilet seat under his arm and a plan.
+
+## Batch 2026-12-07
+
+Shaped by LEARNINGS.md: the two IG breakouts are public places everyone has been (Register Four 2,043, Bathroom Key 1,966) and one setting holds best on IG and YouTube (League Night 64% / 67%), so A, B, C and E are everyday outings (the bank drive-up tube, VFW bingo, the truck-stop claw machine, a stuck elevator) that stay put, show the absurd image by line 2–3, swerve ~35–45% in and come back; D is the at-home one (the Wi-Fi's down). Length: 17–18 short lines. Freshness (Bill, 11-30): no Gary, no horse, one goose (E, a cameo), cops/courts only as C's claw-machine prison, "since 19xx" only in D; new towns (Wichita Falls, Dubuque, Effingham, Montana, Spokane); new shapes (A: sucked through the pipes and back, B: exiled across the street and comes back, C: prison break, D: follow the cable to the source, E: trapped strangers form a government). Only callback: Marge from Pickle Jar (B). Endings lead into line 1, never repeat it. Italic line = suggested caption share line (not voiced).
+
+### 2026-12-07-A — The Drive-Up Tube (errand, bank drive-up lane)
+_Share line: Send this to the friend who still doesn't know how the bank tube works._
+Dale pulls into the bank drive-up lane in Wichita Falls to cash one goddamn check.
+The teller behind the glass is a catfish in a cardigan, and she talks through the speaker in bubbles, slow as hell.
+Dale puts the check in the plastic tube, hits send, and the tube spits it right back in his face like a little bitch.
+Second try, the tube sucks in the check, his wallet, his sunglasses and the left half of his mustache, the greedy bastard.
+The catfish says she'll need two forms of ID. Dale says the tube just ate both of them, you slimy-ass bottom feeder.
+So he climbs into the tube himself. It takes forty minutes, a whole tub of butter, and the lady in the next lane films the whole damn thing.
+Whoosh. The tube doesn't go to the bank. It goes everywhere.
+He shoots out in a hospital lab, the back room of a warehouse store, and a submarine off Florida, where nobody's even surprised, the jaded bastards.
+Deep under the city, a tired old groundhog in a hard hat runs every tube by himself, and he's lonely as shit.
+He's wearing the other half of Dale's mustache. It looks better on him, the furry little prick.
+They play poker by flashlight for a week. Dale loses his boots, his truck, and his whole damn dignity, in that order.
+The groundhog cries when Dale says he has to go, then shoves him back up the pipe with a plunger, ass-first.
+Dale pops out of the drive-up slot into the catfish's lap, buttered, barefoot and half-mustached as hell.
+She doesn't even blink. She says, sir, you'll need to fill out a deposit slip, the cold-blooded bitch.
+He fills it out, and the check bounces. It's from his own goddamn account.
+Now every morning, a little postcard from the groundhog shoots out of Dale's toilet. It always says, miss you, fat-ass.
+Two weeks later, it's payday, so Dale borrows the groundhog's go-kart and puts on his blinker.
+
+### 2026-12-07-B — Bingo Night (night out, VFW hall, Marge callback)
+_Share line: Tag the friend who plays forty bingo cards and still yells at the caller._
+It's bingo night at the VFW hall in Dubuque, and Dale's got one card and one dauber, like a goddamn rookie.
+Next to him, Marge, the eighty-four-year-old who opened his pickle jar, is playing forty cards with her eyes shut and a cigarette going, not giving a single shit.
+The caller is a ping-pong ball with a tiny microphone, and it keeps calling its own number, the self-centered little prick.
+Dale's dauber is so damn nervous it pees purple ink down his arm every time a number gets called.
+Marge wins a ham. Marge wins a toaster. Marge wins a timeshare in Branson and doesn't even look up, the ruthless old buzzard.
+Dale needs O-seventy-one. The ball calls O-seventeen, and Dale yells BINGO so loud the ham falls off the table.
+False bingo. The hall goes dead quiet, and Marge stubs her cigarette out on his card, slow as hell.
+By VFW law, six grandmas carry him out the back door like a canoe and chuck his fat ass in a snowbank.
+Across the street, the Elks Lodge is having bingo too, and over there, the balls are bowling balls and the daubers are paint rollers.
+The caller is a moose head on the wall that still thinks it's alive, and nobody has the balls to tell him.
+Dale wins nine games straight. A jet ski. A fax machine. A live alpaca named Doreen who spits right in his face, the ungrateful bitch.
+But it doesn't feel right. The bikers over there are nice to him, and that's no damn fun.
+So he drags the jet ski and Doreen back across the street through the goddamn snow.
+Marge stares at him for a long time. Then she slides one card his way, and Doreen spits on her.
+Marge spits right back, dead center, and now they're best friends, which scares the shit out of everybody.
+Last game, Dale needs one number. The ping-pong ball calls its own number again, and Marge wins another fucking ham.
+Next Tuesday at seven, Dale ties Doreen up by the door, cracks his knuckles, and walks in.
+
+### 2026-12-07-C — The Claw (trucking, truck-stop claw machine)
+_Share line: Tag the friend who spent forty bucks on the claw machine for a three-dollar bear._
+Dale's at a truck stop in Effingham, Illinois, with a pocket full of quarters, standing at the claw machine by the door.
+Inside, a stuffed bear with one button eye presses his face to the glass and mouths, get me the fuck out of here.
+Dale drops in a quarter. The claw comes down, pats the bear on the head, and goes right back up, the weak-ass tease.
+The claw says it's got arthritis in all three fingers, so Dale can kiss its shiny metal ass.
+Forty dollars later, the cashier is selling him quarters by the bucket and laughing at him, the greedy-ass vulture.
+So Dale crawls up the prize chute himself, and it's a tight goddamn fit.
+Inside, it's a prison yard. Stuffed animals in little orange jumpsuits lift weights made out of gumballs.
+The claw is the warden, swinging overhead with a searchlight, and he hates every one of them, the bald metal prick.
+The bear's been in there eleven years. He's got ketchup tattoos and a shank he made out of a Slim Jim, the scary little shit.
+A rubber duck runs the black market. Two quarters gets you a cigarette and a story you didn't want, the creepy bastard.
+They plan a breakout. Dale's the distraction, so he gets stuck in the coin slot on purpose and screams like hell.
+The bear and four hundred plushies pour out of the prize chute and run for the semis in the parking lot.
+The claw grabs Dale by the belt and holds him up at the glass for the whole truck stop to see, like a goddamn trophy.
+A little kid drops in one quarter and wins him on the first try. Lucky little shit.
+The kid's dad says, absolutely not, we're not taking that sweaty bastard home, and drops him in the trash.
+Out in the lot, the bear salutes him from the passenger seat of a reefer headed to Florida, free as hell.
+A week later, Dale's back through Effingham, pockets jingling, swearing to God he's only stopping for coffee.
+
+### 2026-12-07-D — Have You Tried Turning It Off (at home, the Wi-Fi)
+_Share line: Send this to the person who's the IT guy for their whole family._
+The Wi-Fi's down at Dale's house again, right in the middle of his goddamn show.
+The router is blinking orange and lying on its back on the carpet like a teenager, saying it just needs some space, Dad.
+Dale unplugs it and plugs it back in. The router says, wow, real mature, you big hairy asshole.
+He reads the manual. It's four hundred pages of one guy saying it's not his fucking problem.
+The smart fridge is still online somehow, streaming Dale's show without him and eating his ham, the smug cold bastard.
+So Dale follows the cable out of the wall, across the yard and under the neighbor's fence, in his goddamn slippers.
+It runs through a cornfield, over a river and straight through a waffle place where nobody looks up from their hash browns.
+Three states later, it goes into a little shed in the middle of Montana.
+Inside, an old man on an exercise bike is pedaling the entire internet, and he's been at it since 1994.
+His name is Earl. He stopped for one sip of coffee, and the whole country lost its shit.
+Earl's legs are the size of telephone poles, and he's tired as hell.
+Dale says, hop off, Earl, I got this. He pedals for three hours, and somewhere a guy in Delaware finishes his video, the ungrateful prick.
+Earl takes his first nap in thirty years, snoring like a busted leaf blower.
+Dale's thighs are on fire, and every cat video in America is running through his sweaty ass.
+Earl wakes up and tells him he's got the best damn calves he's ever seen, and they hug like two sweaty idiots.
+Dale walks home along the cable for three days and drops onto his couch just as the router turns green.
+Then, way out in Montana, Earl reaches for his coffee.
+
+### 2026-12-07-E — Stuck Between Floors (errand, the elevator, goose cameo)
+_Share line: Tag the person who mashes the close-door button like it actually works._
+Dale gets on the elevator in an office building in Spokane, and all he needs is the third goddamn floor.
+A giraffe ducks in behind him, folds its neck like a lawn chair, and steps right on his foot, the gangly bastard.
+On two, a whole mariachi band squeezes in, mid-song, and they are not stopping for shit.
+Then a guy with forty pizzas, a bride, and a goose in a business suit with a briefcase who won't say a damn word.
+Dale mashes the close-door button, and a tiny voice inside it says, I'm fake, dumbass. I've always been fake.
+Between three and four, the elevator jerks to a stop, the lights go out, and the band keeps playing in the dark, which is somehow fucking worse.
+Within an hour they've formed a government. The pizza guy is king, because he's got the goddamn pizza.
+The goose is the tax man. He takes one slice from everybody and bites you if you whine, the feathered little prick.
+Dale starts a rebellion with the bride. She's been married four minutes and she's already over this shit.
+The rebellion fails. Dale gets banished to the corner right under the giraffe's ass.
+Day three, the elevator comes on the intercom: I'm not broken. I just needed a goddamn break from all of you.
+It says it's carried people up and down for forty years and nobody ever said thank you, not one asshole.
+Dale says thank you. The giraffe says thank you. The goose says nothing, because the goose is a dick.
+The elevator sniffles, the lights come on, and the band plays something so happy the bride cries her damn eyes out.
+Ding. Third floor. The office Dale needed has a sign on the door: closed today, tough shit.
+He takes the stairs back down, and he's wheezing like a busted accordion by the first landing.
+Next morning, he's back in the lobby with his form, and the elevator doors slide open real slow, like they've been waiting for him.
