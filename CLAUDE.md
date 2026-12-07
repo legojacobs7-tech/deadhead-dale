@@ -16,7 +16,8 @@ Instagram: @deadhead.dale, TikTok: @deadhead_dale, YouTube channel UCo6C8Hw84NQG
 
 ## Workflow
 - Ideas: every day 5 new full scripts are appended to IDEAS.md (dated batch, ids like 2026-11-23-A) and sent to Bill. Bill replies with the ones he wants (he may edit lines). Copy picked scripts into QUEUE.md with status `approved`, in his order.
-- Production: the nightly run fills the next two free slots (10:00 / 18:00 CT) with the first `approved` items in QUEUE.md, in order. Never invent and post a script Bill didn't pick. If the queue is empty, schedule nothing.
+- Production: the nightly run fills the next two free slots (10:00 / 18:00 CT) with the first `approved` items in QUEUE.md, in order. Never invent a new script at production time.
+- Running low (Bill, 2026-12-06): "if I don't select a video and we are running out in the queue, go ahead and randomly select one." When the production run finds fewer `approved` items than the slots it needs to fill, it picks the missing ones at random (random.SystemRandom) from existing IDEAS.md scripts. Only ideas from the last 7 days, never one already in QUEUE.md or EPISODES.md, and the freshness rules still apply (e.g. no two Gary or goose episodes back to back). It copies each pick into QUEUE.md as `status: approved (random pick, Bill didn't choose)`, makes it as usual, and says in its notification to Bill which one it picked at random. If there are no eligible ideas, it schedules nothing and tells Bill.
 - Episodes 1 and 2 are skipped; studio/ep1.py and ep2.py stay only as code examples.
 
 ## Learning from the numbers (Bill, 2026-11-25)
