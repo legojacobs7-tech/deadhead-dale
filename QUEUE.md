@@ -687,3 +687,88 @@ He hits the cattle hauler. The cows climb out and wave him back like airport gro
 He slides in perfect. Dead center. The whole lot honks, and the fireworks go off all at once out of pure damn joy.
 Then a trucker taps on his window: you're in my spot, pal. I just went in to take a shit.
 So Dale pulls out, drives eight hundred miles, and his butthole puckers at the next packed truck stop.
+
+## 2026-12-05-E — Adult Skate
+status: approved
+caption share line: Tag the friend who spends all of skate night holding the wall.
+script:
+It's adult skate night at the roller rink in Erie, and Dale's renting a pair of skates.
+The left skate wants to go left. The right skate wants to go to Canada. They bitch at each other like an old married couple.
+Dale rolls onto the floor and lands flat on his ass in front of forty people.
+A grandma in sequins laps him eleven times, backwards, flipping him off every single lap.
+He grabs the wall. The wall says, everybody grabs me, I'm not your goddamn mother.
+The DJ is a lava lamp in headphones, and it only plays the Hokey Pokey, the one-song jackass.
+Then the right skate wins. Dale shoots out the fire exit, down the hill and onto frozen Lake Erie at sixty miles an hour.
+A team of beavers playing hockey out there uses him as the goal, and they score on him all night, the toothy little shits.
+He crashes through an ice-fishing shack. The guy inside says, you scared off every fish in the lake, you rolling dumbass.
+It takes Dale four hours to waddle back up the hill, and when he gets inside, it's couples skate.
+Nobody will skate with him. Not the grandma. Not the lava lamp. Not even the damn wall.
+Then the left skate and the right skate unbuckle themselves and roll off together under the disco lights, the two-faced little bastards.
+Dale stands at the rail in his socks, a big sad man, watching his own shoes fall in love.
+They kiss. The grandma cries. The lava lamp finally plays something else, and it's the Chicken Dance, for fuck's sake.
+At closing, the skate guy says they do this every Thursday, and the deposit's non-refundable, big guy.
+Next Thursday, Dale's first in line, with his size-fifteen foot already up on the counter.
+
+## 2026-12-05-D — Counting Sheep
+status: approved
+caption share line: Send this to someone who's wide awake at 3 AM right now.
+script:
+It's three AM, Dale can't sleep, so he starts counting sheep.
+Sheep one jumps the fence. Sheep two jumps the fence. Sheep three trips and eats shit.
+Sheep four stops in mid-air and asks if he's tried melatonin, the smug little bitch.
+Sheep eleven is a goat in a sheep costume, and everybody's too damn polite to say anything.
+By sheep forty, they're in the bedroom for real, and sheep fifty-two lands on his bladder, so now he's gotta piss too.
+Then the fence pulls up its posts and walks off to the kitchen for a sandwich, the selfish prick.
+With nothing to jump, the sheep panic and jump over the moon instead, and Dale rides sheep ninety up there in his underwear.
+The moon still hasn't forgiven him for Tuesday. It says, well, look who it is, you fat bastard.
+Dale says, good to see you too, you big cheesy asshole.
+A cow is up there jumping the moon for a living, and she's a stuck-up pain in the ass about it.
+The sheep hold a vote on the moon, and they elect Dale the new fence.
+Back in the bedroom, Dale stands in his underwear with his arms out while two hundred sheep jump over him.
+Sheep two hundred and one kicks him square in the nuts. He counts it anyway.
+The alarm clock says, you've got forty minutes, champ. Even the clock's a dick.
+The sheep fall asleep in a pile on his bed, snoring like diesel engines.
+Dale lies on the floor, wide goddamn awake, stares at the ceiling, and pictures one fluffy little fence.
+
+## 2026-12-06-B — Late Checkout
+status: approved
+caption share line: Send this to the friend who treats checkout time like a suggestion.
+script:
+It's ten fifty-eight at a motel in Reno, checkout's at eleven, and Dale is not getting his ass out of this bed.
+Somebody knocks. Housekeeping. Dale yells, five more minutes, which is a goddamn lie and they both know it.
+The Do Not Disturb sign turns around on the doorknob and says, buddy, I'm a piece of cardboard, I can only do so much.
+Knock two. It's a badger in a tiny apron who's cleaned forty rooms today, and she does not have time for this shit.
+Dale shoves the dresser in front of the door. The dresser says, oh, now you need me, after you put your nasty-ass boots on me all night.
+The front desk calls: the bill goes up a dollar a minute, you freeloading dingus.
+By noon, every housekeeper in Nevada is in the parking lot, carts lined up like tanks, and they are not fucking around.
+They build a catapult and fire ten thousand tiny shampoo bottles at room one-fourteen.
+Dale fights back with the coffee maker, but it only shoots brown water about four inches, the useless plastic shit.
+The siege lasts three days. Dale lives on the complimentary mint. It's the worst damn mint in America.
+On day three, the ice bucket waves a white washcloth and walks out on him, the spineless little shit bucket.
+Dale finally opens the door. The badger walks in, slow, and grabs the corner of his blanket.
+She rips it off in one move, like a magician with a tablecloth, and there's Dale in his boxers in front of all of Nevada.
+The housekeepers lower their carts. Somebody plays taps on a kazoo. Hell of a moment.
+The bill is eleven hundred dollars, plus forty for the mint, the money-grubbing shitheads.
+Dale works it off cleaning rooms with the badger for a week, scrubbing shit he will never talk about.
+On his last morning, he face-plants into the bed in room one-fourteen, and the clock says ten fifty-eight.
+
+## 2026-12-05-C — The Paint Counter
+status: approved
+caption share line: Tag the person who has forty paint chips taped to the wall and still can't pick one.
+script:
+Dale's at the home store in Pensacola, and all he wants is plain goddamn beige.
+The paint chip wall has four thousand beiges, and every one has a name like Whispering Oat.
+Whispering Oat actually whispers. Sandy Regret is crying. Muted Biscuit tells him to fuck off.
+The guy at the paint counter is a mole in tiny glasses who loves his mixing machine more than his own kids.
+Dale hands him a chip. The mole says, that's not beige, that's Tuesday Afternoon, you uncultured ass.
+The mole hits shake, and the shaker grabs Dale too. Ninety seconds, full speed. Holy shit.
+He comes out beige. All of him. Mustache, belly, boots. Whispering Oat, top to bottom.
+He leans on a wall outside and disappears completely. A guy staples a Lost Dog poster right to his face.
+An art dealer in a turtleneck slaps a frame around him and ships his beige ass to a gallery in New York.
+Rich people stare at him for weeks. One says he's about the emptiness of the American dad, and another one cries, the pretentious dipshit.
+Dale sneezes at the big opening. The whole room screams, and the critics call it his best damn work.
+He hitchhikes home to Pensacola, and the mole says, well, you're beige now. Isn't that what you wanted, princess?
+So Dale paints the living room Whispering Oat, sits on his beige couch, and vanishes.
+His dog sits on him. The pizza guy sets the pizza on him. The walls whisper about him, the gossipy bitches.
+By the weekend the paint dries a shade darker, and now there's a big fat Dale-shaped spot on the wall.
+Dale sighs, grabs his keys and one paint chip, and heads back to the home store.
