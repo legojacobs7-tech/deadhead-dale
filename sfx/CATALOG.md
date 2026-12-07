@@ -1,0 +1,63 @@
+# SFX catalog
+
+Every name here can be used in an episode's `SFX` map (it must also be in `comp.LIBNAMES`).
+All are ElevenLabs `eleven_text_to_sound_v3` (flow 9QreWG26oQ6nGnhLBqxE), 1 take, silence-trimmed, mono 44.1 kHz.
+Read this before writing `SFX` for an episode and pick the sound that matches what's on screen.
+Bill (2026-12-06): "you need more and better sound effects, it seems to be the same few in every video."
+Before that day, whoosh (128 uses) and ding (122) were in almost every shot. See the SFX rules in CLAUDE.md.
+
+## Original set (2026-11-25)
+| name | sound |
+|------|-------|
+| honk | goose honk |
+| flock | flock of geese / birds |
+| crash | big crash |
+| cha | cash register cha-ching |
+| ding | bell ding |
+| buzz | wrong-answer buzzer |
+| whoosh | fast whoosh |
+| chomp | big bite |
+| ring | phone ring |
+| burp | burp |
+| horn | truck air horn |
+| siren | siren |
+| party | party horn / celebration |
+| grind | gears / machinery grinding |
+| picfall | something falling off the wall |
+| sob | crying |
+| sneeze | sneeze (2026-12-02) |
+| beep | backup-alarm beep (2026-12-04) |
+
+## Added 2026-12-06 (30 new)
+| name | sound | length |
+|------|-------|--------|
+| rimshot | ba-dum-tss drum sting | 1.3 s |
+| boing | cartoon spring | 0.7 s |
+| slide | slide whistle down (fail) | 1.7 s |
+| scratch | record scratch, everything stops | 1.3 s |
+| applause | small crowd applause + cheer | 2.5 s |
+| slowclap | one slow clap, others join | 5 s |
+| gasp | crowd gasps | 1 s |
+| laugh | small audience laugh | 1.7 s |
+| splat | wet splat | 0.6 s |
+| punch | cartoon punch thwack | 0.2 s |
+| glass | window shatters | 1.2 s |
+| thud | big body hits the floor | 0.8 s |
+| knock | three knocks on a door | 2 s |
+| slam | door slam | 0.7 s |
+| steps | heavy boots walking on concrete | 2.9 s |
+| baa | sheep baa | 1 s |
+| moo | cow moo | 1.4 s |
+| alarm | old bell alarm clock | 1.9 s |
+| snore | loud snoring | 2.7 s |
+| skates | roller skates rolling on wood | 2.3 s |
+| icecrack | ice cracking | 3.5 s |
+| catapult | catapult creak + launch thunk | 3.1 s |
+| kazoo | kazoo playing a sad bugle call (badly) | 7 s |
+| gurgle | coffee maker gurgling | 3.5 s |
+| shaker | paint-can shaker machine | 2.7 s |
+| camera | camera shutters + flashes | 3.5 s |
+| tada | cheesy game-show win fanfare | 1.4 s |
+| trombone | sad trombone wah-wah | 3.4 s |
+| bark | small dog barks twice | 1.9 s |
+| squeak | rubber squeak | 0.4 s |

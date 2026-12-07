@@ -41,6 +41,11 @@ Instagram: @deadhead.dale, TikTok: @deadhead_dale, YouTube channel UCo6C8Hw84NQG
    - Keep the caption itself clean of swears (platform reach); swearing lives in the video.
 9. Log the episode in EPISODES.md (number, title, script gist, post time) so jokes don't repeat.
 
-SFX library (sfx/*.wav): honk, flock, crash, cha, ding, buzz, whoosh, chomp, ring, burp, horn, siren, party, grind, picfall, sob.
+SFX library (sfx/*.wav): see sfx/CATALOG.md for every name and what it sounds like (18 originals + 30 added 2026-12-06).
 - Since 2026-11-25 these are real ElevenLabs sound effects (eleven_text_to_sound_v3, flow 9QreWG26oQ6nGnhLBqxE); the old synth set is kept in sfx/v1_synth/.
+- SFX variety (Bill, 2026-12-06: "you need more and better sound effects, it seems to be the same few in every video"). sfx/CATALOG.md lists every effect (48 as of 12-06). For each episode:
+  - Pick sounds that match the action on screen (a knock for a knock, a moo for a cow, a slam for a door), not a generic whoosh/ding.
+  - Use at least 12 different effects per episode, and at most 3 whooshes and 3 dings each.
+  - Before composing, generate 3–5 NEW effects specific to that script (ElevenLabs, 1 take, trim silence, save to sfx/, add to comp.LIBNAMES and CATALOG.md; add to comp.LONG if it needs more than 2.2 s). The library should keep growing with every episode.
+  - Comedy stings (rimshot, scratch, slide, trombone, tada, gasp, laugh) go on punchlines, but no more than about one every few lines.
 - SFX volume (Bill, 2026-11-25: they were "super loud"): comp.mix loudness-matches every cue to SFX_DB under the voice, caps cue gains at 1.0, and ducks SFX while Dale talks (SFX_DUCK). Bill then asked (same day) for "right in the middle" between the old loud mix and -14 dB, so it is now SFX_DB = -8 dB, SFX_DUCK = 0.7 (-3 dB). Don't change these without Bill asking. To add a new effect, generate it with ElevenLabs (1 take), trim silence, save as sfx/<name>.wav and add the name to comp.LIBNAMES.
