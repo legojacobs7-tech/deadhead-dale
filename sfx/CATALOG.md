@@ -61,3 +61,21 @@ Before that day, whoosh (128 uses) and ding (122) were in almost every shot. See
 | trombone | sad trombone wah-wah | 3.4 s |
 | bark | small dog barks twice | 1.9 s |
 | squeak | rubber squeak | 0.4 s |
+
+## Added 2026-12-07 (ep 32 Adult Skate)
+| name | sound | length |
+|------|-------|--------|
+| puck | hockey slapshot crack, puck into the net, goal horn | 2.9 s |
+| kiss | cartoon smooch "mwah" | 1.5 s |
+| splinter | man crashing through a wooden shed, planks splintering | 2.1 s |
+| organ | cheesy roller-rink organ jingle | 3.1 s |
+| exitdoor | fire-exit crash bar slammed open + door alarm | 1.1 s |
+
+## Added 2026-12-07 (ep 33 Counting Sheep)
+| name | sound | length |
+|------|-------|--------|
+| fencepull | fence posts yanked out of the dirt, creaky wooden steps walking off | 3.2 s used (9 s file) |
+| nutshot | cartoon groin kick thwack + tiny wheeze | 1.9 s |
+| dieselsnore | pile of sheep snoring like idling diesel engines | 3.5 s used (14 s file) |
+| gavel | gavel bangs three times, crowd murmurs approval | 2.6 s used |
+| hooves | herd of hooves clattering on a wooden floor, a few bleats | 3 s used (8 s file) |

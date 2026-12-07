@@ -29,7 +29,7 @@ def _speech_level(v, w=int(0.4 * 44100)):
 _lib = {}
 # Cues that need more than the default 2.2 s to land (a gag that plays out, not a hit).
 LONG = {"kazoo": 7.0, "slowclap": 5.0, "trombone": 3.5, "catapult": 3.2, "icecrack": 3.5, "camera": 3.5,
-        "gurgle": 3.5, "snore": 2.8, "steps": 2.9, "applause": 2.6}
+        "gurgle": 3.5, "snore": 2.8, "steps": 2.9, "applause": 2.6, "puck": 2.9, "organ": 3.1, "fencepull": 3.2, "dieselsnore": 3.5, "gavel": 2.6, "hooves": 3.0}
 def lib(name, maxdur=2.2):
     maxdur = LONG.get(name, maxdur)
     if name not in _lib:
@@ -42,7 +42,7 @@ def lib(name, maxdur=2.2):
         _lib[name] = a
     return _lib[name]
 LIBNAMES = ["honk", "flock", "crash", "cha", "ding", "buzz", "whoosh", "chomp", "ring", "burp", "horn", "siren", "party", "grind", "picfall", "sob", "sneeze", "beep",
-            "rimshot", "boing", "slide", "scratch", "applause", "slowclap", "gasp", "laugh", "splat", "punch", "glass", "thud", "knock", "slam", "steps", "baa", "moo", "alarm", "snore", "skates", "icecrack", "catapult", "kazoo", "gurgle", "shaker", "camera", "tada", "trombone", "bark", "squeak"]
+            "rimshot", "boing", "slide", "scratch", "applause", "slowclap", "gasp", "laugh", "splat", "punch", "glass", "thud", "knock", "slam", "steps", "baa", "moo", "alarm", "snore", "skates", "icecrack", "catapult", "kazoo", "gurgle", "shaker", "camera", "tada", "trombone", "bark", "squeak", "puck", "kiss", "splinter", "organ", "exitdoor", "fencepull", "nutshot", "dieselsnore", "gavel", "hooves"]
 SFX_SYN = {"crash": E.sfx_crash, "horn": E.sfx_horn, "whoosh": E.sfx_whoosh, "ding": E.sfx_ding, "buzz": E.sfx_buzz,
        "chomp": E.sfx_chomp, "ring": E.sfx_ring, "burp": E.sfx_burp, "pop": E.sfx_pop, "honk": sfx_honk, "cha": sfx_cha}
 
