@@ -20,12 +20,11 @@ Compare episodes at the same age (e.g. 48 h after posting), not raw totals — o
 
 Ages as of the date in "Checked". IG = Instagram, TT = TikTok, YT = YouTube Shorts, FB = Facebook Reels.
 
-**Data freshness (12-06 07:40 CT): TikTok and Facebook synced again; Instagram and YouTube did not.** IG reel rows are identical to
-12-04 for the 4th day (nothing after Bathroom Key, so the 12-04/05 IG reposts and Buffet → Manager have no IG numbers yet); YouTube per-Short
-numbers also unchanged since the 12-04 first sync (Thermostat/Karaoke listed with no numbers). New: TikTok through Let Me Talk to My Manager,
-Facebook through Middle Seat. Followers: TikTok 8 (dated 12-05), FB 2 (dated 12-04); IG 14 (12-03) and YT 25 (12-04) have no newer count.
-Publishing is fine: Middle Seat (12-05 10:00) and Manager (12-05 18:00) live on all 4; Drive-Thru IG repost live 12-05 2 PM; Pickle Jar,
-Mini Golf, Thermostat IG repost pending today. (Standing notes: IGRE27 retention comes back empty, so "Retention" = avg watch ÷ length.
+**Data freshness (12-07 07:40 CT): no platform synced since yesterday — every IG, TikTok, Facebook and YouTube row is identical to 12-06.**
+IG reels are frozen at 12-04 for the 5th day (nothing after Bathroom Key); YouTube Shorts frozen at the 12-04 first sync; TikTok through Manager,
+Facebook through Middle Seat. Followers: no newer counts (IG 14 dated 12-03, TikTok 8 dated 12-05, YT 25 dated 12-04, FB 2 dated 12-04).
+Publishing is fine: Pickle Jar (12-06 10:00) and Mini Golf (12-06 18:00) live on all 4; Thermostat IG repost live 12-06 2 PM; Garbage Day,
+Backing In and the Karaoke IG repost pending today. (Standing notes: IGRE27 retention comes back empty, so "Retention" = avg watch ÷ length.
 FB reels give no share/save counts; TikTok gives no watch time; FB "reach" reads 0 and is ignored.)
 
 | Ep | Title | Style | Length | Posted (CT) | Platform | Views | Reach | Likes | Comments | Shares | Saves | Avg watch | Retention | 3-s hold | Checked |
@@ -111,10 +110,12 @@ FB reels give no share/save counts; TikTok gives no watch time; FB "reach" reads
 | 24 | The Buffet | | 86 s | | FB | 208 | — | 0 | 0 | — | — | 2 s | 2% | — | 12-06 |
 | 25 | The Laundromat | | 111 s | | FB | 195 | — | 1 | 0 | — | — | 7 s | 6% | — | 12-06 |
 | 26 | The Middle Seat | | 88 s | | FB | 86 | — | 0 | 0 | — | — | 7 s | 8% | — | 12-06 (too early) |
-| 20, 21 | Gift Wrap, Drive-Thru (IG reposts) | | | 12-04, 12-05 14:00 | IG | published, not synced yet | | | | | | | | | 12-06 |
-| 24–27 | Buffet → Manager | | 86–111 s | 12-04 → 12-05 | IG, YT | published, not synced yet | | | | | | | | | 12-06 |
-| 27 | Let Me Talk to My Manager | | 98 s | 12-05 18:04 | FB | published, not synced yet | | | | | | | | | 12-06 |
-| 28–31 | Pickle Jar → Backing In | | 76–90 s | 12-06 → 12-07 | all 4 | scheduled (pending) | | | | | | | | | 12-06 |
+| 20, 21, 22 | Gift Wrap, Drive-Thru, Thermostat (IG reposts) | | | 12-04, 12-05, 12-06 14:00 | IG | published, not synced yet | | | | | | | | | 12-07 |
+| 24–27 | Buffet → Manager | | 86–111 s | 12-04 → 12-05 | IG, YT | published, not synced yet | | | | | | | | | 12-07 |
+| 27 | Let Me Talk to My Manager | | 98 s | 12-05 18:04 | FB | published, not synced yet | | | | | | | | | 12-07 |
+| 28, 29 | Pickle Jar, Mini Golf | | 90 s, 76 s | 12-06 10:00, 18:00 | all 4 | published, not synced yet | | | | | | | | | 12-07 |
+| 30, 31 | Garbage Day, Backing In | | 82 s, 83 s | 12-07 10:00, 18:00 | all 4 | scheduled (pending) | | | | | | | | | 12-07 |
+| 32, 33 | Adult Skate, Counting Sheep | | 83 s, 70 s | 12-08 10:00, 18:00 | all 4 | scheduled (pending) | | | | | | | | | 12-07 |
 
 **All-platform views (platforms with data):** Register Four 4,395 · One Screw 3,855 · Parade Balloon 3,539 · The Bathroom Key 3,445 · Thanksgiving 3,301 · Haircut 3,183 · League Night 3,147 · Memory Foam 3,137 · Gas Station Sushi 3,082 · Unexpected Goose 2,950 · Tuesday 2,907 · The Microwave 2,884 · On Hold 2,869 · The Stampede 2,848 · Christmas Lights 2,688 · Weather Man 2,657 · The Drive-Thru 1,593 · Gift Wrap 1,305 · The Laundromat 488 (TT+FB) · Karaoke Night 482 (TT+FB) · The Buffet 478 (TT+FB) · The Middle Seat 416 (TT+FB) · The Thermostat 404 (TT+FB) · Let Me Talk to My Manager 278 (TT).
 
@@ -138,6 +139,7 @@ FB reels give no share/save counts; TikTok gives no watch time; FB "reach" reads
 | 12-04 | **14** (+1, count dated 12-03) | **7** (+2, count dated 12-02) | **25** (first reading since 11-26; +21 net 11-26→12-01) | 1 | **YouTube is the biggest follower platform** |
 | 12-05 | 14 (no newer count) | 7 (no newer count) | 25 (no newer count) | 1 | no new follower data anywhere |
 | 12-06 | 14 (no newer count; 0/0 on 12-06) | **8** (+1, dated 12-05) | 25 (no newer count) | **2** (+1, dated 12-04) | TikTok and FB each +1 |
+| 12-07 | 14 (no newer count; 0/0 on 12-07) | 8 (no newer count) | 25 (no newer count) | 2 (no newer count) | no new follower data anywhere |
 
 ## Lessons (re-checked 2026-12-06 with fresh TikTok (24) and Facebook (23) numbers; IG (16 reels) and YouTube (18 Shorts) unchanged since 12-04)
 
@@ -190,7 +192,7 @@ FB reels give no share/save counts; TikTok gives no watch time; FB "reach" reads
   "Send/Tag this to someone who..." at that person.
 - Length: stay inside Bill's 15–25 short lines with no padding. Cuts up to ~75 s have not lost views on IG/YT (lesson 3) and 86–111 s hold
   on TikTok, so don't cut a strong line only to get under 60 s — but recent cuts run 76–111 s, past Bill's 35–50 s aim, and IG/YT haven't
-  reported on any of them yet (asked Bill 12-04, no answer yet).
+  reported on any of them yet (asked Bill 12-04, no answer yet; IG/YT still frozen 12-07).
 - YouTube titles: keep the hook-in-Title-Case format; YT is now the main follower source (lesson 9), so every Short goes out on YT.
 
 ## Experiments
@@ -201,7 +203,7 @@ FB reels give no share/save counts; TikTok gives no watch time; FB "reach" reads
 | 2 | 11-26 | Same video on IG, TikTok, YouTube Shorts and Facebook Reels | Views + followers per post, per platform | **closed 12-04**: IG most views + shares (24k / 16 reels, the breakouts); YT nearly as many views, very even, and the most followers (25); TikTok spiky with a rising floor; FB weakest (low watch time). Keep all four. |
 | 3 | 11-27 | Habit-style captions vs role/event captions | Shares at 48 h on IG | **closed 11-29**: no clear effect. |
 | 4 | 11-29 | Job/road opening vs at-home/annoyance opening | 3-s hold + shares at 48 h, IG | **closed 12-04**: at-home openings hook 3–6 pts better (On Hold 78.1%) but don't win views or shares; outings (Bathroom Key, Register Four) do. → lesson 8. |
-| 5 | 12-02 | Long cuts (63–111 s: Christmas Lights → Laundromat, already made) vs the 39–56 s episodes | IG + YT views at 48 h, avg watch, shares | **resumed 12-04** (IG back): 63–68 s so far fine on IG (Bathroom Key 1,966, 34 s watched); YT long Shorts ~15% lower but younger. Gift Wrap/Drive-Thru/Thermostat/Karaoke reach IG only as 2 PM reposts (12-04..07, noisier); the Buffet (86 s, 12-04) is the first 80+ s cut on all four. **12-06 TikTok read:** 86–111 s cuts get 270–293, same as 63–79 s (255–398), but 2 shares in 5 posts; FB avg watch 2–7 s. Waiting on IG/YT. Close ~12-08. |
+| 5 | 12-02 | Long cuts (63–111 s: Christmas Lights → Laundromat, already made) vs the 39–56 s episodes | IG + YT views at 48 h, avg watch, shares | **resumed 12-04** (IG back): 63–68 s so far fine on IG (Bathroom Key 1,966, 34 s watched); YT long Shorts ~15% lower but younger. Gift Wrap/Drive-Thru/Thermostat/Karaoke reach IG only as 2 PM reposts (12-04..07, noisier); the Buffet (86 s, 12-04) is the first 80+ s cut on all four. **12-06 TikTok read:** 86–111 s cuts get 270–293, same as 63–79 s (255–398), but 2 shares in 5 posts; FB avg watch 2–7 s. Waiting on IG/YT (still frozen 12-07). Close ~12-08, or extend if they stay frozen. |
 
 ## Change log
 
@@ -219,3 +221,4 @@ FB reels give no share/save counts; TikTok gives no watch time; FB "reach" reads
 - 2026-12-04: **YouTube synced for the first time**: 18 Shorts, 842–1,313 views each (~20k total), 25 subscribers (biggest follower count). Instagram back: Bathroom Key 1,966 IG views at ~62 h (2nd best ever, 34 s avg watch = best), On Hold recovered to 1,352 (0 IG shares). IG 13 → 14, TikTok 5 → 7. Lesson 3 flipped to "60–75 s cuts don't lose views" (low-medium), lesson 4 → high (League Night best hold on YT too), lesson 8 rewritten (hook ≠ views, closes exp 4), new lesson 9 (YouTube steady + main follower source), lesson 7 updated (TikTok floor rising). Rules: line-1 rule now "name the relatable place", length rule reworded (no cutting strong lines to hit 60 s; 79–111 s flagged to Bill), YT rule added. Experiments 2 and 4 closed, 5 resumed.
 - 2026-12-05: No new numbers from any platform (all rows identical to 12-04) and no newer follower counts. All posts published OK (Buffet + Laundromat on all 4, Gift Wrap IG repost). Lessons, rules and experiments unchanged; experiment 5 waits for the first 80+ s cuts (Buffet, Laundromat) to sync.
 - 2026-12-06: TikTok and Facebook synced (TikTok through Manager, FB through Middle Seat); Instagram reels and YouTube Shorts still frozen at the 12-04 numbers. TikTok 7 → 8, FB 1 → 2 followers. First 80+ s numbers: Karaoke/Buffet/Laundromat get 270–293 on TikTok (same band as 63–79 s cuts) but 2–7 s avg watch on FB. Lesson 3 gets the TikTok read (confidence unchanged), lesson 6 updated, lesson 7 → medium (11 straight TikToks at 259–398). Length rule reworded; experiment 5 still open (needs IG/YT). All posts published OK. Queue has nothing approved after Backing In (12-07 18:00).
+- 2026-12-07: No new numbers from any platform (all rows identical to 12-06) and no newer follower counts; IG reels and YT Shorts frozen at 12-04 for a 3rd straight day. All posts published OK (Pickle Jar + Mini Golf on all 4, Thermostat IG repost). Lessons, rules and experiments unchanged; experiment 5 still waits on IG/YT. Queue: Adult Skate + Counting Sheep scheduled 12-08.
