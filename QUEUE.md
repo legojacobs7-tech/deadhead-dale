@@ -710,7 +710,7 @@ At closing, the skate guy says they do this every Thursday, and the deposit's no
 Next Thursday, Dale's first in line, with his size-fifteen foot already up on the counter.
 
 ## 2026-12-05-D — Counting Sheep
-status: approved
+status: scheduled 2026-12-08 18:00 CT (episode 33)
 caption share line: Send this to someone who's wide awake at 3 AM right now.
 script:
 It's three AM, Dale can't sleep, so he starts counting sheep.
