@@ -20,110 +20,130 @@ Compare episodes at the same age (e.g. 48 h after posting), not raw totals — o
 
 Ages as of the date in "Checked". IG = Instagram, TT = TikTok, YT = YouTube Shorts, FB = Facebook Reels.
 
-**Data freshness (12-07 07:40 CT): no platform synced since yesterday — every IG, TikTok, Facebook and YouTube row is identical to 12-06.**
-IG reels are frozen at 12-04 for the 5th day (nothing after Bathroom Key); YouTube Shorts frozen at the 12-04 first sync; TikTok through Manager,
-Facebook through Middle Seat. Followers: no newer counts (IG 14 dated 12-03, TikTok 8 dated 12-05, YT 25 dated 12-04, FB 2 dated 12-04).
-**Publishing problem (corrected 12-07 10:30 after Bill checked):** Metricool marks Pickle Jar and Mini Golf "Published" on TikTok with links, but
-Bill says nothing new has appeared on TikTok for over a day (TikTok analytics also stop at Manager, 12-05 18:04) → UNCONFIRMED. Garbage Day (12-07 10:00)
-stuck at "publishing" on all 4 for 25+ min and not on IG → FAILED so far. Bill says Metricool shows 5 posts left on his plan. From now on the stats run
-checks each post per network and never trusts Metricool's "Published" label. (Standing notes: IGRE27 retention comes back empty, so "Retention" = avg watch ÷ length.
-FB reels give no share/save counts; TikTok gives no watch time; FB "reach" reads 0 and is ignored.)
+**Data freshness (12-08 07:40 CT): big catch-up sync.** Instagram reels synced for the first time since 12-04 (now through Mini Golf, 12-06 18:00, incl. the
+Gift Wrap / Drive-Thru / Thermostat 2 PM reposts); YouTube Shorts synced through Manager (12-05 18:00); TikTok and Facebook through Mini Golf.
+Followers: IG 18 (dated 12-06), TikTok 9 (12-06), YouTube 32 (12-07), FB 2 (12-04).
+**Publishing check (per post, per network, last 3 days):** 12-05 and 12-06 posts are confirmed on every network by analytics rows — **including Pickle Jar
+and Mini Golf on TikTok** (331 and 267 views), which 12-07 had as unconfirmed — except **Pickle Jar + Mini Golf on YouTube: UNCONFIRMED** (Metricool "Published"
+with links, no YT analytics row at ~38–46 h; YT is only synced through Manager, so probably lag). Garbage Day (12-07 10:00) is no longer stuck: Metricool
+now shows "Published" with links on all 4, as does Backing In (12-07 18:00) and the Karaoke IG repost — all under 24 h, too early for analytics to confirm.
+Adult Skate / Counting Sheep (12-08) and Late Checkout / Paint Counter (12-09) pending. (Standing notes: IGRE27 retention comes back empty, so "Retention" =
+avg watch ÷ length. FB reels give no share/save counts; TikTok gives no watch time; FB "reach" reads 0 and is ignored.)
 
 | Ep | Title | Style | Length | Posted (CT) | Platform | Views | Reach | Likes | Comments | Shares | Saves | Avg watch | Retention | 3-s hold | Checked |
 |----|-------|-------|--------|-------------|----------|-------|-------|-------|----------|--------|-------|-----------|-----------|----------|---------|
-| 3 | One Screw | story, geese, hardware store | 61 s | 11-23 10:10 | IG | 1,670 | 1,253 | 79 | 1 | 15 | 0 | 24.2 s | 40% | 73.0% | 12-04 (~261 h) |
-| 5 | Unexpected Goose | story, geese, grocery | 46 s | 11-24 10:08 | IG | 1,468 | 1,103 | 65 | 0 | 1 | 0 | 19.3 s | 42% | 69.3% | 12-04 (~237 h) |
-| 6 | Haircut | very random, raccoon barber | 39 s | 11-25 10:07 | IG | 1,378 | 1,090 | 43 | 1 | 2 | 3 | 14.4 s | 37% | 66.4% | 12-04 (~213 h) |
-| 7 | The Microwave | very random, objects with lives | 38 s | 11-25 18:03 | IG | 1,374 | 1,056 | 43 | 2 | 7 | 2 | 15.6 s | 41% | 67.0% | 12-04 (~206 h) |
-| 11 | Thanksgiving | very random, holiday | 49 s | 11-26 10:12 | IG | 1,335 | 1,059 | 74 | 2 | 2 | 2 | 18.4 s | 38% | 68.2% | 12-04 (~189 h) |
-| 14 | Parade Balloon | trucking + very random, 15 swears | 56 s | 11-26 18:07 | IG | 1,398 | 1,157 | 68 | 0 | 20 | 4 | 19.1 s | 34% | 72.6% | 12-04 (~181 h) |
-| 15 | The Stampede | trucking + random | 55 s | 11-27 10:12 | IG | 1,282 | 1,066 | 61 | 1 | 0 | 0 | 19.9 s | 36% | 72.0% | 12-04 (~165 h) |
-| 16 | Register Four | random, retail shift, goose | 53 s | 11-27 18:04 | IG | **2,043** | 1,453 | 87 | 0 | 13 | 3 | 27.3 s | 52% | 69.6% | 12-04 (~157 h) |
-| 12 | Memory Foam | very random, buying a mattress | 47 s | 11-28 10:05 | IG | 1,463 | 1,064 | 53 | 0 | 10 | 3 | 19.6 s | 42% | 69.6% | 12-04 (~141 h) |
-| 13 | League Night | very random, bowling night, goose | 48 s | 11-28 18:05 | IG | 1,555 | 1,234 | 64 | 0 | 19 | 1 | 30.7 s | 64% | 68.4% | 12-04 (~133 h) |
-| 9 | Gas Station Sushi | trucking + random | 39 s | 11-29 10:05 | IG | 1,474 | 1,178 | 32 | 0 | 13 | 3 | 15.7 s | 40% | 71.4% | 12-04 (~117 h) |
-| 10 | Weather Man | random, one TV studio, geese | 43 s | 11-29 18:04 | IG | 1,545 | 1,115 | 66 | 0 | 2 | 1 | 23.2 s | 54% | 71.9% | 12-04 (~109 h) |
-| 8 | Tuesday | random, at home, horse, goose | 39 s | 11-30 10:10 | IG | 1,417 | 1,097 | 92 | 1 | 7 | 5 | 18.4 s | 47% | 73.9% | 12-04 (~93 h) |
-| 17 | Christmas Lights | very random, holiday chore at home | 63 s | 11-30 18:05 | IG | 1,321 | 1,031 | 78 | 0 | 6 | 4 | 27.1 s | 43% | 75.2% | 12-04 (~85 h) |
-| 18 | On Hold | very random, phone errand at home | 68 s | 12-01 10:12 | IG | 1,352 | 1,023 | 56 | 0 | 0 | 0 | 27.0 s | 40% | 78.1% | 12-04 (~69 h) |
-| 19 | The Bathroom Key | trucking + very random, gas station | 68 s | 12-01 18:00 | IG | **1,966** | 1,184 | 83 | 1 | 9 | 0 | 34.4 s | 51% | 73.4% | 12-04 (~62 h) |
-| 3 | One Screw | | 61 s | | TT | 605 | — | 46 | 0 | 2 | — | — | — | — | 12-04 |
-| 5 | Unexpected Goose | | 46 s | | TT | 107 | — | 3 | 0 | 1 | — | — | — | — | 12-04 |
-| 6 | Haircut | | 39 s | | TT | 419 | — | 39 | 0 | 1 | — | — | — | — | 12-04 |
-| 7 | The Microwave | | 38 s | | TT | 92 | — | 4 | 0 | 0 | — | — | — | — | 12-04 |
-| 11 | Thanksgiving | | 49 s | | TT | 747 | — | 56 | 0 | 3 | — | — | — | — | 12-04 |
-| 14 | Parade Balloon | | 56 s | | TT | 709 | — | 74 | 0 | 3 | — | — | — | — | 12-04 |
-| 15 | The Stampede | | 55 s | | TT | 132 | — | 9 | 0 | 1 | — | — | — | — | 12-04 |
-| 16 | Register Four | | 53 s | | TT | **909** | — | 82 | 0 | 13 | — | — | — | — | 12-04 |
-| 12 | Memory Foam | | 47 s | | TT | 314 | — | 28 | 0 | 1 | — | — | — | — | 12-04 |
-| 13 | League Night | | 48 s | | TT | 256 | — | 10 | 1 | 2 | — | — | — | — | 12-04 |
-| 9 | Gas Station Sushi | | 39 s | | TT | 105 | — | 3 | 0 | 2 | — | — | — | — | 12-04 |
-| 10 | Weather Man | | 43 s | | TT | 103 | — | 5 | 0 | 0 | — | — | — | — | 12-04 |
-| 8 | Tuesday | | 39 s | | TT | 281 | — | 39 | 1 | 0 | — | — | — | — | 12-04 |
-| 17 | Christmas Lights | | 63 s | | TT | 301 | — | 19 | 0 | 2 | — | — | — | — | 12-04 |
-| 18 | On Hold | | 68 s | | TT | 274 | — | 26 | 0 | 2 | — | — | — | — | 12-04 |
-| 19 | The Bathroom Key | | 68 s | | TT | 372 | — | 51 | 0 | 1 | — | — | — | — | 12-04 |
-| 20 | Gift Wrap | | 63 s | | TT | 259 | — | 15 | 0 | 0 | — | — | — | — | 12-06 |
-| 21 | The Drive-Thru | | 75 s | | TT | 398 | — | 44 | 0 | 4 | — | — | — | — | 12-06 |
-| 22 | The Thermostat | | 79 s | | TT | 318 | — | 38 | 2 | 1 | — | — | — | — | 12-06 |
-| 23 | Karaoke Night | | 94 s | 12-03 18:03 | TT | 291 | — | 25 | 0 | 0 | — | — | — | — | 12-06 (~61 h) |
-| 24 | The Buffet | | 86 s | 12-04 10:07 | TT | 270 | — | 26 | 0 | 2 | — | — | — | — | 12-06 (~45 h) |
-| 25 | The Laundromat | | 111 s | 12-04 18:07 | TT | 293 | — | 21 | 0 | 0 | — | — | — | — | 12-06 (~37 h) |
-| 26 | The Middle Seat | | 88 s | 12-05 10:04 | TT | 330 | — | 32 | 0 | 0 | — | — | — | — | 12-06 (~22 h, too early) |
-| 27 | Let Me Talk to My Manager | | 98 s | 12-05 18:04 | TT | 278 | — | 25 | 1 | 0 | — | — | — | — | 12-06 (~14 h, too early) |
-| 3 | One Screw | | 61 s | | YT | 1,279 | — | 25 | 2 | 1 | — | 18 s | 30% | — | 12-04 (first sync) |
-| 5 | Unexpected Goose | | 46 s | | YT | 1,160 | — | 16 | 2 | 1 | — | 12 s | 26% | — | 12-04 (first sync) |
-| 6 | Haircut | | 39 s | | YT | 1,201 | — | 18 | 0 | 0 | — | 16 s | 41% | — | 12-04 (first sync) |
-| 7 | The Microwave | | 38 s | | YT | 1,189 | — | 7 | 1 | 0 | — | 15 s | 39% | — | 12-04 (first sync) |
-| 11 | Thanksgiving | | 49 s | | YT | 1,008 | — | 11 | 0 | 1 | — | 18 s | 37% | — | 12-04 (first sync) |
-| 14 | Parade Balloon | | 56 s | | YT | 1,166 | — | 26 | 2 | 3 | — | 21 s | 38% | — | 12-04 (first sync) |
-| 15 | The Stampede | | 55 s | | YT | 1,216 | — | 24 | 5 | 2 | — | 20 s | 36% | — | 12-04 (first sync) |
-| 16 | Register Four | | 53 s | | YT | 1,241 | — | 24 | 0 | 0 | — | 17 s | 32% | — | 12-04 (first sync) |
-| 12 | Memory Foam | | 47 s | | YT | 1,199 | — | 7 | 0 | 1 | — | 19 s | 40% | — | 12-04 (first sync) |
-| 13 | League Night | | 48 s | | YT | 1,137 | — | 12 | 0 | 1 | — | 32 s | 67% | — | 12-04 (first sync) |
-| 9 | Gas Station Sushi | | 39 s | | YT | 1,313 | — | 30 | 0 | 1 | — | 16 s | 41% | — | 12-04 (first sync) |
-| 10 | Weather Man | | 43 s | | YT | 1,008 | — | 15 | 1 | 0 | — | 17 s | 40% | — | 12-04 (first sync) |
-| 8 | Tuesday | | 39 s | | YT | 1,022 | — | 16 | 0 | 2 | — | 14 s | 36% | — | 12-04 (first sync) |
-| 17 | Christmas Lights | | 63 s | | YT | 1,028 | — | 30 | 1 | 2 | — | 21 s | 33% | — | 12-04 (first sync) |
-| 18 | On Hold | | 68 s | | YT | 1,057 | — | 14 | 0 | 2 | — | 21 s | 31% | — | 12-04 (first sync) |
-| 19 | The Bathroom Key | | 68 s | | YT | 895 | — | 12 | 2 | 0 | — | 23 s | 34% | — | 12-04 (first sync) |
-| 20 | Gift Wrap | | 63 s | | YT | 842 | — | 9 | 0 | 0 | — | 17 s | 27% | — | 12-04 (first sync) |
-| 21 | The Drive-Thru | | 75 s | | YT | 1,000 | — | 24 | 1 | 1 | — | 23 s | 31% | — | 12-04 (first sync) |
-| 3 | One Screw | | 61 s | | FB | 301 | — | 2 | 0 | — | — | 9 s | 15% | — | 12-04 |
-| 5 | Unexpected Goose | | 46 s | | FB | 215 | — | 5 | 0 | — | — | 8 s | 17% | — | 12-04 |
-| 6 | Haircut | | 39 s | | FB | 185 | — | 0 | 0 | — | — | 3 s | 8% | — | 12-04 |
-| 7 | The Microwave | | 38 s | | FB | 229 | — | 1 | 0 | — | — | 7 s | 18% | — | 12-04 |
-| 11 | Thanksgiving | | 49 s | | FB | 211 | — | 2 | 0 | — | — | 8 s | 16% | — | 12-04 |
-| 14 | Parade Balloon | | 56 s | | FB | 266 | — | 0 | 0 | — | — | 4 s | 7% | — | 12-04 |
-| 15 | The Stampede | | 55 s | | FB | 218 | — | 2 | 0 | — | — | 15 s | 27% | — | 12-04 |
-| 16 | Register Four | | 53 s | | FB | 202 | — | 0 | 0 | — | — | 9 s | 17% | — | 12-04 |
-| 12 | Memory Foam | | 47 s | | FB | 161 | — | 0 | 0 | — | — | 3 s | 6% | — | 12-04 |
-| 13 | League Night | | 48 s | | FB | 199 | — | 0 | 0 | — | — | 9 s | 19% | — | 12-04 |
-| 9 | Gas Station Sushi | | 39 s | | FB | 190 | — | 0 | 0 | — | — | 6 s | 15% | — | 12-04 |
-| 10 | Weather Man | | 43 s | | FB | 1 (stuck) | — | 0 | 0 | — | — | 0 s | 0% | — | 12-04 |
-| 8 | Tuesday | | 39 s | | FB | 187 | — | 1 | 0 | — | — | 3 s | 8% | — | 12-04 |
-| 17 | Christmas Lights | | 63 s | | FB | 38 | — | 0 | 0 | — | — | 2 s | 3% | — | 12-04 |
-| 18 | On Hold | | 68 s | | FB | 186 | — | 0 | 0 | — | — | 5 s | 7% | — | 12-04 |
-| 19 | The Bathroom Key | | 68 s | | FB | 212 | — | 0 | 0 | — | — | 4 s | 6% | — | 12-04 |
-| 20 | Gift Wrap | | 63 s | | FB | 204 | — | 0 | 0 | — | — | 3 s | 5% | — | 12-04 |
-| 21 | The Drive-Thru | | 75 s | | FB | 195 | — | 1 | 0 | — | — | 11 s | 15% | — | 12-04 |
-| 22 | The Thermostat | | 79 s | | FB | 86 | — | 0 | 0 | — | — | 11 s | 14% | — | 12-04 |
-| 23 | Karaoke Night | | 94 s | | FB | 191 | — | 0 | 0 | — | — | 10 s | 11% | — | 12-06 |
-| 24 | The Buffet | | 86 s | | FB | 208 | — | 0 | 0 | — | — | 2 s | 2% | — | 12-06 |
-| 25 | The Laundromat | | 111 s | | FB | 195 | — | 1 | 0 | — | — | 7 s | 6% | — | 12-06 |
-| 26 | The Middle Seat | | 88 s | | FB | 86 | — | 0 | 0 | — | — | 7 s | 8% | — | 12-06 (too early) |
-| 20, 21, 22 | Gift Wrap, Drive-Thru, Thermostat (IG reposts) | | | 12-04, 12-05, 12-06 14:00 | IG | published, not synced yet | | | | | | | | | 12-07 |
-| 24–27 | Buffet → Manager | | 86–111 s | 12-04 → 12-05 | IG, YT | published, not synced yet | | | | | | | | | 12-07 |
-| 27 | Let Me Talk to My Manager | | 98 s | 12-05 18:04 | FB | published, not synced yet | | | | | | | | | 12-07 |
-| 28, 29 | Pickle Jar, Mini Golf | | 90 s, 76 s | 12-06 10:00, 18:00 | all 4 | published, not synced yet | | | | | | | | | 12-07 |
-| 30, 31 | Garbage Day, Backing In | | 82 s, 83 s | 12-07 10:00, 18:00 | all 4 | scheduled (pending) | | | | | | | | | 12-07 |
-| 32, 33 | Adult Skate, Counting Sheep | | 83 s, 70 s | 12-08 10:00, 18:00 | all 4 | scheduled (pending) | | | | | | | | | 12-07 |
+| 3 | One Screw | story, geese, hardware store | 61 s | 11-23 10:10 | IG | 1,685 | 1,262 | 79 | 1 | 15 | 0 | 24.1 s | 40% | 73.0% | 12-08 (~357 h) |
+| 5 | Unexpected Goose | story, geese, grocery | 46 s | 11-24 10:08 | IG | 1,469 | 1,105 | 65 | 0 | 1 | 0 | 19.3 s | 42% | 69.3% | 12-08 (~333 h) |
+| 6 | Haircut | very random, raccoon barber | 39 s | 11-25 10:07 | IG | 1,383 | 1,094 | 43 | 1 | 2 | 3 | 14.3 s | 37% | 66.5% | 12-08 (~309 h) |
+| 7 | The Microwave | very random, objects with lives | 38 s | 11-25 18:03 | IG | 1,383 | 1,061 | 43 | 2 | 7 | 2 | 15.5 s | 41% | 66.9% | 12-08 (~301 h) |
+| 11 | Thanksgiving | very random, holiday | 49 s | 11-26 10:12 | IG | 1,338 | 1,062 | 74 | 2 | 2 | 2 | 18.4 s | 38% | 68.1% | 12-08 (~285 h) |
+| 14 | Parade Balloon | trucking + very random, 15 swears | 56 s | 11-26 18:07 | IG | 1,404 | 1,163 | 68 | 0 | 20 | 4 | 19.1 s | 34% | 72.5% | 12-08 (~277 h) |
+| 15 | The Stampede | trucking + random | 55 s | 11-27 10:12 | IG | 1,284 | 1,069 | 61 | 1 | 0 | 0 | 19.9 s | 36% | 71.9% | 12-08 (~261 h) |
+| 16 | Register Four | random, retail shift, goose | 53 s | 11-27 18:04 | IG | 2,063 | 1,466 | 88 | 0 | 16 | 4 | 27.3 s | 52% | 69.5% | 12-08 (~253 h) |
+| 12 | Memory Foam | very random, buying a mattress | 47 s | 11-28 10:05 | IG | 1,465 | 1,064 | 53 | 0 | 10 | 3 | 19.6 s | 42% | 69.6% | 12-08 (~237 h) |
+| 13 | League Night | very random, bowling night, goose | 48 s | 11-28 18:05 | IG | 1,561 | 1,238 | 64 | 0 | 19 | 1 | 30.7 s | 64% | 68.3% | 12-08 (~229 h) |
+| 9 | Gas Station Sushi | trucking + random | 39 s | 11-29 10:05 | IG | 1,476 | 1,180 | 32 | 0 | 13 | 3 | 15.7 s | 40% | 71.5% | 12-08 (~213 h) |
+| 10 | Weather Man | random, one TV studio, geese | 43 s | 11-29 18:04 | IG | 1,548 | 1,117 | 66 | 0 | 2 | 1 | 23.1 s | 54% | 71.9% | 12-08 (~205 h) |
+| 8 | Tuesday | random, at home, horse, goose | 39 s | 11-30 10:10 | IG | 1,432 | 1,107 | 92 | 1 | 7 | 5 | 18.4 s | 47% | 73.8% | 12-08 (~189 h) |
+| 17 | Christmas Lights | very random, holiday chore at home | 63 s | 11-30 18:05 | IG | 1,327 | 1,036 | 78 | 0 | 6 | 4 | 27.1 s | 43% | 75.1% | 12-08 (~181 h) |
+| 18 | On Hold | very random, phone errand at home | 68 s | 12-01 10:12 | IG | 1,357 | 1,026 | 56 | 0 | 0 | 0 | 27.0 s | 40% | 78.1% | 12-08 (~165 h) |
+| 19 | The Bathroom Key | trucking + very random, gas station | 68 s | 12-01 18:08 | IG | 1,982 | 1,202 | 84 | 1 | 9 | 1 | 34.3 s | 50% | 73.4% | 12-08 (~157 h) |
+| 20 | Gift Wrap | very random, holiday chore, Gary | 63 s | 12-04 14:07 (repost) | IG | 1,504 | 1,107 | 61 | 1 | 2 | 1 | 28.5 s | 45% | 79.0% | 12-08 (~89 h) |
+| 21 | The Drive-Thru | trucking + very random, drive-thru | 75 s | 12-05 14:05 (repost) | IG | 1,619 | 1,203 | 50 | 0 | 8 | 1 | 32.9 s | 44% | 80.7% | 12-08 (~65 h) |
+| 22 | The Thermostat | very random, at home, Gary | 79 s | 12-06 14:08 (repost) | IG | 1,968 | 1,301 | 62 | 0 | 0 | 1 | 39.4 s | 50% | 81.8% | 12-08 (~41 h) |
+| 24 | The Buffet | very random, buffet outing | 86 s | 12-04 10:09 | IG | 1,566 | 1,177 | 71 | 0 | 26 | 1 | 33.1 s | 38% | 75.7% | 12-08 (~93 h) |
+| 25 | The Laundromat | very random, laundromat errand | 111 s | 12-04 18:06 | IG | 1,678 | 1,157 | 74 | 0 | 4 | 2 | 56.4 s | 51% | 78.2% | 12-08 (~85 h) |
+| 26 | The Middle Seat | very random, flight, goose | 88 s | 12-05 10:07 | IG | 1,686 | 1,155 | 82 | 0 | 12 | 3 | 43.1 s | 49% | 79.6% | 12-08 (~69 h) |
+| 27 | Let Me Talk to My Manager | very random, car dealership | 98 s | 12-05 18:06 | IG | 1,767 | 1,232 | 88 | 0 | 3 | 1 | 51.6 s | 53% | 73.3% | 12-08 (~61 h) |
+| 28 | The Pickle Jar | very random, kitchen struggle | 90 s | 12-06 10:10 | IG | 1,661 | 1,221 | 81 | 0 | 6 | 0 | 36.0 s | 40% | 81.3% | 12-08 (~45 h) |
+| 29 | Mini Golf | very random, mini golf, Gary | 76 s | 12-06 18:07 | IG | 1,485 | 1,078 | 46 | 0 | 2 | 2 | 31.8 s | 42% | 72.6% | 12-08 (~37 h) |
+| 3 | One Screw | | 61 s | 11-26 14:04 | TT | 605 | — | 46 | 0 | 2 | — | — | — | — | 12-08 (~281 h) |
+| 5 | Unexpected Goose | | 46 s | 11-27 14:05 | TT | 107 | — | 3 | 0 | 1 | — | — | — | — | 12-08 (~257 h) |
+| 6 | Haircut | | 39 s | 11-28 14:03 | TT | 419 | — | 39 | 0 | 1 | — | — | — | — | 12-08 (~233 h) |
+| 7 | The Microwave | | 38 s | 11-29 14:03 | TT | 93 | — | 4 | 0 | 0 | — | — | — | — | 12-08 (~209 h) |
+| 11 | Thanksgiving | | 49 s | 11-26 10:10 | TT | 747 | — | 56 | 0 | 3 | — | — | — | — | 12-08 (~285 h) |
+| 14 | Parade Balloon | | 56 s | 11-26 18:05 | TT | 709 | — | 74 | 0 | 3 | — | — | — | — | 12-08 (~277 h) |
+| 15 | The Stampede | | 55 s | 11-27 10:08 | TT | 132 | — | 9 | 0 | 1 | — | — | — | — | 12-08 (~261 h) |
+| 16 | Register Four | | 53 s | 11-27 18:03 | TT | 909 | — | 82 | 0 | 13 | — | — | — | — | 12-08 (~253 h) |
+| 12 | Memory Foam | | 47 s | 11-28 10:05 | TT | 314 | — | 28 | 0 | 1 | — | — | — | — | 12-08 (~237 h) |
+| 13 | League Night | | 48 s | 11-28 18:03 | TT | 258 | — | 10 | 1 | 2 | — | — | — | — | 12-08 (~229 h) |
+| 9 | Gas Station Sushi | | 39 s | 11-29 10:03 | TT | 110 | — | 3 | 0 | 2 | — | — | — | — | 12-08 (~213 h) |
+| 10 | Weather Man | | 43 s | 11-29 18:03 | TT | 104 | — | 5 | 0 | 0 | — | — | — | — | 12-08 (~205 h) |
+| 8 | Tuesday | | 39 s | 11-30 10:07 | TT | 283 | — | 39 | 1 | 0 | — | — | — | — | 12-08 (~189 h) |
+| 17 | Christmas Lights | | 63 s | 11-30 18:05 | TT | 301 | — | 19 | 0 | 2 | — | — | — | — | 12-08 (~181 h) |
+| 18 | On Hold | | 68 s | 12-01 10:09 | TT | 277 | — | 26 | 0 | 2 | — | — | — | — | 12-08 (~165 h) |
+| 19 | The Bathroom Key | | 68 s | 12-01 18:05 | TT | 375 | — | 51 | 0 | 1 | — | — | — | — | 12-08 (~157 h) |
+| 20 | Gift Wrap | | 63 s | 12-02 10:08 | TT | 260 | — | 15 | 0 | 0 | — | — | — | — | 12-08 (~141 h) |
+| 21 | The Drive-Thru | | 75 s | 12-02 18:04 | TT | 399 | — | 44 | 0 | 4 | — | — | — | — | 12-08 (~133 h) |
+| 22 | The Thermostat | | 79 s | 12-03 10:08 | TT | 318 | — | 38 | 2 | 1 | — | — | — | — | 12-08 (~117 h) |
+| 24 | The Buffet | | 86 s | 12-04 10:07 | TT | 270 | — | 26 | 0 | 2 | — | — | — | — | 12-08 (~93 h) |
+| 25 | The Laundromat | | 111 s | 12-04 18:05 | TT | 293 | — | 21 | 0 | 0 | — | — | — | — | 12-08 (~85 h) |
+| 26 | The Middle Seat | | 88 s | 12-05 10:04 | TT | 330 | — | 32 | 0 | 0 | — | — | — | — | 12-08 (~69 h) |
+| 27 | Let Me Talk to My Manager | | 98 s | 12-05 18:04 | TT | 285 | — | 26 | 1 | 0 | — | — | — | — | 12-08 (~61 h) |
+| 28 | The Pickle Jar | | 90 s | 12-06 10:07 | TT | 331 | — | 31 | 0 | 6 | — | — | — | — | 12-08 (~45 h) |
+| 29 | Mini Golf | | 76 s | 12-06 18:04 | TT | 267 | — | 25 | 0 | 1 | — | — | — | — | 12-08 (~37 h) |
+| 23 | Karaoke Night | | 94 s | 12-03 18:07 | TT | 291 | — | 25 | 0 | 0 | — | — | — | — | 12-08 (~109 h) |
+| 3 | One Screw | | 61 s | 11-26 14:04 | YT | 1,285 | — | 27 | 2 | 2 | — | 18 s | 30% | — | 12-08 (~281 h) |
+| 5 | Unexpected Goose | | 46 s | 11-27 14:05 | YT | 1,164 | — | 16 | 2 | 1 | — | 12 s | 26% | — | 12-08 (~257 h) |
+| 6 | Haircut | | 39 s | 11-28 14:04 | YT | 1,205 | — | 18 | 0 | 0 | — | 16 s | 41% | — | 12-08 (~233 h) |
+| 7 | The Microwave | | 38 s | 11-29 14:03 | YT | 1,196 | — | 7 | 1 | 0 | — | 15 s | 39% | — | 12-08 (~209 h) |
+| 11 | Thanksgiving | | 49 s | 11-26 10:10 | YT | 1,010 | — | 11 | 0 | 1 | — | 18 s | 37% | — | 12-08 (~285 h) |
+| 14 | Parade Balloon | | 56 s | 11-26 18:05 | YT | 1,168 | — | 26 | 2 | 3 | — | 21 s | 38% | — | 12-08 (~277 h) |
+| 15 | The Stampede | | 55 s | 11-27 10:09 | YT | 1,218 | — | 24 | 5 | 2 | — | 20 s | 36% | — | 12-08 (~261 h) |
+| 16 | Register Four | | 53 s | 11-27 18:04 | YT | 1,243 | — | 24 | 0 | 0 | — | 17 s | 32% | — | 12-08 (~253 h) |
+| 12 | Memory Foam | | 47 s | 11-28 10:05 | YT | 1,208 | — | 7 | 0 | 1 | — | 19 s | 40% | — | 12-08 (~237 h) |
+| 13 | League Night | | 48 s | 11-28 18:04 | YT | 1,138 | — | 12 | 0 | 1 | — | 32 s | 67% | — | 12-08 (~229 h) |
+| 9 | Gas Station Sushi | | 39 s | 11-29 10:03 | YT | 1,321 | — | 31 | 0 | 1 | — | 16 s | 41% | — | 12-08 (~213 h) |
+| 10 | Weather Man | | 43 s | 11-29 18:04 | YT | 1,018 | — | 15 | 1 | 0 | — | 17 s | 40% | — | 12-08 (~205 h) |
+| 8 | Tuesday | | 39 s | 11-30 10:08 | YT | 1,031 | — | 17 | 0 | 2 | — | 14 s | 36% | — | 12-08 (~189 h) |
+| 17 | Christmas Lights | | 63 s | 11-30 18:08 | YT | 1,044 | — | 32 | 1 | 2 | — | 21 s | 33% | — | 12-08 (~181 h) |
+| 18 | On Hold | | 68 s | 12-01 10:10 | YT | 1,066 | — | 15 | 0 | 2 | — | 21 s | 31% | — | 12-08 (~165 h) |
+| 19 | The Bathroom Key | | 68 s | 12-01 18:07 | YT | 982 | — | 13 | 2 | 0 | — | 23 s | 34% | — | 12-08 (~157 h) |
+| 20 | Gift Wrap | | 63 s | 12-02 10:09 | YT | 1,063 | — | 12 | 0 | 0 | — | 38 s | 60% | — | 12-08 (~141 h) |
+| 21 | The Drive-Thru | | 75 s | 12-02 18:04 | YT | 1,008 | — | 26 | 1 | 2 | — | 24 s | 32% | — | 12-08 (~133 h) |
+| 22 | The Thermostat | | 79 s | 12-03 10:09 | YT | 1,044 | — | 15 | 1 | 2 | — | 26 s | 33% | — | 12-08 (~117 h) |
+| 24 | The Buffet | | 86 s | 12-04 10:08 | YT | 910 | — | 22 | 0 | 0 | — | 23 s | 27% | — | 12-08 (~93 h) |
+| 25 | The Laundromat | | 111 s | 12-04 18:06 | YT | 929 | — | 15 | 0 | 1 | — | 33 s | 30% | — | 12-08 (~85 h) |
+| 26 | The Middle Seat | | 88 s | 12-05 10:05 | YT | 1,140 | — | 21 | 1 | 1 | — | 25 s | 28% | — | 12-08 (~69 h) |
+| 27 | Let Me Talk to My Manager | | 98 s | 12-05 18:06 | YT | 904 | — | 17 | 1 | 0 | — | 30 s | 31% | — | 12-08 (~61 h) |
+| 23 | Karaoke Night | | 94 s | 12-03 18:08 | YT | 955 | — | 17 | 0 | 0 | — | 36 s | 38% | — | 12-08 (~109 h) |
+| 3 | One Screw | | 61 s | 11-26 14:03 | FB | 301 | — | 2 | 0 | — | — | 9 s | 15% | — | 12-08 (~281 h) |
+| 5 | Unexpected Goose | | 46 s | 11-27 14:04 | FB | 215 | — | 5 | 0 | — | — | 8 s | 17% | — | 12-08 (~257 h) |
+| 6 | Haircut | | 39 s | 11-28 14:02 | FB | 185 | — | 0 | 0 | — | — | 3 s | 8% | — | 12-08 (~233 h) |
+| 7 | The Microwave | | 38 s | 11-29 14:02 | FB | 229 | — | 1 | 0 | — | — | 7 s | 18% | — | 12-08 (~209 h) |
+| 11 | Thanksgiving | | 49 s | 11-26 10:09 | FB | 212 | — | 2 | 0 | — | — | 8 s | 16% | — | 12-08 (~285 h) |
+| 14 | Parade Balloon | | 56 s | 11-26 18:04 | FB | 266 | — | 0 | 0 | — | — | 4 s | 7% | — | 12-08 (~277 h) |
+| 15 | The Stampede | | 55 s | 11-27 10:08 | FB | 219 | — | 2 | 0 | — | — | 15 s | 27% | — | 12-08 (~261 h) |
+| 16 | Register Four | | 53 s | 11-27 18:03 | FB | 202 | — | 0 | 0 | — | — | 9 s | 17% | — | 12-08 (~253 h) |
+| 12 | Memory Foam | | 47 s | 11-28 10:04 | FB | 161 | — | 0 | 0 | — | — | 3 s | 6% | — | 12-08 (~237 h) |
+| 13 | League Night | | 48 s | 11-28 18:02 | FB | 199 | — | 0 | 0 | — | — | 9 s | 19% | — | 12-08 (~229 h) |
+| 9 | Gas Station Sushi | | 39 s | 11-29 10:02 | FB | 190 | — | 0 | 0 | — | — | 6 s | 15% | — | 12-08 (~213 h) |
+| 10 | Weather Man | | 43 s | 11-29 18:02 | FB | 1 (stuck) | — | 0 | 0 | — | — | 0 s | 0% | — | 12-08 (~205 h) |
+| 8 | Tuesday | | 39 s | 11-30 10:07 | FB | 187 | — | 1 | 0 | — | — | 3 s | 8% | — | 12-08 (~189 h) |
+| 17 | Christmas Lights | | 63 s | 11-30 18:03 | FB | 38 | — | 0 | 0 | — | — | 2 s | 3% | — | 12-08 (~181 h) |
+| 18 | On Hold | | 68 s | 12-01 10:08 | FB | 187 | — | 0 | 0 | — | — | 5 s | 7% | — | 12-08 (~165 h) |
+| 19 | The Bathroom Key | | 68 s | 12-01 18:05 | FB | 212 | — | 0 | 0 | — | — | 4 s | 6% | — | 12-08 (~157 h) |
+| 20 | Gift Wrap | | 63 s | 12-02 10:08 | FB | 205 | — | 0 | 0 | — | — | 3 s | 5% | — | 12-08 (~141 h) |
+| 21 | The Drive-Thru | | 75 s | 12-02 18:03 | FB | 195 | — | 1 | 0 | — | — | 11 s | 15% | — | 12-08 (~133 h) |
+| 22 | The Thermostat | | 79 s | 12-03 10:05 | FB | 86 | — | 0 | 0 | — | — | 12 s | 15% | — | 12-08 (~117 h) |
+| 24 | The Buffet | | 86 s | 12-04 10:07 | FB | 210 | — | 0 | 0 | — | — | 2 s | 2% | — | 12-08 (~93 h) |
+| 25 | The Laundromat | | 111 s | 12-04 18:03 | FB | 195 | — | 1 | 0 | — | — | 7 s | 6% | — | 12-08 (~85 h) |
+| 26 | The Middle Seat | | 88 s | 12-05 10:03 | FB | 212 | — | 2 | 0 | — | — | 8 s | 9% | — | 12-08 (~69 h) |
+| 27 | Let Me Talk to My Manager | | 98 s | 12-05 18:03 | FB | 213 | — | 0 | 0 | — | — | 9 s | 9% | — | 12-08 (~61 h) |
+| 28 | The Pickle Jar | | 90 s | 12-06 10:06 | FB | 209 | — | 1 | 0 | — | — | 10 s | 11% | — | 12-08 (~45 h) |
+| 29 | Mini Golf | | 76 s | 12-06 18:03 | FB | 233 | — | 1 | 0 | — | — | 12 s | 16% | — | 12-08 (~37 h) |
+| 23 | Karaoke Night | | 94 s | 12-03 18:03 | FB | 191 | — | 0 | 0 | — | — | 10 s | 11% | — | 12-08 (~109 h) |
+| 23 | Karaoke Night (IG repost) | | 94 s | 12-07 14:00 | IG | published, too early (~18 h) | | | | | | | | | 12-08 |
+| 28, 29 | Pickle Jar, Mini Golf | | 90 s, 76 s | 12-06 10:00, 18:00 | YT | **UNCONFIRMED** — Metricool "Published" with links, no YT analytics row at ~38–46 h (YT synced through Manager) | | | | | | | | | 12-08 |
+| 30, 31 | Garbage Day, Backing In | | 82 s, 83 s | 12-07 10:00, 18:00 | all 4 | Metricool now "Published" on all 4 with links; no analytics yet (too early, ~14–22 h) | | | | | | | | | 12-08 |
+| 32, 33 | Adult Skate, Counting Sheep | | 83 s, 70 s | 12-08 10:00, 18:00 | all 4 | scheduled (pending) | | | | | | | | | 12-08 |
+| 34, 35 | Late Checkout, The Paint Counter | | 93 s, 86 s | 12-09 10:00, 18:00 | all 4 | scheduled (pending) | | | | | | | | | 12-08 |
 
-**All-platform views (platforms with data):** Register Four 4,395 · One Screw 3,855 · Parade Balloon 3,539 · The Bathroom Key 3,445 · Thanksgiving 3,301 · Haircut 3,183 · League Night 3,147 · Memory Foam 3,137 · Gas Station Sushi 3,082 · Unexpected Goose 2,950 · Tuesday 2,907 · The Microwave 2,884 · On Hold 2,869 · The Stampede 2,848 · Christmas Lights 2,688 · Weather Man 2,657 · The Drive-Thru 1,593 · Gift Wrap 1,305 · The Laundromat 488 (TT+FB) · Karaoke Night 482 (TT+FB) · The Buffet 478 (TT+FB) · The Middle Seat 416 (TT+FB) · The Thermostat 404 (TT+FB) · Let Me Talk to My Manager 278 (TT).
+**All-platform views (platforms with data):** Register Four 4,417 · One Screw 3,876 · The Bathroom Key 3,551 · Parade Balloon 3,547 · The Thermostat 3,416 · The Middle Seat 3,368 · Thanksgiving 3,307 · The Drive-Thru 3,221 · Haircut 3,192 · Let Me Talk to My Manager 3,169 · League Night 3,156 · Memory Foam 3,148 · Gas Station Sushi 3,097 · The Laundromat 3,095 · Gift Wrap 3,032 · The Buffet 2,956 · Unexpected Goose 2,955 · Tuesday 2,933 · The Microwave 2,901 · On Hold 2,887 · The Stampede 2,853 · Christmas Lights 2,710 · Weather Man 2,671 · The Pickle Jar 2,201 (no YT yet) · Mini Golf 1,985 (no YT yet) · Karaoke Night 1,437 (no IG yet).
 
-**Shares (IG + TT + YT):** Parade Balloon 26 · Register Four 26 · League Night 22 · One Screw 18 · Gas Station Sushi 16 · Memory Foam 12 · Christmas Lights 10 · The Bathroom Key 10 · Tuesday 9 · The Microwave 7 · Thanksgiving 6 · The Drive-Thru 5 · On Hold 4 · Unexpected Goose 3 · Haircut 3 · The Stampede 3 · Weather Man 2 · The Buffet 2 (TT) · The Thermostat 1 · Gift Wrap 0 · Karaoke Night 0 · Laundromat 0 · Middle Seat 0 · Manager 0 (TT only for 22–27).
+**Shares (IG + TT + YT):** Register Four 29 · The Buffet 28 · Parade Balloon 26 · League Night 22 · One Screw 19 · Gas Station Sushi 16 · The Drive-Thru 14 · The Middle Seat 13 · Memory Foam 12 · The Pickle Jar 12 · Christmas Lights 10 · The Bathroom Key 10 · Tuesday 9 · The Microwave 7 · Thanksgiving 6 · The Laundromat 5 · On Hold 4 · Unexpected Goose 3 · Haircut 3 · The Stampede 3 · The Thermostat 3 · Let Me Talk to My Manager 3 · Mini Golf 3 · Weather Man 2 · Gift Wrap 2 · Karaoke Night 0.
 
-**Platform totals so far:** IG 24,041 (16 reels synced) · YT 19,961 (18 Shorts synced) · TT 8,163 (24) · FB 4,166 (23).
+**Platform totals so far:** IG 39,091 (25 reels synced) · YT 26,250 (24 Shorts) · TT 8,787 (26) · FB 4,953 (26).
 
 ### Followers
 
@@ -142,60 +162,57 @@ FB reels give no share/save counts; TikTok gives no watch time; FB "reach" reads
 | 12-05 | 14 (no newer count) | 7 (no newer count) | 25 (no newer count) | 1 | no new follower data anywhere |
 | 12-06 | 14 (no newer count; 0/0 on 12-06) | **8** (+1, dated 12-05) | 25 (no newer count) | **2** (+1, dated 12-04) | TikTok and FB each +1 |
 | 12-07 | 14 (no newer count; 0/0 on 12-07) | 8 (no newer count) | 25 (no newer count) | 2 (no newer count) | no new follower data anywhere |
+| 12-08 | **18** (+4, dated 12-06) | **9** (+1, dated 12-06) | **32** (+7, dated 12-07) | 2 (no newer count) | best day yet: +12 across platforms; YouTube still biggest and fastest |
 
-## Lessons (re-checked 2026-12-06 with fresh TikTok (24) and Facebook (23) numbers; IG (16 reels) and YouTube (18 Shorts) unchanged since 12-04)
+## Lessons (re-checked 2026-12-08 with the big catch-up sync: IG 25 reels, YT 24 Shorts, TT 26, FB 26)
 
-1. **Shares come from an outing the viewer has done themselves — a shift at work, an errand, a night out — with an absurd image early.**
-   Top sharers (IG + TT + YT): Register Four 26 (retail shift), Parade Balloon 26 (shortcut), League Night 22 (bowling), One Screw 18
-   (hardware store), Gas Station Sushi 16, Memory Foam 12 (buying a mattress), Bathroom Key 10 (gas station). At home: Christmas Lights 10,
-   Tuesday 9, Microwave 7, **On Hold 4 (0 on IG at ~69 h)**; Dale in a job nobody has had (Weather Man) 2. *Confidence: medium.*
-2. **Instagram views level off around 1,300–1,700; the two breakouts are both relatable public places.** Register Four 2,043 (Black Friday
-   register) and **Bathroom Key 1,966 at ~62 h** (gas-station bathroom key). On Hold recovered to 1,352 after the 12-02 outage — normal,
-   not a flop. *Confidence: medium-high.*
-3. **60–75 s cuts have not lost views, and people watch more seconds of them.** IG: Christmas Lights (63 s) 1,321 / 27 s, On Hold (68 s)
-   1,352 / 27 s, **Bathroom Key (68 s) 1,966 / 34.4 s — most seconds watched of any reel**; 39–56 s reels sit at 1,282–2,043 / 14–31 s.
-   Retention % is lower (40–51%), but the seconds and the views hold up. YouTube is the one hint the other way: long Shorts 842–1,057 vs
-   1,008–1,313 for short ones, but those are 2–3 days old vs 4–8. **First 80+ s read (TikTok, 12-06):** Karaoke 94 s 291,
-   Buffet 86 s 270, Laundromat 111 s 293 at 1.5–2.5 days — the same 255–400 band as the 63–79 s TikToks, so no view loss there yet; but
-   only 2 shares across the five 86–111 s posts. Facebook is the one place they look worse: Buffet 2 s and Laundromat 7 s avg watch.
-   IG/YT (where length matters most) still unsynced for 80+ s. *Confidence: low-medium (replaces 12-02's "60+ s looks worse").*
-4. **Staying in one place/situation and escalating holds viewers.** League Night (bowling alley) has the best hold on IG (64%) **and on
-   YouTube (32 s, 67%)**; Weather Man (54%), Register Four (52%), Bathroom Key (one bathroom, 51% of 68 s) vs location-hoppers Gas
-   Station Sushi, Parade Balloon, Stampede (34–40% on IG). *Confidence: high (holds on two platforms).*
-5. **"Very random" is not losing to "story with a twist".** League Night is "very random" with the best hold on two platforms; randomness
-   just needs one setting to stay in (lesson 4). Backs Bill's "much more random" rule. *Confidence: medium.*
-6. **Facebook watches far less.** 23 FB reels: 38–301 views (Weather Man stuck at 1), avg watch 2–15 s vs 14–34 s on IG and 12–32 s on
-   YT for the same videos; the 86–111 s cuts get 2–7 s there. *Confidence: high.*
-7. **TikTok: one real breakout, and a steady floor.** Register Four 909 is still the only breakout (13 shares). The last eleven posts
-   (Christmas Lights → Manager) all sit at 259–398 regardless of premise or length, where 6 of the first 13 stalled under 135. Drive-Thru
-   (398, 4 shares) leads the recent ones. TikTok followers 3 → 8 over that stretch. *Confidence: medium (was low-medium).*
-8. **The 3-second hook doesn't predict views or shares.** On Hold has the best hold ever (78.1%) and 0 IG shares / mid views; Bathroom Key
-   (73.4%) and Register Four (69.6%) top the views. At-home annoyance openings hook 3–6 points better, but the premise decides how far
-   it goes. *Confidence: medium (closes experiment 4).*
-9. **New: YouTube Shorts is a second main platform — steady, no flops.** First sync: 18 Shorts at 842–1,313 views each (19,961 total vs
-   24,041 on IG), avg view 12–32 s, and **25 subscribers — more than IG (14), TikTok (7) and FB (1) combined**. YouTube spreads views
-   evenly (Register Four, IG's best, is mid-pack there at 1,241; Gas Station Sushi tops it at 1,313). Likes/shares on YT are low (7–30 /
-   0–3). *Confidence: medium (one sync, all at once).*
-10. Posting slot: no difference between 10 AM, 2 PM and 6 PM on IG, TT, YT or FB so far. No action.
+1. **Shares come from an outing the viewer has done themselves — a shift at work, an errand, a night out, a meal out — with an absurd image early.**
+   Top sharers (IG + TT + YT): Register Four 29 (retail shift), **The Buffet 28 (26 on IG — the most IG shares any reel has had)**, Parade Balloon
+   26, League Night 22, One Screw 19, Gas Station Sushi 16, Drive-Thru 14, Middle Seat 13 (flight), Pickle Jar 12. At home: Thermostat 3 (0 on IG
+   despite 1,968 IG views), On Hold 4, Gift Wrap 2. Not every outing shares (Manager 3, Mini Golf 3, Laundromat 5), but nearly every big sharer
+   is one. *Confidence: medium-high (was medium).*
+2. **Instagram views now sit at ~1,450–2,000 per reel, and views ≠ shares.** The nine newest reels got 1,485–1,968 at 1.5–4 days (older reels
+   1,284–2,063 after a week+). Thermostat (at home, 2 PM repost) reached 1,968 with 0 shares; Buffet 1,566 with 26. So high views can come from any
+   premise; shares are what the outing premise buys. *Confidence: medium (replaces "breakouts are public places").*
+3. **Long cuts (75–111 s) are not losing views, and people watch far more seconds of them.** IG: Manager (98 s) 1,767 / 51.6 s avg, Laundromat
+   (111 s) 1,678 / **56.4 s — most seconds watched ever**, Middle Seat (88 s) 1,686 / 43 s, Pickle Jar (90 s) 1,661 / 36 s vs 14–31 s for the
+   39–56 s reels. TikTok: same 260–400 band. YouTube: 904–1,140 for the 75–111 s Shorts vs 1,008–1,321 for ≤56 s (≈10% lower, and younger),
+   avg view 23–38 s vs 12–32 s. Facebook is the exception (2–12 s watched). *Confidence: medium (was low-medium; closes experiment 5).*
+4. **Staying in one place/situation and escalating holds viewers.** League Night (bowling alley) has the best hold on IG (64%) and YT (67%);
+   Manager (one dealership, 53% of 98 s), Bathroom Key (51%), Register Four (52%) vs location-hoppers Parade Balloon, Stampede (34–36%).
+   *Confidence: high.*
+5. **"Very random" is not losing to "story with a twist".** Randomness works when it stays in one setting (lesson 4). Backs Bill's "much more
+   random" rule. *Confidence: medium.*
+6. **Facebook watches far less.** 26 FB reels: 38–301 views (Weather Man stuck at 1), avg watch 2–15 s vs 14–56 s on IG and 12–38 s on YT for the
+   same videos. *Confidence: high.*
+7. **TikTok: one real breakout, and a steady floor.** Register Four 909 is still the only breakout. The last 13 posts (Christmas Lights → Mini Golf)
+   all sit at 260–400 regardless of premise or length. Pickle Jar has the most TikTok shares (6) since Register Four. Followers 3 → 9.
+   *Confidence: medium.*
+8. **The 3-second hook doesn't predict views or shares — but hooks have improved.** The nine newest IG reels hold 73–82% past 3 s (Thermostat 81.8%,
+   Pickle Jar 81.3%) vs 66–74% for the first ten, since line 1 started naming the place/errand. Views and shares still follow the premise.
+   *Confidence: medium.*
+9. **YouTube Shorts is the steady second platform and the main follower source.** 24 Shorts at 904–1,321 views each (26k total vs 39k on IG),
+   **32 subscribers (+7 since 12-04) — more than IG (18), TikTok (9) and FB (2)**. Views are even across premises; likes/shares stay low (7–32 / 0–3).
+   *Confidence: medium-high (was medium).*
+10. Posting slot: no difference between 10 AM, 2 PM and 6 PM on any platform (the 2 PM IG reposts got 1,504–1,968). No action.
 11. Swear count shows no link to views, shares or watch time either way. Bill's swear rule stands as his call.
 
 ## Rules in force (apply these when writing ideas / making videos)
 
 - Bill's rules in CLAUDE.md come first (very random, swear in most lines placed naturally, freshness limits, transition endings, 15–25
-  lines, aim 35–50 s after processing).
+  lines, length aim 35–50 s).
 - Every daily batch: at least two ideas that start from an outing the viewer has done themselves — a shift at a normal job, an errand,
-  a store run, a night out, a stop on the road (the register, the gas-station bathroom, the bowling alley) — then go as random as Bill
-  wants (lessons 1, 2, 5). Dale in an unusual job (weather man, TV) doesn't count.
+  a store run, a meal out, a night out, a stop on the road (the register, the buffet, the gas-station bathroom, the bowling alley) — then go as
+  random as Bill wants (lessons 1, 5). Dale in an unusual job (weather man, TV) doesn't count. At home is fine for views but rarely gets shared.
 - Keep most of the script in that one setting and escalate there (each customer/object/event weirder than the last); save the big
   location swerve for ~35–45% in, and come back to the setting (lesson 4).
 - Show the first absurd image by line 3 ("A horse is returning a horse", "The key is chained to a whole canoe").
-- Line 1 names the relatable place or errand in a few plain words — that premise, not the hook wording, is what breaks out (lessons 2, 8).
+- Line 1 names the relatable place or errand in a few plain words — it lifted the 3-s hold to 73–82% (lesson 8).
 - Write one "shareable" moment per script — the line people would send to a specific friend — and point the caption's
-  "Send/Tag this to someone who..." at that person.
-- Length: stay inside Bill's 15–25 short lines with no padding. Cuts up to ~75 s have not lost views on IG/YT (lesson 3) and 86–111 s hold
-  on TikTok, so don't cut a strong line only to get under 60 s — but recent cuts run 76–111 s, past Bill's 35–50 s aim, and IG/YT haven't
-  reported on any of them yet (asked Bill 12-04, no answer yet; IG/YT still frozen 12-07).
-- YouTube titles: keep the hook-in-Title-Case format; YT is now the main follower source (lesson 9), so every Short goes out on YT.
+  "Send/Tag this to someone who..." at that friend's habit ("goes back for a fifth plate", "steals both armrests").
+- Length: stay inside Bill's 15–25 short lines with no padding, and don't cut a strong line only to save seconds — 75–111 s cuts hold views on
+  IG/TT and get the most seconds watched (lesson 3). Whether to keep Bill's 35–50 s aim is Bill's call (asked again 12-08).
+- YouTube titles: keep the hook-in-Title-Case format; YT is the main follower source (lesson 9), so every Short goes out on YT.
 
 ## Experiments
 
@@ -205,7 +222,8 @@ FB reels give no share/save counts; TikTok gives no watch time; FB "reach" reads
 | 2 | 11-26 | Same video on IG, TikTok, YouTube Shorts and Facebook Reels | Views + followers per post, per platform | **closed 12-04**: IG most views + shares (24k / 16 reels, the breakouts); YT nearly as many views, very even, and the most followers (25); TikTok spiky with a rising floor; FB weakest (low watch time). Keep all four. |
 | 3 | 11-27 | Habit-style captions vs role/event captions | Shares at 48 h on IG | **closed 11-29**: no clear effect. |
 | 4 | 11-29 | Job/road opening vs at-home/annoyance opening | 3-s hold + shares at 48 h, IG | **closed 12-04**: at-home openings hook 3–6 pts better (On Hold 78.1%) but don't win views or shares; outings (Bathroom Key, Register Four) do. → lesson 8. |
-| 5 | 12-02 | Long cuts (63–111 s: Christmas Lights → Laundromat, already made) vs the 39–56 s episodes | IG + YT views at 48 h, avg watch, shares | **resumed 12-04** (IG back): 63–68 s so far fine on IG (Bathroom Key 1,966, 34 s watched); YT long Shorts ~15% lower but younger. Gift Wrap/Drive-Thru/Thermostat/Karaoke reach IG only as 2 PM reposts (12-04..07, noisier); the Buffet (86 s, 12-04) is the first 80+ s cut on all four. **12-06 TikTok read:** 86–111 s cuts get 270–293, same as 63–79 s (255–398), but 2 shares in 5 posts; FB avg watch 2–7 s. Waiting on IG/YT (still frozen 12-07). Close ~12-08, or extend if they stay frozen. |
+| 5 | 12-02 | Long cuts (63–111 s: Christmas Lights → Laundromat, already made) vs the 39–56 s episodes | IG + YT views at 48 h, avg watch, shares | **resumed 12-04** (IG back): 63–68 s so far fine on IG (Bathroom Key 1,966, 34 s watched); YT long Shorts ~15% lower but younger. Gift Wrap/Drive-Thru/Thermostat/Karaoke reach IG only as 2 PM reposts (12-04..07, noisier); the Buffet (86 s, 12-04) is the first 80+ s cut on all four. **12-06 TikTok read:** 86–111 s cuts get 270–293, same as 63–79 s (255–398), but 2 shares in 5 posts; FB avg watch 2–7 s. **closed 12-08**: IG synced — 75–111 s cuts get 1,485–1,767 IG views at 1.5–4 days (on par or better than short ones) and 32–56 s watched (vs 14–31 s); TT same; YT ≈10% fewer views but more seconds; FB poor. Length isn't hurting → lesson 3. |
+| 6 | 12-08 | Food / eating outings (buffet, drive-thru, gas-station sushi) vs other outings — Buffet got 26 IG shares, Sushi 13 | IG shares at 48 h; ideas runs include at most 1 food outing per batch so there's a comparison | open |
 
 ## Change log
 
@@ -225,3 +243,4 @@ FB reels give no share/save counts; TikTok gives no watch time; FB "reach" reads
 - 2026-12-06: TikTok and Facebook synced (TikTok through Manager, FB through Middle Seat); Instagram reels and YouTube Shorts still frozen at the 12-04 numbers. TikTok 7 → 8, FB 1 → 2 followers. First 80+ s numbers: Karaoke/Buffet/Laundromat get 270–293 on TikTok (same band as 63–79 s cuts) but 2–7 s avg watch on FB. Lesson 3 gets the TikTok read (confidence unchanged), lesson 6 updated, lesson 7 → medium (11 straight TikToks at 259–398). Length rule reworded; experiment 5 still open (needs IG/YT). All posts published OK. Queue has nothing approved after Backing In (12-07 18:00).
 - 2026-12-07: No new numbers from any platform (all rows identical to 12-06) and no newer follower counts; IG reels and YT Shorts frozen at 12-04 for a 3rd straight day. All posts published OK (Pickle Jar + Mini Golf on all 4, Thermostat IG repost). Lessons, rules and experiments unchanged; experiment 5 still waits on IG/YT. Queue: Adult Skate + Counting Sheep scheduled 12-08.
 - 2026-12-07 (10:30): Correction — Bill reports TikTok hasn't shown a new post for over a day and Garbage Day isn't on Instagram. Pickle Jar/Mini Golf TikTok marked unconfirmed, Garbage Day stuck "publishing" on all 4. Stats run now verifies every post per network instead of trusting "Published" (Bill's call).
+- 2026-12-08: Big catch-up sync — IG reels through Mini Golf (first since 12-04, incl. the 2 PM reposts), YT Shorts through Manager, TT/FB through Mini Golf. Followers IG 14 → 18, TT 8 → 9, YT 25 → 32 (best day yet). **The Buffet: 26 IG shares (most ever on IG)**; Thermostat repost 1,968 IG views with 0 shares; Laundromat 56 s and Manager 52 s avg watch (most ever). Publishing: Pickle Jar/Mini Golf now confirmed on TikTok by analytics (were unconfirmed 12-07), but unconfirmed on YouTube (no row at ~38–46 h); Garbage Day + Backing In now "Published" on all 4, too early to confirm. Lesson 1 → medium-high, 2 rewritten (views ≠ shares), 3 → medium (long cuts fine), 8 notes better hooks, 9 → medium-high. Experiment 5 closed, 6 started (food outings). Length rule reworded; asked Bill again about the 35–50 s aim. Queue has nothing approved after Paint Counter (12-09 18:00).
