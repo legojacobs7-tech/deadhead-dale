@@ -753,7 +753,7 @@ Dale works it off cleaning rooms with the badger for a week, scrubbing shit he w
 On his last morning, he face-plants into the bed in room one-fourteen, and the clock says ten fifty-eight.
 
 ## 2026-12-05-C — The Paint Counter
-status: approved
+status: scheduled 2026-12-09 18:00 CT (episode 35)
 caption share line: Tag the person who has forty paint chips taped to the wall and still can't pick one.
 script:
 Dale's at the home store in Pensacola, and all he wants is plain goddamn beige.
