@@ -2140,3 +2140,109 @@ The elevator sniffles, the lights come on, and the band plays something so happy
 Ding. Third floor. The office Dale needed has a sign on the door: closed today, tough shit.
 He takes the stairs back down, and he's wheezing like a busted accordion by the first landing.
 Next morning, he's back in the lobby with his form, and the elevator doors slide open real slow, like they've been waiting for him.
+
+## Batch 2026-12-08
+
+Shaped by LEARNINGS.md: The Buffet got 26 IG shares (most ever) and everyday outings keep winning shares (lesson 1), so A, B and E are outings everyone has done (a hibachi birthday dinner, the tire-shop waiting room, the sledding hill), each named in line 1, absurd image by line 3, swerve ~40% in and back to the same place; A is the batch's one food outing (experiment 6: food vs other outings). C is the trucking one, D the at-home one. Length: 17–18 short lines (long cuts aren't hurting, lesson 3). Freshness (Bill, 11-30): Gary only in A, no geese, no horse, no cops/courts/lawyers/rent, no "since 19xx", no "son of a bitch"/"pissed the fuck off", fewer "the ___ little bastard" tails; new towns (Laramie, Joplin, Yuma, Marquette); new shapes (A: a saloon duel, B: a hostage negotiation + a visit to the machine's mother, C: a funeral with eulogies, D: Monday Night Football play-by-play + lost inside the instructions, E: rise and fall of a sports star). Endings lead into line 1, never repeat it. Italic line = suggested caption share line (not voiced).
+
+### 2026-12-08-A — The Hibachi (food outing, Gary's birthday dinner)
+_Share line: Tag the friend who has never once caught the shrimp in their mouth._
+It's Gary's birthday dinner at a hibachi grill in Laramie, and Dale is sitting way too goddamn close to the grill.
+The chef is a seven-foot armadillo in a tall white hat who hasn't said one word all night, and he's been staring at Dale's belly like it's on the fucking menu.
+He flips a shrimp at Dale's mouth. It hits him dead in the eye, and the whole table claps like jackasses.
+Shrimp two bounces off his forehead. Shrimp three goes down his shirt and lives there now, and it's pissed as hell about it.
+The armadillo builds an onion volcano, and it erupts for real. Lava, smoke, the whole damn thing.
+Gary orders another Mai Tai while the table's on fire, because Gary doesn't give a shit about anything.
+The armadillo shapes the fried rice into a little heart, slides it over to Dale, then cuts it in half with his spatula. Cold as hell.
+That's it. Dale grabs a spatula off the next table, and the whole restaurant goes dead quiet, like a goddamn saloon.
+Tumbleweeds blow through the parking lot. A waiter hides behind the fish tank, and the fish hide behind him, the chickenshit cowards.
+They duel. Spatula against spatula, zucchini flying, sparks everywhere, and some lady filming the whole thing sideways like a dumbass.
+The armadillo flips an egg forty feet up. It hatches on the way down, and the chick lands on Dale's head and calls him a fat-ass.
+Dale flips a shrimp right back. It sails over the parking lot, across Wyoming, and into a hot tub in Nebraska, and the guy in there is pissed.
+The armadillo finally speaks. Deep voice. He says, nobody's ever thrown one back, you sweaty bastard.
+He takes off his tall white hat and puts it on Dale's head, and the whole restaurant loses their shit.
+Now Dale works the grill on weekends, and he hits every customer right in the eye, every goddamn time.
+Gary still doesn't tip. He says the onion volcano was mediocre, the cheap-ass weasel.
+The shrimp in Dale's shirt finally moves out, and leaves a note: you smell like soy sauce and failure, dickhead.
+Next year, Gary books his birthday at the same place, and Dale walks in, sits down, and scoots his chair right up to the grill.
+
+### 2026-12-08-B — Twenty Minutes (errand, tire-shop waiting room)
+_Share line: Send this to the friend who loses a dollar in every vending machine they touch._
+Dale's at the tire shop in Joplin getting four new tires, and the guy at the counter says it'll be twenty minutes.
+The waiting room has three chairs, a TV stuck on a fishing show, and a pot of coffee that's been burning since the goddamn morning.
+The vending machine eats Dale's dollar and leaves his candy bar hanging off the coil, screaming for help.
+The screen flashes: one more dollar, or the Snickers gets it, fat boy.
+Dale pays another dollar. Now it's holding the Snickers and two dollars, the greedy-ass box.
+The mechanic sticks his head in, says twenty more minutes, and leaves, and Dale knows damn well he's in on it.
+So Dale calls in a negotiator: the old guy in the fishing vest, who's been waiting on his tires since spring and doesn't give a shit anymore.
+He talks through the coin slot for an hour, calm as hell. The machine cries. Then it demands a helicopter and a bag of pretzels, and it's dead fucking serious.
+Finally the machine says it'll only talk to its mother.
+So Dale drives out into the desert on three bald tires and a donut spare that screams the whole damn way.
+At a dead gas station, an old rusty soda machine sits alone in the sun, smoking a cigarette, and says she raised that boy right, so Dale can kiss her dented ass.
+Dale buys forty orange sodas to butter her up. They're from the Carter administration and taste like goddamn batteries.
+She softens. She records a message on a cassette: sweetheart, let the fat man have his candy.
+Back in Joplin, Dale plays the tape into the coin slot, and every light in that machine goes dim. Holy shit.
+It drops the Snickers, the two dollars, and forty extra Snickers, and bawls like a big metal baby, the drama queen.
+Dale and the old guy split the Snickers on the floor while the fishing show catches absolutely jack shit, as usual.
+Then the mechanic walks in: sorry, wrong truck, we haven't even started your shitbox yet.
+Dale sits back down in the plastic chair and asks, real quiet, how long?
+
+### 2026-12-08-C — Rocky Road (trucking, reefer dies with a load of ice cream)
+_Share line: Send this to the friend who'd hold a funeral for a dropped ice cream cone._
+Dale's hauling forty thousand pounds of ice cream through Yuma, Arizona, and the reefer unit just died with a long sad fart, the useless piece of shit.
+It's a hundred and nine degrees, and Dale can hear the ice cream crying through the trailer wall, which is some sad-ass shit.
+He opens the doors, and the ice cream is standing there in rows, holding little candles, already planning a funeral.
+The first to go is Vanilla. Everybody says he was boring as hell, but he was there for everybody.
+Dale gives the eulogy at a rest stop: Vanilla was plain, he was proud of it, and he was never once a dick to anybody.
+Then Mint Chip stands up and says Vanilla owed him forty bucks, the cheap bastard, and the funeral turns into a fistfight.
+Rocky Road throws the first punch. Rocky Road has always been a goddamn problem.
+A hearse pulls up, driven by a melted popsicle in sunglasses who says he does this every summer, and business is fucking great.
+He drives them all out into the desert to the ice cream graveyard, where ten thousand wooden sticks poke up out of the sand.
+The groundskeeper is a coyote in a paper hat, ringing a little bell, and he says, you didn't keep 'em cold, did you, dumbass?
+He charges nine hundred bucks a plot. Dale tells him to go to hell and pays it anyway.
+Neapolitan can't decide whose funeral to go to, so it splits into three and goes to all of them, because Neapolitan has never made a damn decision in its life.
+Butter Pecan gives the saddest speech anybody's ever heard, and a cactus nearby cries its goddamn spines out.
+At sundown, they all hold hands and melt together into one big brown puddle, and honestly, it smells amazing.
+Back at the truck, the shipper calls: where the hell is my ice cream? Dale says, it's complicated, you heartless prick.
+He gets fired, sunburned, and billed for forty thousand pounds of ice cream, which is a lot of fucking ice cream.
+Next week dispatch gives him one more chance, another load of ice cream through Yuma, and the reefer unit already sounds a little gassy.
+
+### 2026-12-08-D — Some Assembly Required (at home, flat-pack bookshelf)
+_Share line: Tag the friend who always has five screws left over and says it's fine._
+Dale's putting together a flat-pack bookshelf in his living room, and there are three hundred goddamn pieces on the floor.
+The instructions have no words, just a little bald cartoon man smiling like an asshole.
+Dale's cat and the vacuum sit on the couch in headsets and start calling it like Monday Night Football.
+The cat says, and Dale's going with the wrong screw, folks, he knows it's the wrong screw, he's just too damn stubborn.
+Dale puts the first shelf in upside down, and the dust bunnies under the couch go fucking wild.
+At halftime, the dust bunnies do a little marching-band show, and honestly, it's pretty damn good.
+Then the cartoon man climbs right off the page, still smiling, and he doesn't say a word, which is creepy as shit.
+He grabs Dale's hand and pulls him into the instructions: a big white world with no walls, where everything is a diagram.
+Out there, lost men wander forever, each holding one wooden dowel and a tiny wrench, crying their goddamn eyes out.
+One guy's been stuck on step four so long his beard has a beard, and his wife remarried a recliner.
+The cartoon man points at things and smiles. That's all he does. Dale wants to punch his smooth little face so fucking bad.
+Dale finds the exit, a big arrow that says flip page, flips the whole damn page, and lands face-first on his own carpet.
+The vacuum says, what a comeback, Jim. The cat says, I take back everything I said about him, except the fat part.
+Dale finishes the bookshelf in forty seconds flat, with his bare hands, like a goddamn animal.
+Five screws left over. The booth goes quiet. The vacuum whispers, oh, holy shit, Jim.
+Dale sets one book on it. The whole thing folds up like a lawn chair and pins him to the floor, and the cartoon man smiles up from the box like he planned this shit all along.
+Next morning, Dale drags the box back out, dumps every piece on the floor, and starts counting.
+
+### 2026-12-08-E — The Sledding Hill (outing, first snow day)
+_Share line: Tag the friend who's way too old for the sledding hill and goes anyway._
+It's the first snow day in Marquette, Michigan, and Dale's at the top of the sledding hill with a bunch of kids and one cheap plastic sled.
+Dale weighs about as much as three kids and a dog, and the sled is already cracking, the flimsy piece of shit.
+Next to him is a moose in a little puffy snowsuit, and his mom made him wear the helmet over his antlers, so he's in a shitty mood.
+The moose looks him up and down and says, first time, old man? You look like a goddamn tourist.
+Dale pushes off, and halfway down he's doing ninety, screaming every swear he knows and a couple he makes up on the spot.
+He clears the creek, a parked minivan and a whole Christmas tree lot, and lands in the next county, smoking like hell.
+A penguin in sunglasses is waiting there with a contract. He coaches the national bobsled team, and three of his guys just quit to sell timeshares, the gutless bastards.
+So now Dale's in the Olympics, four penguins and one fat trucker in a bobsled, and the penguins keep pecking his ass to make him tuck.
+They win gold. Dale cries on the podium, and the anthem plays on a kazoo, because the band got lost in goddamn Belgium.
+Then he's famous. Cereal boxes. Talk shows. A cologne called Dale that smells like a hot truck seat, and it sells like hell.
+He gets rich, buys a heated sled with cupholders, and stops returning the penguins' calls, which is a real dick move.
+Four years later, the penguin cuts him: you got slow, you got soft, and somehow you got even fatter, Dale.
+Dale drives back to Marquette at night, sits at the top of that hill in the dark, and drinks a whole thermos of cocoa like a sad bastard.
+In the morning, the moose shows up, takes one look at him and says, I knew you'd be back, you washed-up old fart.
+He says, the hill doesn't give a damn about your gold medal. The hill only cares if you go down.
+Dale chucks the heated sled with the cupholders straight into the creek.
+He walks back up the hill with his cheap cracked plastic one, sits down on it, and tells the kids to get the hell out of his lane.
