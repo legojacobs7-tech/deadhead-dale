@@ -79,3 +79,20 @@ Before that day, whoosh (128 uses) and ding (122) were in almost every shot. See
 | dieselsnore | pile of sheep snoring like idling diesel engines | 3.5 s used (14 s file) |
 | gavel | gavel bangs three times, crowd murmurs approval | 2.6 s used |
 | hooves | herd of hooves clattering on a wooden floor, a few bleats | 3 s used (8 s file) |
+
+## Added 2026-12-08 (ep 34 Late Checkout)
+| name | sound | length |
+|------|-------|--------|
+| cartroll | column of squeaky housekeeping carts rattling across a parking lot | 3 s used (13 s file) |
+| bottlerain | hundreds of tiny plastic shampoo bottles raining on a door | 3 s used (4.7 s file) |
+| dresserdrag | heavy dresser dragged across carpet, thumps a door | 3 s used (4.2 s file) |
+| blanketrip | blanket yanked off in one fabric snap | 0.4 s |
+| mintcrunch | cellophane mint unwrapped and crunched | 2.6 s used (5.2 s file) |
+
+## Added 2026-12-08 (ep 35 The Paint Counter)
+| name | sound | length |
+|------|-------|--------|
+| staple | staple gun fires twice, ka-chunk ka-chunk | 2.3 s |
+| whispers | gossipy overlapping whispers and giggles | 3.5 s used (9.7 s file) |
+| roller | wet paint roller up and down a wall | 3 s used (4.8 s file) |
+| gallery | art-gallery crowd murmur, wine glasses, quiet strings | 4 s used (25 s file) |

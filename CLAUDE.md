@@ -42,7 +42,7 @@ Instagram: @deadhead.dale, TikTok: @deadhead_dale, YouTube channel UCo6C8Hw84NQG
    - Keep the caption itself clean of swears (platform reach); swearing lives in the video.
 9. Log the episode in EPISODES.md (number, title, script gist, post time) so jokes don't repeat.
 
-SFX library (sfx/*.wav): see sfx/CATALOG.md for every name and what it sounds like (18 originals + 30 added 2026-12-06).
+SFX library (sfx/*.wav): see sfx/CATALOG.md for every name and what it sounds like (18 originals + 30 added 2026-12-06 + 19 more since).
 - Since 2026-11-25 these are real ElevenLabs sound effects (eleven_text_to_sound_v3, flow 9QreWG26oQ6nGnhLBqxE); the old synth set is kept in sfx/v1_synth/.
 - SFX variety (Bill, 2026-12-06: "you need more and better sound effects, it seems to be the same few in every video"). sfx/CATALOG.md lists every effect (48 as of 12-06). For each episode:
   - Pick sounds that match the action on screen (a knock for a knock, a moo for a cow, a slam for a door), not a generic whoosh/ding.
