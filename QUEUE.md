@@ -731,7 +731,7 @@ The sheep fall asleep in a pile on his bed, snoring like diesel engines.
 Dale lies on the floor, wide goddamn awake, stares at the ceiling, and pictures one fluffy little fence.
 
 ## 2026-12-06-B — Late Checkout
-status: approved
+status: scheduled 2026-12-09 10:00 CT (episode 34)
 caption share line: Send this to the friend who treats checkout time like a suggestion.
 script:
 It's ten fifty-eight at a motel in Reno, checkout's at eleven, and Dale is not getting his ass out of this bed.
