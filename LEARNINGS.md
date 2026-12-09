@@ -20,15 +20,17 @@ Compare episodes at the same age (e.g. 48 h after posting), not raw totals — o
 
 Ages as of the date in "Checked". IG = Instagram, TT = TikTok, YT = YouTube Shorts, FB = Facebook Reels.
 
-**Data freshness (12-08 07:40 CT): big catch-up sync.** Instagram reels synced for the first time since 12-04 (now through Mini Golf, 12-06 18:00, incl. the
-Gift Wrap / Drive-Thru / Thermostat 2 PM reposts); YouTube Shorts synced through Manager (12-05 18:00); TikTok and Facebook through Mini Golf.
-Followers: IG 18 (dated 12-06), TikTok 9 (12-06), YouTube 32 (12-07), FB 2 (12-04).
-**Publishing check (per post, per network, last 3 days):** 12-05 and 12-06 posts are confirmed on every network by analytics rows — **including Pickle Jar
-and Mini Golf on TikTok** (331 and 267 views), which 12-07 had as unconfirmed — except **Pickle Jar + Mini Golf on YouTube: UNCONFIRMED** (Metricool "Published"
-with links, no YT analytics row at ~38–46 h; YT is only synced through Manager, so probably lag). Garbage Day (12-07 10:00) is no longer stuck: Metricool
-now shows "Published" with links on all 4, as does Backing In (12-07 18:00) and the Karaoke IG repost — all under 24 h, too early for analytics to confirm.
-Adult Skate / Counting Sheep (12-08) and Late Checkout / Paint Counter (12-09) pending. (Standing notes: IGRE27 retention comes back empty, so "Retention" =
-avg watch ÷ length. FB reels give no share/save counts; TikTok gives no watch time; FB "reach" reads 0 and is ignored.)
+**Data freshness (12-09 07:40 CT): no new numbers from any platform.** Every IG, TikTok, YouTube and Facebook row is identical to the 12-08 sync
+(IG/TT/FB through Mini Golf 12-06 18:00, YT through Manager 12-05 18:00); follower counts unchanged (IG 18 dated 12-06, TT 9 dated 12-06, YT 32 dated 12-07, FB 2 dated 12-04).
+Rows below keep their 12-08 values (ages as of 12-08).
+**Publishing check (per post, per network, last 3 days) — NOT all confirmed:**
+- **Garbage Day (12-07 10:00) and Backing In (12-07 18:00): UNCONFIRMED on all 4** — Metricool "Published" with links, but no analytics row on any platform at ~38–46 h.
+  No platform has synced anything newer than 12-06, so this is most likely Metricool lag, but it can't be confirmed (Garbage Day already stuck "publishing" once on 12-07).
+- **Karaoke Night IG repost (12-07 14:00): UNCONFIRMED** — "Published", no IG row at ~42 h.
+- **Pickle Jar + Mini Golf on YouTube: still UNCONFIRMED** — "Published" with links, no YT row at ~62–70 h (YT only synced through 12-05).
+- Adult Skate (12-08 10:00) and Counting Sheep (12-08 18:00): "Published" on all 4 with links, too early (~14–22 h). Late Checkout / Paint Counter (12-09) pending, not due yet.
+- No network is "error"/"failed" or stuck "publishing"/"pending" past its time.
+(Standing notes: IGRE27 retention comes back empty, so "Retention" = avg watch ÷ length. FB reels give no share/save counts; TikTok gives no watch time; FB "reach" reads 0 and is ignored.)
 
 | Ep | Title | Style | Length | Posted (CT) | Platform | Views | Reach | Likes | Comments | Shares | Saves | Avg watch | Retention | 3-s hold | Checked |
 |----|-------|-------|--------|-------------|----------|-------|-------|-------|----------|--------|-------|-----------|-----------|----------|---------|
@@ -133,11 +135,12 @@ avg watch ÷ length. FB reels give no share/save counts; TikTok gives no watch t
 | 28 | The Pickle Jar | | 90 s | 12-06 10:06 | FB | 209 | — | 1 | 0 | — | — | 10 s | 11% | — | 12-08 (~45 h) |
 | 29 | Mini Golf | | 76 s | 12-06 18:03 | FB | 233 | — | 1 | 0 | — | — | 12 s | 16% | — | 12-08 (~37 h) |
 | 23 | Karaoke Night | | 94 s | 12-03 18:03 | FB | 191 | — | 0 | 0 | — | — | 10 s | 11% | — | 12-08 (~109 h) |
-| 23 | Karaoke Night (IG repost) | | 94 s | 12-07 14:00 | IG | published, too early (~18 h) | | | | | | | | | 12-08 |
-| 28, 29 | Pickle Jar, Mini Golf | | 90 s, 76 s | 12-06 10:00, 18:00 | YT | **UNCONFIRMED** — Metricool "Published" with links, no YT analytics row at ~38–46 h (YT synced through Manager) | | | | | | | | | 12-08 |
-| 30, 31 | Garbage Day, Backing In | | 82 s, 83 s | 12-07 10:00, 18:00 | all 4 | Metricool now "Published" on all 4 with links; no analytics yet (too early, ~14–22 h) | | | | | | | | | 12-08 |
-| 32, 33 | Adult Skate, Counting Sheep | | 83 s, 70 s | 12-08 10:00, 18:00 | all 4 | scheduled (pending) | | | | | | | | | 12-08 |
-| 34, 35 | Late Checkout, The Paint Counter | | 93 s, 86 s | 12-09 10:00, 18:00 | all 4 | scheduled (pending) | | | | | | | | | 12-08 |
+| 23 | Karaoke Night (IG repost) | | 94 s | 12-07 14:00 | IG | **UNCONFIRMED** — "Published", no IG row at ~42 h | | | | | | | | | 12-09 |
+| 28, 29 | Pickle Jar, Mini Golf | | 90 s, 76 s | 12-06 10:00, 18:00 | YT | **UNCONFIRMED** — Metricool "Published" with links, no YT analytics row at ~62–70 h (YT synced through Manager) | | | | | | | | | 12-09 |
+| 30, 31 | Garbage Day, Backing In | | 82 s, 83 s | 12-07 10:00, 18:00 | all 4 | **UNCONFIRMED** — "Published" with links, no analytics row on any platform at ~38–46 h (nothing synced past 12-06) | | | | | | | | | 12-09 |
+| 32, 33 | Adult Skate, Counting Sheep | | 83 s, 70 s | 12-08 10:00, 18:00 | all 4 | "Published" with links; too early (~14–22 h) | | | | | | | | | 12-09 |
+| 34, 35 | Late Checkout, The Paint Counter | | 93 s, 86 s | 12-09 10:00, 18:00 | all 4 | scheduled (pending) | | | | | | | | | 12-09 |
+| 36, 37 | White Elephant, Bingo Night | | 90 s, 97 s | 12-10 10:00, 18:00 | all 4 | scheduled (random picks) | | | | | | | | | 12-09 |
 
 **All-platform views (platforms with data):** Register Four 4,417 · One Screw 3,876 · The Bathroom Key 3,551 · Parade Balloon 3,547 · The Thermostat 3,416 · The Middle Seat 3,368 · Thanksgiving 3,307 · The Drive-Thru 3,221 · Haircut 3,192 · Let Me Talk to My Manager 3,169 · League Night 3,156 · Memory Foam 3,148 · Gas Station Sushi 3,097 · The Laundromat 3,095 · Gift Wrap 3,032 · The Buffet 2,956 · Unexpected Goose 2,955 · Tuesday 2,933 · The Microwave 2,901 · On Hold 2,887 · The Stampede 2,853 · Christmas Lights 2,710 · Weather Man 2,671 · The Pickle Jar 2,201 (no YT yet) · Mini Golf 1,985 (no YT yet) · Karaoke Night 1,437 (no IG yet).
 
@@ -163,8 +166,9 @@ avg watch ÷ length. FB reels give no share/save counts; TikTok gives no watch t
 | 12-06 | 14 (no newer count; 0/0 on 12-06) | **8** (+1, dated 12-05) | 25 (no newer count) | **2** (+1, dated 12-04) | TikTok and FB each +1 |
 | 12-07 | 14 (no newer count; 0/0 on 12-07) | 8 (no newer count) | 25 (no newer count) | 2 (no newer count) | no new follower data anywhere |
 | 12-08 | **18** (+4, dated 12-06) | **9** (+1, dated 12-06) | **32** (+7, dated 12-07) | 2 (no newer count) | best day yet: +12 across platforms; YouTube still biggest and fastest |
+| 12-09 | 18 (no newer count; 0/0 on 12-09) | 9 (no newer count) | 32 (no newer count) | 2 (no newer count) | no new follower data anywhere |
 
-## Lessons (re-checked 2026-12-08 with the big catch-up sync: IG 25 reels, YT 24 Shorts, TT 26, FB 26)
+## Lessons (re-checked 2026-12-09 — no new numbers, so unchanged from the 12-08 check: IG 25 reels, YT 24 Shorts, TT 26, FB 26)
 
 1. **Shares come from an outing the viewer has done themselves — a shift at work, an errand, a night out, a meal out — with an absurd image early.**
    Top sharers (IG + TT + YT): Register Four 29 (retail shift), **The Buffet 28 (26 on IG — the most IG shares any reel has had)**, Parade Balloon
@@ -244,3 +248,4 @@ avg watch ÷ length. FB reels give no share/save counts; TikTok gives no watch t
 - 2026-12-07: No new numbers from any platform (all rows identical to 12-06) and no newer follower counts; IG reels and YT Shorts frozen at 12-04 for a 3rd straight day. All posts published OK (Pickle Jar + Mini Golf on all 4, Thermostat IG repost). Lessons, rules and experiments unchanged; experiment 5 still waits on IG/YT. Queue: Adult Skate + Counting Sheep scheduled 12-08.
 - 2026-12-07 (10:30): Correction — Bill reports TikTok hasn't shown a new post for over a day and Garbage Day isn't on Instagram. Pickle Jar/Mini Golf TikTok marked unconfirmed, Garbage Day stuck "publishing" on all 4. Stats run now verifies every post per network instead of trusting "Published" (Bill's call).
 - 2026-12-08: Big catch-up sync — IG reels through Mini Golf (first since 12-04, incl. the 2 PM reposts), YT Shorts through Manager, TT/FB through Mini Golf. Followers IG 14 → 18, TT 8 → 9, YT 25 → 32 (best day yet). **The Buffet: 26 IG shares (most ever on IG)**; Thermostat repost 1,968 IG views with 0 shares; Laundromat 56 s and Manager 52 s avg watch (most ever). Publishing: Pickle Jar/Mini Golf now confirmed on TikTok by analytics (were unconfirmed 12-07), but unconfirmed on YouTube (no row at ~38–46 h); Garbage Day + Backing In now "Published" on all 4, too early to confirm. Lesson 1 → medium-high, 2 rewritten (views ≠ shares), 3 → medium (long cuts fine), 8 notes better hooks, 9 → medium-high. Experiment 5 closed, 6 started (food outings). Length rule reworded; asked Bill again about the 35–50 s aim. Queue has nothing approved after Paint Counter (12-09 18:00).
+- 2026-12-09: No new numbers from any platform (all rows identical to 12-08) and no newer follower counts. Publishing check NOT clean: Garbage Day + Backing In unconfirmed on all 4 (no analytics row on any platform at ~38–46 h), Karaoke IG repost unconfirmed, Pickle Jar/Mini Golf still unconfirmed on YouTube — all "Published" in Metricool, most likely sync lag since nothing newer than 12-06 has synced anywhere; push sent. Lessons, rules and experiments unchanged (no new evidence); experiment 6 waits on numbers. Queue: White Elephant + Bingo Night (random picks) scheduled 12-10; Hibachi + Some Assembly Required approved.
