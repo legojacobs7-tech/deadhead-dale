@@ -2246,3 +2246,110 @@ In the morning, the moose shows up, takes one look at him and says, I knew you'd
 He says, the hill doesn't give a damn about your gold medal. The hill only cares if you go down.
 Dale chucks the heated sled with the cupholders straight into the creek.
 He walks back up the hill with his cheap cracked plastic one, sits down on it, and tells the kids to get the hell out of his lane.
+
+## Batch 2026-12-09
+
+Shaped by LEARNINGS.md: shares keep coming from outings the viewer has done (lesson 1: Register Four 29, Buffet 28), and one setting with escalation holds best (lesson 4), so A, B and E are outings named in line 1 (an all-night diner, the mall Santa line, an escape room) with the absurd image by line 2, a swerve ~35–45% in and a return to the same place. Experiment 6 (food vs other outings): A is the batch's one food outing, B and E are the non-food outings to compare against. C is the trucking one, D the at-home one. Length: 17–19 short lines. Freshness (Bill, 11-30): Gary only in E, geese only as one line of B's naughty list, no horse, no cops/courts/lawyers/rent, "since 19xx"-style gag only in B; no "son of a bitch"/"pissed the fuck off"; new towns (Kearney, Sioux Falls, Brattleboro, Fort Wayne); new shapes (A: falling into the cup and a town at the bottom, B: inside Santa's sack = the land of lost things, C: dug out by beavers and worshipped by cave fish, D: the underground drain highway, E: busting through wall after wall of other escape rooms). Endings lead into line 1, never repeat it. Italic line = suggested caption share line (not voiced).
+
+### 2026-12-09-A — Bottomless (food outing, all-night diner)
+_Share line: Tag the friend who's on their ninth free refill and swears they'll sleep fine._
+Dale slides into a booth at an all-night diner in Kearney, Nebraska, and orders the bottomless coffee.
+The waitress is a great blue heron with a name tag that says Lorraine, and she pours like she's got somewhere better to be, which she damn well does.
+Dale drinks it down, and there's no bottom. Just coffee, all the way down, black as hell.
+He drops in a sugar cube, and forty seconds later, way down in the dark, a tiny voice yells, ow, what the fuck.
+Lorraine tops him off without asking. She tops off everybody without asking, the pushy long-legged bitch.
+In the next booth, a stack of pancakes is arguing with its own syrup, and the syrup's winning, the sticky bastard.
+Dale leans way too far over the cup to look, and his cap falls in. Then his whole fat ass falls in after it.
+He sinks for a mile. It's warm and dark and smells like a gas station at dawn, which honestly isn't so damn bad.
+At the bottom, there's a whole little town built out of wet coffee grounds, and everybody down there is vibrating like a goddamn paint shaker.
+The guy in charge is a tiny man in a bathrobe with a lump on his head and Dale's sugar cube in his hand, and he wants a fucking word.
+Every refill Lorraine pours floods their whole town, and they've been bailing it out with thimbles for thirty years, the poor jittery bastards.
+Dale says he'll talk to her. They wrap him in a coffee filter for luck and launch him back up with a spoon catapult.
+He shoots out of the mug soaking wet, lands in the pie case, and the lemon meringue screams like hell.
+He tells Lorraine, ma'am, there's people down there, so for shit's sake, stop topping me off.
+Lorraine stares at him a long time. Then she tops him off. Then she tops off the pie. Then she tops off the cook, the cold-hearted feather duster.
+Dale puts his hand over the cup like a lid, and she pours right through his fingers, looking him dead in the eye.
+Way down in the cup, a tiny voice yells, you had one job, you useless fat-ass.
+Dale leaves a five on the table and drives three hours, wired out of his goddamn mind, grinding his teeth like a beaver.
+At two in the morning he still can't sleep, so he turns the truck around and heads for the only lights on the whole damn highway.
+
+### 2026-12-09-B — The Mall Santa (outing, holiday, Santa line)
+_Share line: Tag the friend who'd still sit on Santa's lap at fifty._
+Dale's in line for the mall Santa in Sioux Falls, behind forty kids, and he's the only one in line with a goddamn mustache.
+The line elf is a possum in a little green hat, and every time a kid cries, he plays dead, the useless little shit.
+Santa is a grizzly bear in the red suit, nine hours with no break, eating the candy canes plastic and all.
+The photographer is a parrot who repeats everything you say, loud, to the whole damn food court.
+Dale finally sits down on the bear's lap, and both knees go off like shotguns. The whole mall ducks.
+Santa asks what he wants. Dale says, a truck that starts at twenty below, and the parrot screams it at the Cinnabon like an asshole.
+Santa pulls out the naughty list. Dale's page runs down the escalator and out into the parking lot: called a goose a bitch, twice, and stole the good pen from the bank, the shameless bastard.
+Dale says, can I at least look in the sack? He sticks his head in, and the sack swallows him whole, ass and all.
+Inside is every lost thing there ever was. Every left sock, every TV remote, every pen, piled up like goddamn mountains.
+A kid who got lost at this mall in 1996 lives in there now. He's forty, he runs the place, and he's not leaving for shit.
+He sits on a throne of car keys, wearing a crown of reading glasses everybody's grandma was looking for, the smug little prick.
+Dale finds his good pocketknife, his high-school letter jacket, and his whole goddamn patience, still in the box.
+The lost king says nothing leaves the sack, so Dale hands him a napkin with his mom's phone number on it, and the guy bawls his damn eyes out.
+Dale crawls out the drawstring onto the bear's lap with forty socks stuck to him, and the parrot announces every single one.
+The bear's shift is over. He shoves Dale off, takes off the hat and walks out the emergency exit into the snow, not giving one single damn.
+The possum flips the sign to back in fifteen minutes and plays dead right on top of it, the lazy bastard.
+The photo comes out: Dale covered in socks, crying, and the bear flipping the bird. Twenty-five bucks, says the greedy-ass parrot.
+Dale buys three copies, then walks to the back of the line, because he never got to finish his goddamn list.
+
+### 2026-12-09-C — Low Clearance (trucking, a low railroad bridge)
+_Share line: Tag the friend who sucks in their gut through a tight spot like it actually helps._
+Dale's truck is thirteen foot six, and the railroad bridge outside Brattleboro, Vermont, says thirteen foot six, so he sucks in his gut.
+The bridge has an old stone face carved in it, and it says, don't you fucking dare, tubby.
+Dale dares. The truck goes in like a cork in a wine bottle and stops dead with a long, wet squeak.
+The trailer roof screams, the bridge screams, and a pigeon on top screams just to be included, the needy little rat.
+The whole town comes out with lawn chairs, and somebody's grandpa says he's never seen anything this goddamn stupid, and he was in the Navy.
+Dale lets the air out of all eighteen tires, and the truck drops an inch with a noise like a fat man easing into a hot bath.
+Still stuck. The bridge says, it's not the tires, it's you, you big greasy bastard.
+So Dale hires beavers. Six of them in hard hats, eighty grand, two-hour workdays, the lazy flat-tailed crooks.
+They dig the road out from under the truck, and then they keep digging, because a beaver doesn't know when to quit for shit.
+They hit an underground river, and the whole rig drops through the road into a cave full of glowing blind fish.
+The fish have never seen a trucker. They think he's God, and honestly, Dale doesn't correct the poor dumb bastards.
+They build him a shrine out of mud and bring him little rocks every morning, and he lets them, the shameless asshole.
+But the load's due in Boston by Friday, and dispatch does not give a shit if he's God.
+So the fish carry the truck up the river on their backs, a thousand of them, glowing like a goddamn parade.
+They spit it out of a pond on the other side of the bridge, and the pigeon screams again for no damn reason.
+The bridge watches him go and says, that doesn't count, you cheating hillbilly piece of shit.
+Two weeks later, coming back empty, Dale sees the same bridge from a mile off, and his belly starts creeping in all by itself.
+
+### 2026-12-09-D — The Drain (at home, the shower drain)
+_Share line: Send this to the friend who's scared to look at what's down their shower drain._
+Dale's shower is draining slow as hell, so he's standing ankle-deep in his own filth like a goddamn flamingo.
+He fishes down the drain with a coat hanger, hooks something, and it hooks him back.
+He pulls out a hairball the size of a raccoon, and it says, took you long enough, dumbass.
+His name is Lyle. He's every hair Dale ever lost, and he remembers the mullet, and he's still embarrassed as shit about it.
+Dale keeps pulling. A sock, a hotel soap he swears to God he never stole, and a tiny wet accordion that plays one sad note.
+Then a whole grown man named Rudy in a snorkel, who says Dale's pipes are the nastiest he's crawled through all week, no offense, you filthy animal.
+Rudy says the drains are all connected. Every tub in America, one big wet highway, and the traffic is a fucking nightmare.
+So Dale rubs himself down with conditioner and goes down the drain feet-first, because there's nothing good on TV anyway.
+Down there it's a whole city of pipes, lit up by bathroom night-lights, and the only rule is nobody makes eye contact, goddamn it.
+A guy sells lost wedding rings off a blanket, the shady bastard, and a crab directs traffic with a toothbrush.
+Dale takes a wrong turn and pops up in a lady's bubble bath in Baton Rouge, and she beats him with a loofah like he owes her money.
+He's lost for hours. Every pipe looks the same, and every one of them smells like ass.
+Lyle finds him, ties himself around Dale's waist like a rope and drags him home, bitching the whole damn way.
+Dale pops up through his own drain, and the water's gone. Rudy cleared it on his way out, the beautiful snorkeled son of a gun.
+Best shower of his life. Hot water, good pressure, Lyle humming in the soap dish.
+Then Dale shampoos, and a whole handful of hair comes out and slides down the drain, and Lyle says, oh, here we fucking go.
+Three days later, the water's creeping up his ankles again, and somewhere down there, Lyle's laughing his ass off.
+
+### 2026-12-09-E — Escape Room (night out, Gary)
+_Share line: Tag the friend who'd bust through the wall before solving one single clue._
+Dale and Gary are locked in an escape room in Fort Wayne, Indiana, with sixty minutes on the clock, and Gary already has to piss.
+The theme is Pirate's Curse, and the hint guy is a real skeleton in the corner who says warmer, colder, in a voice like a busted fax machine.
+The first lock on the treasure chest needs four digits. Dale tries one-two-three-four, like a dumbass, and it opens.
+Inside is a crab in a tricorn hat who says the next clue costs five bucks, the greedy little crook.
+Gary pays the crab, tells him Dale's good for it, then elbows Dale like he's the cheap bastard.
+Twenty minutes in, Dale gets bored and hits the wall with his shoulder. The wall is fake. His shoulder is not. Goddamn.
+Through the hole is the room next door, where a bachelorette party has been locked in a werewolf room for six hours, and they've gone feral as hell.
+Dale busts through that wall too, and the next one, and the next one, and every room is weirder than the last.
+One room's theme is Tuesday at the DMV. One is your dad's garage, and the only clue is a coffee can of loose screws, which is a real shitty clue.
+One is just a guy named Lenny eating soup alone in the dark, who looks up and says, get the fuck out.
+The last wall drops Dale into the break room, where four teenagers in polo shirts watch every room on little TVs, laughing their asses off.
+They tell him nobody has ever gotten out. The front door was never locked. It says pull, you dumb shit.
+Dale walks back through every busted wall, past Lenny, past the werewolf ladies, to tell Gary.
+Gary's sitting on the treasure chest with the skeleton, sharing a cigarette, and they're best friends now, the backstabbing jackass.
+The clock hits zero. Fog machine, siren, and the skeleton says, you're dead, matey, the curse got your fat ass.
+Gary says that was rigged, they were so damn close, and he's not leaving Fort Wayne a loser.
+He books the room again for next Friday, and tells the kid at the counter to make it seventy minutes this time, because he has to piss again.
