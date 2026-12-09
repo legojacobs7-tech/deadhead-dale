@@ -796,7 +796,7 @@ Back inside, Gary goes home with the fruitcake, the fish, the candle, and Dale's
 So next December, Dale shows up an hour early, with a heated toilet seat under his arm and a plan.
 
 ## 2026-12-07-B — Bingo Night
-status: approved (random pick, Bill didn't choose)
+status: scheduled 2026-12-10 18:00 CT (episode 37) (random pick, Bill didn't choose)
 caption share line: Tag the friend who plays forty bingo cards and still yells at the caller.
 script:
 It's bingo night at the VFW hall in Dubuque, and Dale's got one card and one dauber, like a goddamn rookie.
