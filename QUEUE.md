@@ -772,3 +772,47 @@ So Dale paints the living room Whispering Oat, sits on his beige couch, and vani
 His dog sits on him. The pizza guy sets the pizza on him. The walls whisper about him, the gossipy bitches.
 By the weekend the paint dries a shade darker, and now there's a big fat Dale-shaped spot on the wall.
 Dale sighs, grabs his keys and one paint chip, and heads back to the home store.
+
+## 2026-12-06-E — White Elephant
+status: approved (random pick, Bill didn't choose)
+caption share line: Tag the coworker who steals the good gift at white elephant every year.
+script:
+It's the trucking company Christmas party in Green Bay, and it's time for the goddamn white elephant.
+Twenty-dollar limit, three steals per gift, and dispatch takes it way too fucking seriously.
+Gary opens a singing fish on a plaque, and it sings a whole song about what a cheap bastard Gary is.
+Dale unwraps a fruitcake. It's breathing. Heavy.
+Linda from billing steals it in two seconds and cradles it like a baby, the crazy-ass psycho.
+Dale gets stuck with a candle that smells exactly like Gary's left boot, and the candle knows it, the stinky waxy shit.
+Then the last gift gets opened: a heated toilet seat. The whole room goes dead quiet.
+It gets stolen once. Twice. On the third steal, a dispatcher tackles a forklift driver, and holy shit, it's war.
+They dig trenches between the buffet tables. The cheese ball is a land mine. Nobody's safe, not even the damn intern.
+Dale spends the night in a foxhole behind the punch bowl with Gary's singing fish, who sings to keep his spirits up, the brave little bastard.
+At midnight, somebody on the other side starts singing Silent Night, and both sides climb out and split the cheese ball like civilized assholes.
+But the heated toilet seat is sick of being fought over. It unplugs itself and walks right out into the snow.
+Dale finds it in the parking lot, steaming in the dark, warm as hell.
+It says, every year it's the same shit. Nobody wants me for me.
+Dale sits down on it. It's the warmest, most beautiful moment of his whole goddamn life.
+Back inside, Gary goes home with the fruitcake, the fish, the candle, and Dale's truck keys, the sticky-fingered dickweed.
+So next December, Dale shows up an hour early, with a heated toilet seat under his arm and a plan.
+
+## 2026-12-07-B — Bingo Night
+status: approved (random pick, Bill didn't choose)
+caption share line: Tag the friend who plays forty bingo cards and still yells at the caller.
+script:
+It's bingo night at the VFW hall in Dubuque, and Dale's got one card and one dauber, like a goddamn rookie.
+Next to him, Marge, the eighty-four-year-old who opened his pickle jar, is playing forty cards with her eyes shut and a cigarette going, not giving a single shit.
+The caller is a ping-pong ball with a tiny microphone, and it keeps calling its own number, the self-centered little prick.
+Dale's dauber is so damn nervous it pees purple ink down his arm every time a number gets called.
+Marge wins a ham. Marge wins a toaster. Marge wins a timeshare in Branson and doesn't even look up, the ruthless old buzzard.
+Dale needs O-seventy-one. The ball calls O-seventeen, and Dale yells BINGO so loud the ham falls off the table.
+False bingo. The hall goes dead quiet, and Marge stubs her cigarette out on his card, slow as hell.
+By VFW law, six grandmas carry him out the back door like a canoe and chuck his fat ass in a snowbank.
+Across the street, the Elks Lodge is having bingo too, and over there, the balls are bowling balls and the daubers are paint rollers.
+The caller is a moose head on the wall that still thinks it's alive, and nobody has the balls to tell him.
+Dale wins nine games straight. A jet ski. A fax machine. A live alpaca named Doreen who spits right in his face, the ungrateful bitch.
+But it doesn't feel right. The bikers over there are nice to him, and that's no damn fun.
+So he drags the jet ski and Doreen back across the street through the goddamn snow.
+Marge stares at him for a long time. Then she slides one card his way, and Doreen spits on her.
+Marge spits right back, dead center, and now they're best friends, which scares the shit out of everybody.
+Last game, Dale needs one number. The ping-pong ball calls its own number again, and Marge wins another fucking ham.
+Next Tuesday at seven, Dale ties Doreen up by the door, cracks his knuckles, and walks in.

@@ -96,3 +96,21 @@ Before that day, whoosh (128 uses) and ding (122) were in almost every shot. See
 | whispers | gossipy overlapping whispers and giggles | 3.5 s used (9.7 s file) |
 | roller | wet paint roller up and down a wall | 3 s used (4.8 s file) |
 | gallery | art-gallery crowd murmur, wine glasses, quiet strings | 4 s used (25 s file) |
+
+## Added 2026-12-09 (ep 36 White Elephant)
+| name | sound | length |
+|------|-------|--------|
+| singingfish | animatronic singing wall fish: motor whir, flapping, tinny robot song | 4 s used (14.6 s file) |
+| breathing | slow, heavy, wheezy creepy breathing | 4 s used (6.4 s file) |
+| tackle | grunt, body tackle into a folding table, table collapses, plates crash | 3 s used (3.8 s file) |
+| snowsteps | boots crunching through deep snow, winter wind | 3 s used (10.8 s file) |
+| cheeseboom | thump explosion with a wet splat, debris pattering down | 3 s used (5.6 s file) |
+
+## Added 2026-12-09 (ep 37 Bingo Night)
+| name | sound | length |
+|------|-------|--------|
+| bingocage | bingo cage spinning, plastic balls rattling, one pops out | 3 s used (3.3 s file) |
+| dauber | single wet bingo-dauber stamp | 0.4 s |
+| spit | loud wet hocking spit and splat (alpaca) | 2.2 s |
+| snowbank | heavy body thrown into a deep snowbank, soft whumpf | 2 s |
+| bowling | bowling balls rolling and crashing on a wooden floor | 3 s used (10 s file) |
