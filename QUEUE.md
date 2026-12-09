@@ -816,3 +816,48 @@ Marge stares at him for a long time. Then she slides one card his way, and Doree
 Marge spits right back, dead center, and now they're best friends, which scares the shit out of everybody.
 Last game, Dale needs one number. The ping-pong ball calls its own number again, and Marge wins another fucking ham.
 Next Tuesday at seven, Dale ties Doreen up by the door, cracks his knuckles, and walks in.
+
+## 2026-12-08-A — The Hibachi
+status: approved
+caption share line: Tag the friend who has never once caught the shrimp in their mouth.
+script:
+It's Gary's birthday dinner at a hibachi grill in Laramie, and Dale is sitting way too goddamn close to the grill.
+The chef is a seven-foot armadillo in a tall white hat who hasn't said one word all night, and he's been staring at Dale's belly like it's on the fucking menu.
+He flips a shrimp at Dale's mouth. It hits him dead in the eye, and the whole table claps like jackasses.
+Shrimp two bounces off his forehead. Shrimp three goes down his shirt and lives there now, and it's pissed as hell about it.
+The armadillo builds an onion volcano, and it erupts for real. Lava, smoke, the whole damn thing.
+Gary orders another Mai Tai while the table's on fire, because Gary doesn't give a shit about anything.
+The armadillo shapes the fried rice into a little heart, slides it over to Dale, then cuts it in half with his spatula. Cold as hell.
+That's it. Dale grabs a spatula off the next table, and the whole restaurant goes dead quiet, like a goddamn saloon.
+Tumbleweeds blow through the parking lot. A waiter hides behind the fish tank, and the fish hide behind him, the chickenshit cowards.
+They duel. Spatula against spatula, zucchini flying, sparks everywhere, and some lady filming the whole thing sideways like a dumbass.
+The armadillo flips an egg forty feet up. It hatches on the way down, and the chick lands on Dale's head and calls him a fat-ass.
+Dale flips a shrimp right back. It sails over the parking lot, across Wyoming, and into a hot tub in Nebraska, and the guy in there is pissed.
+The armadillo finally speaks. Deep voice. He says, nobody's ever thrown one back, you sweaty bastard.
+He takes off his tall white hat and puts it on Dale's head, and the whole restaurant loses their shit.
+Now Dale works the grill on weekends, and he hits every customer right in the eye, every goddamn time.
+Gary still doesn't tip. He says the onion volcano was mediocre, the cheap-ass weasel.
+The shrimp in Dale's shirt finally moves out, and leaves a note: you smell like soy sauce and failure, dickhead.
+Next year, Gary books his birthday at the same place, and Dale walks in, sits down, and scoots his chair right up to the grill.
+
+## 2026-12-08-D — Some Assembly Required
+status: approved
+caption share line: Tag the friend who always has five screws left over and says it's fine.
+script:
+Dale's putting together a flat-pack bookshelf in his living room, and there are three hundred goddamn pieces on the floor.
+The instructions have no words, just a little bald cartoon man smiling like an asshole.
+Dale's cat and the vacuum sit on the couch in headsets and start calling it like Monday Night Football.
+The cat says, and Dale's going with the wrong screw, folks, he knows it's the wrong screw, he's just too damn stubborn.
+Dale puts the first shelf in upside down, and the dust bunnies under the couch go fucking wild.
+At halftime, the dust bunnies do a little marching-band show, and honestly, it's pretty damn good.
+Then the cartoon man climbs right off the page, still smiling, and he doesn't say a word, which is creepy as shit.
+He grabs Dale's hand and pulls him into the instructions: a big white world with no walls, where everything is a diagram.
+Out there, lost men wander forever, each holding one wooden dowel and a tiny wrench, crying their goddamn eyes out.
+One guy's been stuck on step four so long his beard has a beard, and his wife remarried a recliner.
+The cartoon man points at things and smiles. That's all he does. Dale wants to punch his smooth little face so fucking bad.
+Dale finds the exit, a big arrow that says flip page, flips the whole damn page, and lands face-first on his own carpet.
+The vacuum says, what a comeback, Jim. The cat says, I take back everything I said about him, except the fat part.
+Dale finishes the bookshelf in forty seconds flat, with his bare hands, like a goddamn animal.
+Five screws left over. The booth goes quiet. The vacuum whispers, oh, holy shit, Jim.
+Dale sets one book on it. The whole thing folds up like a lawn chair and pins him to the floor, and the cartoon man smiles up from the box like he planned this shit all along.
+Next morning, Dale drags the box back out, dumps every piece on the floor, and starts counting.
