@@ -774,7 +774,7 @@ By the weekend the paint dries a shade darker, and now there's a big fat Dale-sh
 Dale sighs, grabs his keys and one paint chip, and heads back to the home store.
 
 ## 2026-12-06-E — White Elephant
-status: approved (random pick, Bill didn't choose)
+status: scheduled 2026-12-10 10:00 CT (episode 36) (random pick, Bill didn't choose)
 caption share line: Tag the coworker who steals the good gift at white elephant every year.
 script:
 It's the trucking company Christmas party in Green Bay, and it's time for the goddamn white elephant.
