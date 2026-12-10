@@ -10,6 +10,15 @@ Metricool stays connected only for analytics (read-only).
 - Channels: none linked yet as of 12-10 11:30 CT (Bill was having trouble linking Instagram; trying the web version).
   Always call list_channels first; never guess channel ids.
 
+## Rotation rule (Bill, 2026-12-10: "from now on we will rotate between buffer and metricool so we don't run out of space")
+- Metricool free = 20 published posts per calendar month, each network counts (one episode on 4 networks = 4). Resets on the 1st.
+  It is used up for December 2026 (Late Checkout, Paint Counter, White Elephant, Bingo Night, Hibachi, Assembly all errored "account limit").
+- Buffer free = 10 queued posts per channel at a time, no monthly cap — it carries the regular schedule.
+- Each production run: count Metricool posts already published this month (getScheduledPosts from the 1st, status PUBLISHED, per network).
+  Alternate episodes between the two (Metricool, Buffer, Metricool, ...) while Metricool has room for all the networks the episode needs;
+  once Metricool would go over 20 for the month, use Buffer only. Never schedule an episode on both tools for the same network.
+- Log which tool each episode went through in EPISODES.md.
+
 ## Backlog (videos uploaded to Buffer, not yet live anywhere) — post in this order into the next free 10:00 / 18:00 CT slots
 
 | Ep | Title | Buffer video asset id | Status |
