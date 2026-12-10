@@ -818,7 +818,7 @@ Last game, Dale needs one number. The ping-pong ball calls its own number again,
 Next Tuesday at seven, Dale ties Doreen up by the door, cracks his knuckles, and walks in.
 
 ## 2026-12-08-A — The Hibachi
-status: approved
+status: scheduled 2026-12-11 10:00 CT (episode 38)
 caption share line: Tag the friend who has never once caught the shrimp in their mouth.
 script:
 It's Gary's birthday dinner at a hibachi grill in Laramie, and Dale is sitting way too goddamn close to the grill.
