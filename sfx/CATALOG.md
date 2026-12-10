@@ -114,3 +114,21 @@ Before that day, whoosh (128 uses) and ding (122) were in almost every shot. See
 | spit | loud wet hocking spit and splat (alpaca) | 2.2 s |
 | snowbank | heavy body thrown into a deep snowbank, soft whumpf | 2 s |
 | bowling | bowling balls rolling and crashing on a wooden floor | 3 s used (10 s file) |
+
+## Added 2026-12-10 (ep 38 The Hibachi)
+| name | sound | length |
+|------|-------|--------|
+| sizzle | hibachi griddle oil sizzle + spatulas tapping on steel | 3 s used (10 s file) |
+| spatclang | two metal spatulas clashing like a sword fight | 1.9 s |
+| volcano | rumble + whooshing fire burst + bubbling lava | 2.7 s |
+| westwind | western standoff: desert wind, tumbleweed, lonesome whistle, hawk cry | 4 s used (10 s file) |
+| chick | egg shell cracks, baby chick cheeps | 2.4 s |
+
+## Added 2026-12-10 (ep 39 Some Assembly Required)
+| name | sound | length |
+|------|-------|--------|
+| rattle | flat-pack box dumped: boards clatter, screws rattle and scatter | 3 s used |
+| pageflip | one big crisp paper page flipped, close-up flap/swish | 2.2 s used |
+| crowd | football stadium crowd roars after a big play | 3.5 s used (10 s file) |
+| drumline | tiny marching band: snare cadence + squeaky brass fanfare | 5 s used (10 s file) |
+| chairfold | bookshelf folds flat like a lawn chair: wood snap, clack, thump, "oof" | 3 s used |

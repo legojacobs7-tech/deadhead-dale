@@ -32,7 +32,9 @@ LONG = {"kazoo": 7.0, "slowclap": 5.0, "trombone": 3.5, "catapult": 3.2, "icecra
         "gurgle": 3.5, "snore": 2.8, "steps": 2.9, "applause": 2.6, "puck": 2.9, "organ": 3.1, "fencepull": 3.2, "dieselsnore": 3.5, "gavel": 2.6, "hooves": 3.0,
         "cartroll": 3.0, "bottlerain": 3.0, "dresserdrag": 3.0, "mintcrunch": 2.6, "staple": 2.3, "whispers": 3.5, "roller": 3.0, "gallery": 4.0,
         "singingfish": 4.0, "breathing": 4.0, "tackle": 3.0, "snowsteps": 3.0, "cheeseboom": 3.0,
-        "bingocage": 3.0, "bowling": 3.0}
+        "bingocage": 3.0, "bowling": 3.0,
+        "sizzle": 3.0, "volcano": 2.7, "westwind": 4.0, "chick": 2.4,
+        "rattle": 3.0, "crowd": 3.5, "drumline": 5.0, "chairfold": 3.0}
 def lib(name, maxdur=2.2):
     maxdur = LONG.get(name, maxdur)
     if name not in _lib:
@@ -48,7 +50,9 @@ LIBNAMES = ["honk", "flock", "crash", "cha", "ding", "buzz", "whoosh", "chomp", 
             "rimshot", "boing", "slide", "scratch", "applause", "slowclap", "gasp", "laugh", "splat", "punch", "glass", "thud", "knock", "slam", "steps", "baa", "moo", "alarm", "snore", "skates", "icecrack", "catapult", "kazoo", "gurgle", "shaker", "camera", "tada", "trombone", "bark", "squeak", "puck", "kiss", "splinter", "organ", "exitdoor", "fencepull", "nutshot", "dieselsnore", "gavel", "hooves",
             "cartroll", "bottlerain", "dresserdrag", "blanketrip", "mintcrunch", "staple", "whispers", "roller", "gallery",
             "singingfish", "breathing", "tackle", "snowsteps", "cheeseboom",
-            "bingocage", "dauber", "spit", "snowbank", "bowling"]
+            "bingocage", "dauber", "spit", "snowbank", "bowling",
+            "sizzle", "spatclang", "volcano", "westwind", "chick",
+            "rattle", "pageflip", "crowd", "drumline", "chairfold"]
 SFX_SYN = {"crash": E.sfx_crash, "horn": E.sfx_horn, "whoosh": E.sfx_whoosh, "ding": E.sfx_ding, "buzz": E.sfx_buzz,
        "chomp": E.sfx_chomp, "ring": E.sfx_ring, "burp": E.sfx_burp, "pop": E.sfx_pop, "honk": sfx_honk, "cha": sfx_cha}
 
