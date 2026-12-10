@@ -2353,3 +2353,113 @@ Gary's sitting on the treasure chest with the skeleton, sharing a cigarette, and
 The clock hits zero. Fog machine, siren, and the skeleton says, you're dead, matey, the curse got your fat ass.
 Gary says that was rigged, they were so damn close, and he's not leaving Fort Wayne a loser.
 He books the room again for next Friday, and tells the kid at the counter to make it seventy minutes this time, because he has to piss again.
+
+## Batch 2026-12-10
+
+Shaped by LEARNINGS.md: shares keep coming from outings the viewer has done (lesson 1: Register Four 29, Buffet 28) and one setting with escalation holds best (lesson 4), so A, B and E are outings named in line 1 (splitting the check at a steakhouse, the airport rental-car counter, an ugly sweater contest), absurd image by line 2–3, swerve ~40% in, back to the same place. Experiment 6 (food vs other outings): A is the batch's one food outing; B and E are the non-food outings to compare. C is the trucking one, D the at-home one (seasonal). Length: 18–19 short lines. Freshness (Bill, 11-30): the last batches leaned on "Dale falls into a hidden world" (cup town, Santa's sack, cave, drain city, the instructions), so none of these do; new shapes (A: the table splits into two countries, war and a peace treaty; B: every "no" makes the car bigger, then the damage inspection; C: a road race with a tornado; D: take after take with a fashion photographer; E: a contest with judges). Gary only in E, a goose only as one line of B, no horse, no cops/courts/lawyers/rent, no "since 19xx", no "son of a bitch"/"pissed the fuck off"; new towns (Lubbock, Spokane, Tupelo, Bozeman). Endings lead into line 1, never repeat it. Italic line = suggested caption share line (not voiced).
+
+### 2026-12-10-A — Separate Checks (food outing, splitting the check)
+_Share line: Tag the friend who "only had a water" and wants to pay exactly zero dollars._
+Dale's at a steakhouse in Lubbock with nine guys from dispatch, and the waiter asks, one check or separate?
+The waiter is an octopus in a bow tie, and he didn't write down a goddamn thing. He just nodded at everybody with all eight arms.
+The check comes on a roll of receipt paper as long as a bowling lane, and it's still fucking printing.
+Dale had the chicken fried steak. Somehow he's on the hook for nine beers, a lobster and a whole damn birthday cake.
+Randy from nights says he only had a water, and he's got steak sauce all over his chin, the lying sack of shit.
+Big Pete wants to split it even, because Big Pete ate two ribeyes and half of everybody's fries, like a fucking wood chipper.
+Nobody at the table has carried cash in years. Somebody pays with a coupon for a free oil change, and the octopus takes it, the spineless bastard.
+Then somebody draws a line of ketchup right down the middle of the tablecloth, and just like that, it's a border, goddamn it.
+Dale's half becomes a country called Chicken Fried. Randy's half calls itself Water Only, population one lying asshole.
+They elect presidents. They print money on napkins. Big Pete invades the bread basket, and nobody's surprised for shit.
+The war lasts forty minutes. Butter knives, jalapeño poppers, and the salad bar burns like hell.
+The octopus runs a field hospital with all eight arms, and sneaks a little tip off every plate, the slippery prick.
+The peace talks happen in the kitchen, by the dish pit, under one flickering lightbulb, and everybody's cranky as shit.
+They sign the treaty in steak sauce: Dale pays for the cake, Randy finally admits to a Coke, and Big Pete keeps the bread basket, the greedy ass.
+That leaves the lobster. Nobody ordered the lobster. It's been sitting at the end of the table in a little bib the whole night, eating off everybody's plate.
+The lobster stands up, says, nice doing business with you, dumbasses, and walks out the front door without paying a damn dime.
+They all tip forty percent out of pure shame, and the octopus cries in eight directions.
+Next Friday, same booth, same nine assholes, and the octopus slides up with his little notepad and a real bad feeling.
+
+### 2026-12-10-B — The Rental Counter (errand, airport rental-car counter, goose cameo)
+_Share line: Tag the friend who always says no to the insurance._
+Dale's at the rental car counter at the Spokane airport, and all he wants is the cheapest goddamn car they've got.
+The agent is a hedgehog in a blazer, standing on a stack of brochures, smiling like he's about to ruin Dale's whole fucking week.
+He says the compact is gone, but for nine bucks more, Dale can have a minivan with a mariachi band already in the back.
+Dale says no. The hedgehog types for four straight minutes without blinking, the creepy little prick.
+Insurance? Dale says no. The hedgehog slides over a photo of a car on fire in a lake and says, your funeral, asshole.
+Toll pass? No. Prepaid gas? No. A guy named Ron who rides in the trunk and screams if you speed? Hell no.
+Dale said no to everything, and somehow he owes eleven hundred dollars, which is pure horseshit.
+And every time he says no, the car gets bigger. Minivan. School bus. A cement mixer. A goddamn blimp, tied up out on runway six.
+The line behind him wraps around baggage claim and out into Idaho, and they've started a little town back there, with a mayor who already hates Dale's fat guts.
+The GPS on the counter is a goose in a headset, and every direction she gives is just, go to hell, in a different accent.
+Dale signs, just to make it stop. Forty pages, initial here and here and here, and one page that just says sucker, in big-ass letters.
+The hedgehog hands over the keys. It's the blimp. Of course it's the fucking blimp.
+Dale flies it to his cousin's for three days, and he can't park a blimp for shit, so he ties it to a church steeple, and the preacher's mad as hell.
+Back at the counter, the hedgehog walks all the way around the blimp with a clipboard and a tiny flashlight, real slow, humming like a jackass.
+He finds a scratch. Then a dent. Then a family of raccoons living in the gondola, who say they were there first, the furry squatters.
+Damage fee, cleaning fee, raccoon fee, and one called a because-I-can fee, which is honestly fucking beautiful.
+Dale says, I got the insurance, didn't I? And the hedgehog slides the photo of the burning car back across the counter and winks.
+Twenty-two thousand dollars. Dale pays with his truck, his boots and his mustache, and the hedgehog hangs the mustache on the wall with all the others, the smug bastard.
+Next spring, Dale lands in Spokane again with a brand-new mustache, and he walks off the plane with a real bad feeling in his gut.
+
+### 2026-12-10-C — Wide Load (trucking, hauling a house with the family still inside)
+_Share line: Send this to the friend who'd keep eating dinner through a tornado._
+Dale's hauling a whole house down Highway 45 outside Tupelo, with a wide-load banner and a pilot car out front.
+The family never moved out. They're in there right now eating pot roast, and Grandpa's yelling at Dale to quit hitting every goddamn pothole.
+The pilot car driver is a bulldog in aviators who takes this job way too fucking seriously. He salutes every mailbox.
+At the first red light, the dad opens the front door and asks if Dale can swing by the pharmacy, because Grandpa's out of his pills and out of his damn mind.
+Dale says, it's a wide load, Doug, I can't just swing by shit.
+The teenage daughter's up on the roof with a ring light, telling forty thousand strangers her life is fucking over.
+Cars honk. The house honks back. Dale didn't know a house could honk, and he's scared as hell of it.
+Then a tornado touches down beside the highway, takes one look at a house doing sixty, and says, oh hell no, that's my move.
+They race. The tornado with a whole trailer park, Dale with a split-level ranch, side by side through three counties, neck and fucking neck.
+The family doesn't even look up from the pot roast. The mom says, Dale, use your goddamn blinker.
+Up ahead, a little old lady on a riding mower is doing five miles an hour in the fast lane, and she flips off the tornado.
+Dale goes around her on the shoulder, up on two wheels, and Grandpa doesn't spill one drop of his coffee, the tough old bastard.
+The tornado gives up, shakes Dale's hand, and sets the trailer park back down exactly where it was, only now it's in Alabama.
+They roll up to the new lot in Huntsville at sundown, and the neighbors are already out front with a casserole and a list of complaints, the nosy assholes.
+Dale backs the house in. Sixty-point turn. The bulldog waves him in and cries the whole damn time, because he loved this job.
+The family steps out on the porch for the first time all day, and Grandpa says, this ain't Tupelo, and Dale says, no shit, Earl.
+The dad tips him forty bucks and the rest of the pot roast, and asks if he can come back for the garage, because they forgot the goddamn garage.
+Then Dale's phone rings. It's dispatch: another house outside Tupelo, a two-story, and the family says they'll keep the stove on.
+
+### 2026-12-10-D — The Christmas Card (at home, self-timer photo)
+_Share line: Tag the friend who blinks in every single photo._
+Dale's taking his own Christmas card photo in his living room, with the camera on a stack of phone books and a ten-second timer.
+He hits the button, runs, trips over the ottoman and eats shit right in front of the tree. Flash. Take one.
+Take two, the tree leans in at the last second and photobombs him, the attention-starved bitch.
+Take three, his hamster Doreen is in the shot, but she's turned her back on the camera, because she's still pissed about Thanksgiving.
+Take four, Dale blinks. Take five, Dale blinks. Take six, he blinks so hard a light bulb pops in the kitchen, for fuck's sake.
+The camera starts talking. It says, buddy, I've shot weddings, I've shot a goddamn eclipse, and I've never seen a face like yours.
+So it calls in a pro: a flamingo fashion photographer from Milan in a black turtleneck, who drops in through the chimney like a dramatic asshole.
+He says, give me sad trucker, give me sexy trucker, give me trucker who just saw his tax bill, and Dale gives him the same face every damn time.
+He brings in a wind machine. The tinsel flies off, the ornaments fly off, and Doreen flies across the room, screaming every swear a hamster knows.
+He brings in a smoke machine, and the smoke detector goes off and joins the shoot, beeping on the beat, the needy plastic shit.
+The neighbors line up on the lawn with cocoa to watch through the window, like it's the goddamn Nativity.
+Take four hundred. Dale's mustache has given up and slid down to his chin.
+The flamingo screams that Dale has a face for radio, and flies back to Milan without his turtleneck, bare-ass naked and furious.
+Now it's just Dale and the camera again, and the camera says, real quiet, one more, big guy. For me.
+Dale doesn't run. He sits down in his recliner, Doreen climbs up on his belly, the tree leans in, and the smoke detector beeps once, real soft.
+Flash. Everybody's eyes are closed, and it's the best goddamn picture ever taken.
+He mails a hundred copies. His mom says it's lovely. His ex-wife says he looks like a sad ham, which is fucking rude, but fair.
+Then Doreen eats the only copy he kept, so Dale drags the tree back to the corner, stacks up the phone books, and sets the timer for ten seconds.
+
+### 2026-12-10-E — Ugly Sweater (night out, ugly sweater contest, Gary)
+_Share line: Tag the friend who'd wear 400 Christmas lights to win a $25 gift card._
+Dale and Gary walk into the ugly sweater contest at a bar in Bozeman, and Dale's wearing the worst sweater in all of goddamn Montana.
+His grandma knitted it. It's a reindeer, but the face is wrong, and the eyes follow you around the room like they want to fight.
+Gary's sweater has four hundred Christmas lights and a car battery strapped to the back, and it hums like a fucking power line.
+First prize is a twenty-five-dollar gift card to the bar, and Gary wants it so damn bad he's sweating into the battery.
+The competition: a guy whose sweater is a real live sheep, still attached, and pissed as hell about it.
+A lady with a working fireplace knitted on the front, toasting marshmallows on her own chest like a showboating asshole.
+And a sweater with nobody in it, walking around by itself, ordering whiskey, and nobody's got the balls to ask.
+Then the judges come out: Santa's actual mom, a llama in reading glasses, and a moth the size of a golden retriever, and the whole bar is scared shitless of the moth.
+The moth eats the fireplace lady's sweater in two bites, and she's standing there in her undershirt with marshmallows on fire, mad as hell.
+The sheep runs for its fucking life, out the back door and up into the mountains.
+Gary flips his switch, all four hundred lights come on, and every house in Bozeman goes dark, the selfish dipshit.
+Then Gary's sweater catches fire, and he stop-drop-and-rolls across the whole bar, still yelling that he's gonna win this goddamn thing.
+The moth turns to Dale, and Dale's reindeer looks the moth dead in the eye and says, try it, you dusty bitch.
+The moth takes one sniff of Grandma's sweater, gags, and flies out to the parking lot to cry under the lights.
+Santa's mom says it's the ugliest thing she's seen in four hundred years, and she raised Santa, so that's saying a fucking lot.
+Dale wins. Gary, still smoking, demands a recount and calls the llama a crooked-ass camel.
+Dale blows the whole gift card on one round, and the empty sweater is the only one who says thanks.
+Next December, a box shows up from Grandma, and inside is a new sweater, somehow even uglier, and its eyes follow him all the way to the door.
