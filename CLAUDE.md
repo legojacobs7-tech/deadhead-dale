@@ -34,7 +34,7 @@ Instagram: @deadhead.dale, TikTok: @deadhead_dale, YouTube channel UCo6C8Hw84NQG
 5. `python3 plan.py epN voices/epN.wav epN epN_plan.json`; render `./runall.sh epN epN_plan.json /home/claude/deadhead-dale/studio/epN` (2 workers). Keep the turn alive while rendering (background jobs die after the reply ends).
 6. Compose: `python3 -c "import comp, epN; comp.compose('epN_plan.json','epN','../voices/epN.wav','../videos/epNNN_slug.mp4', epN.SFX)"`
 7. Commit + push video to main. Public URL: https://raw.githubusercontent.com/legojacobs7-tech/deadhead-dale/main/videos/<file>.mp4
-8. Schedule with Metricool createScheduledPost to ALL FOUR networks in one post: providers instagram + tiktok + youtube + facebook, media=[raw URL], next free 10:00/18:00 America/Chicago slot.
+8. **Since 2026-12-10 (Bill: "Use Buffer for this") schedule through the Buffer connector, not Metricool — see BUFFER.md** (Metricool free plan hit its monthly post limit; Metricool is now analytics-only). Upload the video with Buffer upload_asset (raw GitHub URL), then one create_post per linked channel at the next free 10:00/18:00 CT slot; clear the BUFFER.md backlog first, in order. If no Buffer channels are linked, schedule nothing and tell Bill. Old Metricool instructions, kept for reference: Schedule with Metricool createScheduledPost to ALL FOUR networks in one post: providers instagram + tiktok + youtube + facebook, media=[raw URL], next free 10:00/18:00 America/Chicago slot.
    - instagramData {type REEL, showReelOnFeed true, isAiGenerated true}
    - tiktokData {title (required, short hook + emoji), privacyOption PUBLIC_TO_EVERYONE, isAigc true}
    - facebookData {type REEL, title "<Hook In Title Case>"}
