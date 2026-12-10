@@ -841,7 +841,7 @@ The shrimp in Dale's shirt finally moves out, and leaves a note: you smell like 
 Next year, Gary books his birthday at the same place, and Dale walks in, sits down, and scoots his chair right up to the grill.
 
 ## 2026-12-08-D — Some Assembly Required
-status: approved
+status: scheduled 2026-12-11 18:00 CT (episode 39)
 caption share line: Tag the friend who always has five screws left over and says it's fine.
 script:
 Dale's putting together a flat-pack bookshelf in his living room, and there are three hundred goddamn pieces on the floor.
