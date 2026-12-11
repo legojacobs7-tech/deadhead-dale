@@ -2463,3 +2463,110 @@ Santa's mom says it's the ugliest thing she's seen in four hundred years, and sh
 Dale wins. Gary, still smoking, demands a recount and calls the llama a crooked-ass camel.
 Dale blows the whole gift card on one round, and the empty sweater is the only one who says thanks.
 Next December, a box shows up from Grandma, and inside is a new sweater, somehow even uglier, and its eyes follow him all the way to the door.
+
+## Batch 2026-12-11
+
+Shaped by LEARNINGS.md: shares keep coming from outings the viewer has done (lesson 1) and one setting with escalation holds best (lesson 4), so A, B, C and E name the place in line 1 (a sports-bar wing challenge, a weigh station, the hardware-store key machine, an ice-fishing shack), absurd image by line 3, swerve ~40% in, back to the same place. Experiment 6 (food vs other outings): A is the batch's one food outing; C and E are the non-food outings to compare. Experiment 7 (trucker outings on TikTok): B is the trucker-on-the-job one. D is the at-home one. Length: 17–18 short lines. Freshness (Bill, 11-30): new shapes (A: a countdown, wing by wing, while his taste buds go on vacation; B: the scale breaks down and the weigh station turns into group therapy; C: the key machine copies Dale forty times; D: stranded on the roof all day; E: the whole lake comes up the hole for the space heater). Gary only in E, a goose only as one line of B, no horse, no cops/courts/lawyers/unions/rent, no "since 19xx", no "son of a bitch"/"pissed the fuck off"; new towns (Fargo, Cheyenne, Muncie, Mille Lacs). Screw callback in C. Endings lead into line 1, never repeat it. Italic line = suggested caption share line (not voiced).
+
+### 2026-12-11-A — The Wing Challenge (food outing, sports bar)
+_Share line: Tag the friend who orders "extra hot" and then cries into the ranch._
+Dale's at a sports bar in Fargo, signing the waiver for the Thirty Wing Challenge.
+The waiver is nine goddamn pages, and page six is just a drawing of a skeleton giving a thumbs-up.
+The wings come out in a lead box carried by two guys in welding masks, and the box is sweating like a guilty asshole.
+Up on the wall of shame are three hundred photos of guys who quit, and every one of them turns around in its frame to watch, the nosy bastards.
+Wing one. Dale's mustache curls up at both ends like it's trying to climb the hell off his face.
+Wing four, he can hear colors. The jukebox is purple, and it's loud as shit.
+Wing nine, his eyebrows quit, hop down onto the table and walk out the side door, the fair-weather pricks.
+Wing twelve, his taste buds pack tiny suitcases, climb onto a tiny Greyhound bus parked on his tongue, and drive off to Florida, the ungrateful little shits.
+Down in Clearwater, they rent a condo on the beach and eat a shrimp cocktail in goddamn peace.
+They get sunburned in an hour and call home crying, and Dale says, tough shit, I'm on wing thirteen.
+Back in Fargo, a guy three tables over catches one whiff and passes out face-first into his nachos, the lightweight.
+The fire department shows up just to watch, and one of them takes his helmet off like it's a goddamn funeral.
+Wing twenty-two, Dale sees his dead grandpa in the ranch cup, and Grandpa says, you dumbass, nobody in this family can even handle black pepper.
+Wing twenty-nine, every photo on the wall takes its hat off and starts humming the national anthem, and a waitress salutes, crying like hell.
+Wing thirty. Dale eats it bones and all, and the whole bar goes dead fucking quiet.
+The manager hands him the prize: a T-shirt that says I Survived, in a size small, which is a goddamn insult.
+They hang his picture on the wall of fame, and the second it's up, it turns around to stare down the next guy, the smug fat bastard.
+Three days later, his taste buds come home from Florida, tan and broke and bored as shit, and they beg him to take them out for wings.
+
+### 2026-12-11-B — The Scale (trucking, weigh station)
+_Share line: Send this to the trucker who swears it's not him, it's the load._
+Dale rolls his rig onto the scale at the weigh station outside Cheyenne.
+It's not a truck scale. It's a giant pink bathroom scale with a fuzzy cover, and it groans like he just sat on its goddamn face.
+The guy in the booth is a parrot in a safety vest, and he screams OVERWEIGHT over the loudspeaker so all of Wyoming hears it, the loudmouth bitch.
+Forty pounds over, and the scale says, real quiet, we both know where those forty pounds are, big guy.
+Dale says it's the load. The load is throw pillows. The scale says, bullshit.
+So he lightens up: his thermos, his CB, a bowling ball he forgot he had, and the scale says, keep going, chunk.
+He takes off his boots. Then his belt, and the belt says, thank fucking God, and slithers off into the sagebrush.
+Still twelve over. The parrot says he could always shave the mustache, and Dale tells him to go to hell, feather-ass.
+Then the scale starts crying. Big pink sobs. Forty years everybody stands on it, and not one asshole ever asked how it's doing.
+So Dale sits down on it in his socks, and he asks. And the scale tells him everything: its dad was a cattle scale, cold as shit, never once said I love you.
+The line of trucks backs up into Nebraska. The drivers get out, sit in a circle on the shoulder, and pass a box of tissues around like it's goddamn church.
+A Peterbilt driver named Tank admits he's scared of geese, and everybody nods, because who the hell isn't.
+The parrot cries so hard his feathers fall out, and now he's just a naked little jerk in a safety vest.
+Dale talks about his mom, his ex, and the night he backed into a Waffle House, and he cries snot all down his plaid, for fuck's sake.
+The scale reads him again: dead on legal. Dale was hauling twelve pounds of pure emotional bullshit.
+The parrot waves him through, naked and at peace, and the belt crawls back out of the sagebrush and buckles itself, the loyal little bastard.
+Dale drives off light as a damn feather, singing with the radio, his boots riding shotgun.
+Then he stops next door for three chili dogs and a whole pie, pulls back onto the highway, and the sign says, weigh station open, all trucks must exit.
+
+### 2026-12-11-C — Make a Copy (errand, hardware-store key machine, screw callback)
+_Share line: Send this to the friend who thinks they're the better version of you._
+Dale's at the hardware store in Muncie, getting a spare key made for his front door.
+The key guy is a beaver in a red apron, and he sniffs Dale's key first, like a goddamn wine expert.
+The machine screams, sparks fly everywhere, and out comes a perfect copy, except it's got a little mustache and it's already talking shit.
+The copy says the original is a fat, lazy piece of brass that's been opening the wrong door for years, the dumb bastard.
+Dale asks for one more, just as a backup, and out comes a key that's even meaner, the jagged little asshole.
+By key six, they've formed a gang on the counter, and they jingle at Dale like it's a goddamn threat.
+The beaver says the machine has never done this before, and nervously chews through a whole broom handle.
+Then Dale leans on the counter, his sleeve catches, and the machine sucks him in, the hungry bitch.
+Out the other side comes a second Dale. Same mustache, same plaid, but thinner and cooler, the smug prick.
+Copy Dale walks straight to aisle nine and picks the right screw on the first fucking try. Dale's been hunting that screw for a month.
+Then the machine copies the copy, and that Dale's wearing sunglasses, and he copies himself, and pretty soon there's forty Dales, each one cooler and skinnier than the last.
+The last one looks like a cologne ad, all jawline and no belly, and the cashier, Linda, drops her whole damn register.
+The Dales take over the store: one's restocking mulch, one's flirting with Linda, one's doing donuts on a forklift for no goddamn reason.
+Then the cologne-ad Dale says there can only be one guy with the key to that front door, and forty Dales turn and look at the original, real slow.
+Dale runs. Forty Dales chase him through garden supply and the plumbing aisle, the slowest chase in history, because they all got his shitty knees.
+The beaver yanks the plug out of the wall, and all forty Dales fold up like cheap lawn chairs, back into one fat, sweaty, original pile of Dale.
+All that's left on the counter is one little key with a mustache, who says, the hell you looking at.
+Dale pays three-forty, drives home, sticks it in the lock, and it won't turn, it just laughs at him, so he gets back in the damn truck.
+
+### 2026-12-11-D — The Ladder (at home, stuck on the roof)
+_Share line: Tag the friend who'd leave you on the roof and go get tacos._
+Dale climbs a ladder up onto his roof to get the neighbor kid's frisbee out of the gutter.
+The whole way up, the ladder's shaking, and at the top it whispers, I'm scared of heights, man, I'm scared of fucking heights.
+Dale grabs the frisbee, turns around, and the ladder's already running across the yard on its little rubber feet, the gutless aluminum bitch.
+Now he's stuck on the roof in his slippers, in December, with a frisbee and a bladder full of coffee.
+He yells for help. The neighbor's dog looks up, shrugs, and goes back to licking his own ass.
+A crow lands next to him. It's got a little lawn chair and a cooler up there, and it's mad as hell Dale's in its spot.
+The crow says this half of the roof is his, and Dale can have the side by the chimney, where the wind cuts like a goddamn knife.
+Hour three, a weather balloon drifts by. Dale grabs it, rises about four inches, and the balloon says, nope, too heavy, fatass, and lets go.
+Hour five, a hot-air balloon full of retired dentists floats over, and they all wave and don't stop, the cheerful pricks.
+The frisbee asks Dale if he's ever been thrown. It says it's the best feeling in the world, you just let go of all your shit.
+Hour seven, Dale has to pee, so he goes down the gutter, and the downspout gurgles, you sick bastard.
+Down at the end of the driveway, the ladder's hitchhiking, with a little cardboard sign that says ANYWHERE FLAT.
+The neighbor kid comes out and yells, can I have my frisbee back, and Dale says, Tyler, I am in hell.
+Sundown. The crow cracks him a beer, and they watch the sun set over the Walgreens, and it's honestly not bad for shit.
+Then the ladder comes back. Nobody picked it up. It leans on the gutter and says, sorry, man, I panicked like a goddamn idiot.
+Dale climbs down, every rung shaking, and the ladder cries the whole way, and so does Dale, a little, the big baby.
+At the bottom he finally throws the frisbee to Tyler, and it's a perfect throw, and the frisbee screams with joy, sails over the fence, and lands right back in the damn gutter.
+
+### 2026-12-11-E — Ice Fishing (outing, ice-fishing shack, Gary)
+_Share line: Tag the friend who brings a whole recliner to go fishing._
+Dale and Gary are out in an ice-fishing shack on Mille Lacs, Minnesota, nine below, staring at a hole like a couple of dumbasses.
+Gary brought a space heater, a TV and his whole recliner, so it's just his living room, only colder and with worse goddamn company.
+First bite: a perch in a little knitted scarf, who says, close the fucking door, you're letting the cold in.
+Second bite: a walleye who asks Gary to borrow twenty bucks till Friday, and Gary hands it over, the soft-headed dope.
+Third bite: a mailbox full of letters, every one a bill addressed to Gary, who says, so that's where those bastards went.
+Fourth bite: a whole Buick, sideways, with an old man inside who asks the way to Brainerd and drives off across the ice honking like an asshole.
+Then word gets around down there about the space heater, and the whole goddamn lake starts coming up the hole.
+Pike, a family of muskies, a snapping turtle in a bathrobe, all crammed into the shack, wet as shit, warming their fins.
+A catfish plugs his phone into Gary's TV and DJs nothing but whale noises, and it fucking slaps.
+The snapping turtle bites Gary's toe and won't let go till it thunders, which, in a Minnesota December, is a long goddamn time.
+Dale's slow-dancing with a sturgeon who smells like a tire fire, and it's the best night of his whole sad-ass life.
+Then the space heater melts the ice under the shack, real slow, and the whole party starts sinking, and nobody gives a shit.
+The water's up past the TV. The walleye says, welcome to our place, assholes.
+Dale and Gary sit on the bottom of the lake in the recliner, holding their breath, watching the ice hole glow up above like the moon.
+The walleye pays Gary back the twenty bucks, and Gary cries one little bubble.
+Then the Buick comes back, and the old man drives them up and out through the hole, still lost and still honking, the cranky old bastard.
+Gary drags out a brand-new shack and a brand-new space heater, drills a fresh hole, and says, best damn night of my life, let's go again.
