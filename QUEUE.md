@@ -886,7 +886,7 @@ The photo comes out: Dale covered in socks, crying, and the bear flipping the bi
 Dale buys three copies, then walks to the back of the line, because he never got to finish his goddamn list.
 
 ## 2026-12-10-D — The Christmas Card
-status: approved (random pick, Bill didn't choose)
+status: scheduled 2026-12-14 10:00 CT (episode 41) (random pick, Bill didn't choose) — Buffer, TikTok + YouTube only
 caption share line: Tag the friend who blinks in every single photo.
 script:
 Dale's taking his own Christmas card photo in his living room, with the camera on a stack of phone books and a ten-second timer.

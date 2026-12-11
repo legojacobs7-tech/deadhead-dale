@@ -39,4 +39,12 @@ Captions/titles: reuse the ones in the Metricool posts (EPISODES.md has the epis
 - Facebook (only if linked): metadata.facebook {type "reel"}
 - text = the clean caption (hook + share prompt + hashtags), no swears.
 
-Next free slot after the backlog: 2026-12-13 18:00 CT. If Instagram gets linked, add the backlog episodes to Instagram at the same times when still in the future.
+Next free slot after the backlog: 2026-12-13 18:00 CT.
+
+## Scheduled 2026-12-11 (production run)
+| Ep | Title | Buffer video asset id | Status |
+|----|-------|-----------------------|--------|
+| 40 | The Mall Santa | 6b1bd7e8f9442cfea93c0498 | scheduled on Buffer 12-13 18:00 CT (TikTok + YouTube); Instagram not linked |
+| 41 | The Christmas Card | 6b1bf0185f14333734b06c44 | scheduled on Buffer 12-14 10:00 CT (TikTok + YouTube); Instagram not linked |
+
+Next free slot: 2026-12-14 18:00 CT. Buffer queue: 7 scheduled posts per channel (free plan max 10). If Instagram gets linked, add the backlog episodes to Instagram at the same times when still in the future.
