@@ -132,3 +132,12 @@ Before that day, whoosh (128 uses) and ding (122) were in almost every shot. See
 | crowd | football stadium crowd roars after a big play | 3.5 s used (10 s file) |
 | drumline | tiny marching band: snare cadence + squeaky brass fanfare | 5 s used (10 s file) |
 | chairfold | bookshelf folds flat like a lawn chair: wood snap, clack, thump, "oof" | 3 s used |
+
+## Added 2026-12-11 (ep 40 The Mall Santa)
+| name | sound | length |
+|------|-------|--------|
+| kneepop | big knees cracking like gunshots (two loud bone pops) | 0.5 s |
+| parrot | big macaw squawking/screeching, three squawks | 3 s used (6.9 s file) |
+| sackgulp | giant cloth sack swallows a man: wet gulp, fabric rustle, thump, little burp | 3 s used (4 s file) |
+| mallbells | Christmas mall ambience: jingle bells, crowd murmur, kids, food court echo | 4 s used (30 s file) |
+| growl | grizzly bear's low, tired, annoyed growl | 2.1 s |

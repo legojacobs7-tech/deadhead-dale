@@ -861,3 +861,49 @@ Dale finishes the bookshelf in forty seconds flat, with his bare hands, like a g
 Five screws left over. The booth goes quiet. The vacuum whispers, oh, holy shit, Jim.
 Dale sets one book on it. The whole thing folds up like a lawn chair and pins him to the floor, and the cartoon man smiles up from the box like he planned this shit all along.
 Next morning, Dale drags the box back out, dumps every piece on the floor, and starts counting.
+
+## 2026-12-09-B — The Mall Santa
+status: approved (random pick, Bill didn't choose)
+caption share line: Tag the friend who'd still sit on Santa's lap at fifty.
+script:
+Dale's in line for the mall Santa in Sioux Falls, behind forty kids, and he's the only one in line with a goddamn mustache.
+The line elf is a possum in a little green hat, and every time a kid cries, he plays dead, the useless little shit.
+Santa is a grizzly bear in the red suit, nine hours with no break, eating the candy canes plastic and all.
+The photographer is a parrot who repeats everything you say, loud, to the whole damn food court.
+Dale finally sits down on the bear's lap, and both knees go off like shotguns. The whole mall ducks.
+Santa asks what he wants. Dale says, a truck that starts at twenty below, and the parrot screams it at the Cinnabon like an asshole.
+Santa pulls out the naughty list. Dale's page runs down the escalator and out into the parking lot: called a goose a bitch, twice, and stole the good pen from the bank, the shameless bastard.
+Dale says, can I at least look in the sack? He sticks his head in, and the sack swallows him whole, ass and all.
+Inside is every lost thing there ever was. Every left sock, every TV remote, every pen, piled up like goddamn mountains.
+A kid who got lost at this mall in 1996 lives in there now. He's forty, he runs the place, and he's not leaving for shit.
+He sits on a throne of car keys, wearing a crown of reading glasses everybody's grandma was looking for, the smug little prick.
+Dale finds his good pocketknife, his high-school letter jacket, and his whole goddamn patience, still in the box.
+The lost king says nothing leaves the sack, so Dale hands him a napkin with his mom's phone number on it, and the guy bawls his damn eyes out.
+Dale crawls out the drawstring onto the bear's lap with forty socks stuck to him, and the parrot announces every single one.
+The bear's shift is over. He shoves Dale off, takes off the hat and walks out the emergency exit into the snow, not giving one single damn.
+The possum flips the sign to back in fifteen minutes and plays dead right on top of it, the lazy bastard.
+The photo comes out: Dale covered in socks, crying, and the bear flipping the bird. Twenty-five bucks, says the greedy-ass parrot.
+Dale buys three copies, then walks to the back of the line, because he never got to finish his goddamn list.
+
+## 2026-12-10-D — The Christmas Card
+status: approved (random pick, Bill didn't choose)
+caption share line: Tag the friend who blinks in every single photo.
+script:
+Dale's taking his own Christmas card photo in his living room, with the camera on a stack of phone books and a ten-second timer.
+He hits the button, runs, trips over the ottoman and eats shit right in front of the tree. Flash. Take one.
+Take two, the tree leans in at the last second and photobombs him, the attention-starved bitch.
+Take three, his hamster Doreen is in the shot, but she's turned her back on the camera, because she's still pissed about Thanksgiving.
+Take four, Dale blinks. Take five, Dale blinks. Take six, he blinks so hard a light bulb pops in the kitchen, for fuck's sake.
+The camera starts talking. It says, buddy, I've shot weddings, I've shot a goddamn eclipse, and I've never seen a face like yours.
+So it calls in a pro: a flamingo fashion photographer from Milan in a black turtleneck, who drops in through the chimney like a dramatic asshole.
+He says, give me sad trucker, give me sexy trucker, give me trucker who just saw his tax bill, and Dale gives him the same face every damn time.
+He brings in a wind machine. The tinsel flies off, the ornaments fly off, and Doreen flies across the room, screaming every swear a hamster knows.
+He brings in a smoke machine, and the smoke detector goes off and joins the shoot, beeping on the beat, the needy plastic shit.
+The neighbors line up on the lawn with cocoa to watch through the window, like it's the goddamn Nativity.
+Take four hundred. Dale's mustache has given up and slid down to his chin.
+The flamingo screams that Dale has a face for radio, and flies back to Milan without his turtleneck, bare-ass naked and furious.
+Now it's just Dale and the camera again, and the camera says, real quiet, one more, big guy. For me.
+Dale doesn't run. He sits down in his recliner, Doreen climbs up on his belly, the tree leans in, and the smoke detector beeps once, real soft.
+Flash. Everybody's eyes are closed, and it's the best goddamn picture ever taken.
+He mails a hundred copies. His mom says it's lovely. His ex-wife says he looks like a sad ham, which is fucking rude, but fair.
+Then Doreen eats the only copy he kept, so Dale drags the tree back to the corner, stacks up the phone books, and sets the timer for ten seconds.
