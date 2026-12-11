@@ -141,3 +141,12 @@ Before that day, whoosh (128 uses) and ding (122) were in almost every shot. See
 | sackgulp | giant cloth sack swallows a man: wet gulp, fabric rustle, thump, little burp | 3 s used (4 s file) |
 | mallbells | Christmas mall ambience: jingle bells, crowd murmur, kids, food court echo | 4 s used (30 s file) |
 | growl | grizzly bear's low, tired, annoyed growl | 2.1 s |
+
+## Added 2026-12-11 (ep 41 The Christmas Card)
+| name | sound | length |
+|------|-------|--------|
+| selftimer | camera self-timer beeping faster and faster, then shutter click + flash pop | 4 s used (11 s file) |
+| smokebeep | smoke detector chirping loud beeps in a steady rhythm | 3.5 s used (10 s file) |
+| windmachine | big fan roaring on, ornaments/tinsel rattling away, tiny hamster scream | 4 s used (11.8 s file) |
+| chimney | big bird crashing down a brick chimney: scraping, soot, flapping, thump | 3 s used (5 s file) |
+| bulbpop | light bulb pops and shatters with an electric fizz | 0.9 s |
