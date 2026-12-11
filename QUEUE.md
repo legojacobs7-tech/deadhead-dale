@@ -863,7 +863,7 @@ Dale sets one book on it. The whole thing folds up like a lawn chair and pins hi
 Next morning, Dale drags the box back out, dumps every piece on the floor, and starts counting.
 
 ## 2026-12-09-B — The Mall Santa
-status: approved (random pick, Bill didn't choose)
+status: scheduled 2026-12-13 18:00 CT (episode 40) (random pick, Bill didn't choose) — Buffer, TikTok + YouTube only
 caption share line: Tag the friend who'd still sit on Santa's lap at fifty.
 script:
 Dale's in line for the mall Santa in Sioux Falls, behind forty kids, and he's the only one in line with a goddamn mustache.
