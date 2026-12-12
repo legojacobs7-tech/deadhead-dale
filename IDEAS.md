@@ -2570,3 +2570,116 @@ Dale and Gary sit on the bottom of the lake in the recliner, holding their breat
 The walleye pays Gary back the twenty bucks, and Gary cries one little bubble.
 Then the Buick comes back, and the old man drives them up and out through the hole, still lost and still honking, the cranky old bastard.
 Gary drags out a brand-new shack and a brand-new space heater, drills a fresh hole, and says, best damn night of my life, let's go again.
+
+## Batch 2026-12-12
+
+Shaped by LEARNINGS.md: shares keep coming from outings the viewer has done (lesson 1: Buffet 26 IG shares, Register Four 16) and one setting with escalation holds best (lesson 4), so A, B, C and E name the place in line 1 (a conveyor-belt sushi place, a rest-area map, bar trivia night, the batting cages), absurd image by line 3, swerve ~40% in, back to the same place. Experiment 6 (food vs other outings): A is the batch's one food outing; C and E are the non-food outings to compare. Experiment 7 (trucker outings on TikTok): B is the trucker-on-the-road one. D is the at-home one. Length: 18–19 short lines. Freshness (Bill, 11-30): new shapes (A: the belt brings Dale's own stuff, then takes Dale; B: chasing the YOU ARE HERE dot and swapping jobs with it; C: trivia rounds vs. a rival team, won by Gary's pocket; D: a whole town living in the couch; E: a pitching-machine duel). Gary only in C, a goose only as one line of D, no horse, no cops/courts/lawyers/unions/rent, no "since 19xx", no "son of a bitch"/"pissed the fuck off"; new towns (Des Moines, Elko, Missoula, Mobile). Endings lead into line 1, never repeat it. Italic line = suggested caption share line (not voiced).
+
+### 2026-12-12-A — The Conveyor Belt (food outing, conveyor-belt sushi)
+_Share line: Tag the friend who grabs every plate that goes by and asks what it was later._
+Dale's at a conveyor-belt sushi place in Des Moines, in the seat right where the belt comes out of the kitchen.
+First plate, two pieces of tuna, fine. Second plate, one wet sock, and the sock winks at him, the nasty little shit.
+Third plate is a lobster in a tiny tuxedo, riding the belt like a goddamn parade float and waving at nobody.
+Dale grabs a California roll, and the lady next to him slaps his hand and says she's been waiting on that one for an hour, the greedy old bat.
+Then the belt brings his own wallet. He checks his pocket. Empty. The belt's a goddamn pickpocket.
+Then his truck keys, then his left boot, then his high school yearbook, open to the page where he looks like a fucking potato.
+The chef is an octopus rolling eight rolls at once and flipping Dale off with a ninth arm nobody's ever asked about.
+Dale reaches for the yearbook, the belt grabs his sleeve, and it pulls him right on, the hungry bastard.
+Now he's riding sideways between a salmon roll and a bowl of edamame that won't shut the hell up about its podcast.
+Through the little flap into the kitchen, and the kitchen is the ocean. Waves, seagulls, a shipwreck, the whole damn thing.
+A tuna treads water next to him and says, oh, now you know how it feels, asshole.
+A sea turtle runs a bar on the shipwreck, and it's happy hour, so Dale has two beers and a little cry, for shit's sake.
+The belt carries him out the other flap, back around the restaurant, soaking wet, with a starfish stuck to his face who says she's his wife now.
+The starfish takes one look at the place, says she's not living like this, and walks to the bathroom forever, the stuck-up bitch.
+The waiter is a sloth with a notepad who's been walking toward Dale since he sat down, and he's still not fucking there.
+Dale's empty plates are stacked to the ceiling, and the stack leans on purpose just to make him nervous, the passive-aggressive prick.
+The check comes around on the belt: three hundred and twelve dollars, plus one boot, plus one emotional starfish.
+Dale pays out of the wallet the belt gave back, which is somehow full of some other poor bastard's money.
+He's halfway out the door when the spicy tuna comes around the bend, so he turns right the hell around and sits back down in the same seat.
+
+### 2026-12-12-B — You Are Here (trucking, rest-area map)
+_Share line: Send this to the friend who says "I know exactly where we are" and has never once known._
+Dale pulls his rig into a rest area outside Elko, Nevada, at four in the morning to check the big map by the bathrooms.
+He finds the little red dot that says YOU ARE HERE, and while he's looking right at it, the dot slides two inches to the left.
+Then a tiny voice comes out of the map and says, catch me, fatass.
+Dale chases it with his finger across half of Nevada, and the dot hides in Lake Tahoe like a slippery little bitch.
+Behind him, the vending machine laughs so hard it drops a free bag of Funyuns, the only nice thing it's done in its whole shitty life.
+A trucker named Moose walks out of the men's room in a bathrobe and says the dot does this every night, and nobody's ever caught the damn thing.
+Dale lunges, trips, and falls face-first into the map, and now he's three inches tall, standing on Interstate 80, which is just red ink and smells like a goddamn marker.
+The little picnic-table symbols are real picnic tables, and a family of tiny ink bears is having a barbecue, and they won't share one hot dog, the cheap furry assholes.
+He finds the dot in Tahoe, floating on an inner tube with a margarita, and it says, buddy, I've been YOU ARE HERE for thirty years, I need a goddamn vacation.
+Dale says he's got a load of eggs due in Sacramento by noon and he doesn't give one tiny shit about its vacation.
+The dot cries, and one little red tear rolls all the way down to Death Valley.
+So they trade: the dot hauls the eggs, and Dale stands in for YOU ARE HERE, glowing red on the map by the bathrooms.
+Out in the lot, the dot climbs into the cab, can't reach the pedals, and drives off anyway, honking like a fucking maniac.
+Every trucker who walks by looks at Dale glowing on the map and says, damn, at least I finally know where the hell I am.
+Moose taps on the glass and says Dale looks real good up there, very accurate, the sweet dumb bastard.
+At hour three, a raccoon uses Dale to find the dumpster and still gets lost, the useless trash goblin.
+At sunrise the dot comes back, sunburned and happy, with a signed delivery receipt and somebody's eggs all over the windshield.
+Dale climbs out of the map full size, mustache crooked, and shakes the dot's hand, or whatever the hell it's got.
+He drives forty minutes down the interstate, realizes he has no fucking idea where he is, and turns around for the rest area.
+
+### 2026-12-12-C — Trivia Night (night out, bar trivia, Gary)
+_Share line: Tag the friend who's 100% sure and 100% wrong at trivia._
+Dale and Gary are at trivia night at a bar in Missoula, team name: Two Dumbasses and a Pitcher.
+The team that wins every Thursday is four raccoons in turtlenecks called Big Brain Garbage, and they've been smug as shit about it for six years.
+The quizmaster is a cuckoo clock on the wall that pops out every fifteen minutes to read a question and insult somebody's mother.
+Question one, the capital of Australia. Gary writes "Kangaroo," confident as hell.
+Question two, how many bones in the human body. Gary writes "depends," and underlines it twice, the stubborn prick.
+The raccoons get every answer right and whisper to each other in French just to piss off the whole damn bar.
+Music round: the jukebox plays one note, and the raccoons buzz in with the song, the year, and the drummer's mom's maiden name, the showoff little bastards.
+Question five: what's in Gary's left pocket? And the whole bar goes quiet, because nobody knows, not even Gary, and he's scared shitless to look.
+Gary reaches in, his arm keeps going to the shoulder, and he pulls out a ferret, a fax machine, a wedding ring that isn't his, and a whole live mariachi band, already playing.
+The mariachi band plays the Jeopardy song, and the cuckoo clock cries, because it's the first goddamn music he's liked since disco.
+The raccoons wrote "lint." First wrong answer in six years, and the biggest one faints face-first into the nachos.
+Final round: Dale bets everything, which is eleven points and his truck, like a goddamn idiot.
+Final question: what is the meaning of life? Gary writes "Kangaroo" again.
+The cuckoo clock pops out, stares at the card for a long time, and says, holy shit, that's correct.
+The raccoons flip their table, call Gary a lucky fuckstick, and leave through the ceiling tiles.
+Dale and Gary win a forty-dollar bar tab and a bowling pin somebody spray-painted gold, which is the ugliest damn trophy in Montana.
+The trophy looks at them and says, you two? Seriously? And goes back to sleep.
+Next Thursday the raccoons come back in matching sweaters, and Gary's already got the pen out, writing the team name on a fresh sheet.
+
+### 2026-12-12-D — Between the Cushions (at home, a town in the couch)
+_Share line: Send this to the friend whose couch has eaten at least three remotes._
+Dale drops a single Cheeto down between the couch cushions.
+He reaches in after it, his arm goes in past the elbow, past the shoulder, and something down there shakes his hand.
+A tiny voice says, sir, you are blocking the only goddamn road into town.
+Dale pulls the cushion off, and down there is a whole town: houses made of lost pennies, a ChapStick water tower, a church built out of an old TV Guide.
+The mayor is a dust bunny in a top hat, and he calls every Cheeto Dale's ever dropped the harvest, the fuzzy little freeloader.
+Dale's Cheeto is on a parade float right now, and the whole town's throwing flowers at it and crying their asses off.
+Dale says he just wants his Cheeto back, and the whole town boos him like he's the goddamn devil.
+He leans in closer, the couch makes a noise like a burp, and it swallows him whole, the greedy furniture bitch.
+Now he's three inches tall in the town square, next to a statue of a quarter.
+They put him to work at the button factory, where every button he's ever lost is on the clock and mad as hell about it.
+His old TV remote lives down there now, with a wife and three kids, and it pretends it doesn't know him, the cold plastic bastard.
+A goose runs the only bar in town, nobody knows how it got in a couch, and it won't serve Dale shit.
+The forty bucks he lost at Easter runs a casino, and it takes him for another twenty, the slick green asshole.
+Then the earthquake hits. Up top, Dale's cat just sat down on the couch, and to this town that's the end of the goddamn world.
+The penny houses fall over, the mayor screams in his top hat, and the ChapStick water tower tips right into the casino.
+Dale climbs a cushion like a mountain, grabs the cat's tail, and the cat flings him out onto the rug, full size, covered in lint and crumbs and one sad Cheeto.
+The Cheeto says, you ruined everything, man, and Dale eats it anyway, because fuck it.
+Down in the couch, the town starts rebuilding, slow, with a brand-new statue of Dale flipping the bird.
+Dale lies back on the couch, opens a fresh bag of Cheetos, and the very first one slips right out of his fingers.
+
+### 2026-12-12-E — The Batting Cage (outing, batting cages)
+_Share line: Tag the friend who says "I used to play" and then swings at absolutely nothing._
+Dale's at the batting cages in Mobile, Alabama, feeding four bucks in quarters into the slow-pitch machine.
+He gets the fast-pitch machine instead, and it looks him up and down and says, oh, this is gonna be goddamn fun.
+First pitch, ninety miles an hour, and it's a cantaloupe. It explodes on his helmet like a fruit grenade.
+Second pitch is a toaster. Dale swings, misses, and the toaster flips him off on the way by, the chrome asshole.
+In the next cage, a kangaroo is hitting every pitch out of the park with his tail, the showboating bastard.
+Third pitch is a curveball that circles Dale twice, ties his shoelaces together, and goes back into the machine.
+Dale says he played two seasons of junior varsity, and the machine laughs so hard it coughs up a softball and somebody's cell phone.
+Fourth pitch is a three-tier wedding cake with somebody's names on it, and Dale lets it go by, because he's not a goddamn monster.
+Then he finally connects, one perfect crack, and the ball goes up, and up, and right the hell out of Alabama.
+It flies over the Gulf, waves at a cruise ship, lands in a hammock in Cancún, orders a drink, and changes its goddamn name to Rafael.
+Back in the cage, the machine goes quiet. Nobody's ever hit it. It asks Dale, real soft, if he wants to get coffee sometime.
+Dale says no, and the machine gets mean as shit and switches to bowling balls.
+Bowling ball one gets him right in the gut, and he doesn't even feel it, because that belly has seen some shit.
+Bowling ball two, he bunts, and it rolls out of the cage, across the lot, and into a Cracker Barrel like it's late for a fucking shift.
+The kangaroo stops hitting, the snack-bar lady stops frying, and the whole place watches Dale go one-on-one with the machine.
+Final pitch: the machine throws itself. The whole damn machine, screaming, right at Dale's head.
+Dale swings, and the machine sails over the parking lot, all the way to Cancún, and lands in the hammock next to Rafael, and honestly they both look happier.
+The manager walks out, stares at the empty slot where the machine was, and says that'll be four thousand dollars, you big dumb bastard.
+Dale tells him to go to hell, digs out four more bucks in quarters, and walks over to the next cage down.
