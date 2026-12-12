@@ -907,3 +907,49 @@ Dale doesn't run. He sits down in his recliner, Doreen climbs up on his belly, t
 Flash. Everybody's eyes are closed, and it's the best goddamn picture ever taken.
 He mails a hundred copies. His mom says it's lovely. His ex-wife says he looks like a sad ham, which is fucking rude, but fair.
 Then Doreen eats the only copy he kept, so Dale drags the tree back to the corner, stacks up the phone books, and sets the timer for ten seconds.
+
+## 2026-12-11-D — The Ladder
+status: approved (random pick, Bill didn't choose)
+caption share line: Tag the friend who'd leave you on the roof and go get tacos.
+script:
+Dale climbs a ladder up onto his roof to get the neighbor kid's frisbee out of the gutter.
+The whole way up, the ladder's shaking, and at the top it whispers, I'm scared of heights, man, I'm scared of fucking heights.
+Dale grabs the frisbee, turns around, and the ladder's already running across the yard on its little rubber feet, the gutless aluminum bitch.
+Now he's stuck on the roof in his slippers, in December, with a frisbee and a bladder full of coffee.
+He yells for help. The neighbor's dog looks up, shrugs, and goes back to licking his own ass.
+A crow lands next to him. It's got a little lawn chair and a cooler up there, and it's mad as hell Dale's in its spot.
+The crow says this half of the roof is his, and Dale can have the side by the chimney, where the wind cuts like a goddamn knife.
+Hour three, a weather balloon drifts by. Dale grabs it, rises about four inches, and the balloon says, nope, too heavy, fatass, and lets go.
+Hour five, a hot-air balloon full of retired dentists floats over, and they all wave and don't stop, the cheerful pricks.
+The frisbee asks Dale if he's ever been thrown. It says it's the best feeling in the world, you just let go of all your shit.
+Hour seven, Dale has to pee, so he goes down the gutter, and the downspout gurgles, you sick bastard.
+Down at the end of the driveway, the ladder's hitchhiking, with a little cardboard sign that says ANYWHERE FLAT.
+The neighbor kid comes out and yells, can I have my frisbee back, and Dale says, Tyler, I am in hell.
+Sundown. The crow cracks him a beer, and they watch the sun set over the Walgreens, and it's honestly not bad for shit.
+Then the ladder comes back. Nobody picked it up. It leans on the gutter and says, sorry, man, I panicked like a goddamn idiot.
+Dale climbs down, every rung shaking, and the ladder cries the whole way, and so does Dale, a little, the big baby.
+At the bottom he finally throws the frisbee to Tyler, and it's a perfect throw, and the frisbee screams with joy, sails over the fence, and lands right back in the damn gutter.
+
+## 2026-12-10-B — The Rental Counter
+status: approved (random pick, Bill didn't choose)
+caption share line: Tag the friend who always says no to the insurance.
+script:
+Dale's at the rental car counter at the Spokane airport, and all he wants is the cheapest goddamn car they've got.
+The agent is a hedgehog in a blazer, standing on a stack of brochures, smiling like he's about to ruin Dale's whole fucking week.
+He says the compact is gone, but for nine bucks more, Dale can have a minivan with a mariachi band already in the back.
+Dale says no. The hedgehog types for four straight minutes without blinking, the creepy little prick.
+Insurance? Dale says no. The hedgehog slides over a photo of a car on fire in a lake and says, your funeral, asshole.
+Toll pass? No. Prepaid gas? No. A guy named Ron who rides in the trunk and screams if you speed? Hell no.
+Dale said no to everything, and somehow he owes eleven hundred dollars, which is pure horseshit.
+And every time he says no, the car gets bigger. Minivan. School bus. A cement mixer. A goddamn blimp, tied up out on runway six.
+The line behind him wraps around baggage claim and out into Idaho, and they've started a little town back there, with a mayor who already hates Dale's fat guts.
+The GPS on the counter is a goose in a headset, and every direction she gives is just, go to hell, in a different accent.
+Dale signs, just to make it stop. Forty pages, initial here and here and here, and one page that just says sucker, in big-ass letters.
+The hedgehog hands over the keys. It's the blimp. Of course it's the fucking blimp.
+Dale flies it to his cousin's for three days, and he can't park a blimp for shit, so he ties it to a church steeple, and the preacher's mad as hell.
+Back at the counter, the hedgehog walks all the way around the blimp with a clipboard and a tiny flashlight, real slow, humming like a jackass.
+He finds a scratch. Then a dent. Then a family of raccoons living in the gondola, who say they were there first, the furry squatters.
+Damage fee, cleaning fee, raccoon fee, and one called a because-I-can fee, which is honestly fucking beautiful.
+Dale says, I got the insurance, didn't I? And the hedgehog slides the photo of the burning car back across the counter and winks.
+Twenty-two thousand dollars. Dale pays with his truck, his boots and his mustache, and the hedgehog hangs the mustache on the wall with all the others, the smug bastard.
+Next spring, Dale lands in Spokane again with a brand-new mustache, and he walks off the plane with a real bad feeling in his gut.

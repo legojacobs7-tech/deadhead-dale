@@ -44,7 +44,7 @@ Instagram: @deadhead.dale, TikTok: @deadhead_dale, YouTube channel UCo6C8Hw84NQG
 
 SFX library (sfx/*.wav): see sfx/CATALOG.md for every name and what it sounds like (18 originals + 30 added 2026-12-06 + 19 more since).
 - Since 2026-11-25 these are real ElevenLabs sound effects (eleven_text_to_sound_v3, flow 9QreWG26oQ6nGnhLBqxE); the old synth set is kept in sfx/v1_synth/.
-- SFX variety (Bill, 2026-12-06: "you need more and better sound effects, it seems to be the same few in every video"). sfx/CATALOG.md lists every effect (48 as of 12-06). For each episode:
+- SFX variety (Bill, 2026-12-06: "you need more and better sound effects, it seems to be the same few in every video"). sfx/CATALOG.md lists every effect (48 as of 12-06; 109 as of 12-12). For each episode:
   - Pick sounds that match the action on screen (a knock for a knock, a moo for a cow, a slam for a door), not a generic whoosh/ding.
   - Use at least 12 different effects per episode, and at most 3 whooshes and 3 dings each.
   - Before composing, generate 3–5 NEW effects specific to that script (ElevenLabs, 1 take, trim silence, save to sfx/, add to comp.LIBNAMES and CATALOG.md; add to comp.LONG if it needs more than 2.2 s). The library should keep growing with every episode.

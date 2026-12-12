@@ -150,3 +150,17 @@ Before that day, whoosh (128 uses) and ding (122) were in almost every shot. See
 | windmachine | big fan roaring on, ornaments/tinsel rattling away, tiny hamster scream | 4 s used (11.8 s file) |
 | chimney | big bird crashing down a brick chimney: scraping, soot, flapping, thump | 3 s used (5 s file) |
 | bulbpop | light bulb pops and shatters with an electric fizz | 0.9 s |
+
+## Added 2026-12-12 (ep 42 The Ladder, ep 43 The Rental Counter)
+| name | sound | length |
+|------|-------|--------|
+| ladderrun | aluminum ladder clattering as it runs off across a yard | 1.4 s |
+| crow | one crow cawing angrily twice, close | 3 s |
+| burner | hot-air balloon propane burner roaring blast | 2 s |
+| beercan | cracking open a cold beer can, pop and fizz | 1.6 s |
+| frisbee | frisbee whooshing by with a tiny "wheee", plastic clunk | 3.5 s |
+| typing | frantic clacking on an old keyboard | 2.9 s |
+| mariachi | short cheerful mariachi burst, trumpets + guitar | 1.5 s |
+| blimp | blimp engine/propeller drone passing overhead | 4 s used (20 s file) |
+| churchbell | heavy church-tower bell bongs | 4 s used (10 s file) |
+| receipt | cash register ka-ching, receipt printer chattering | 4 s used (6 s file) |
