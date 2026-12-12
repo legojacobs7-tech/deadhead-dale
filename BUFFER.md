@@ -53,3 +53,6 @@ Next free slot: 2026-12-14 18:00 CT. Buffer queue: 7 scheduled posts per channel
 | Ep | Title | Buffer video asset id | Status |
 |----|-------|-----------------------|--------|
 | 42 | The Ladder | 6b1d1d6d0ecf221fa3046eeb | scheduled on Buffer 12-14 18:00 CT (TikTok + YouTube); Instagram not linked |
+| 43 | The Rental Counter | 6b1d334f9ac329252be42be6 | scheduled on Buffer 12-15 10:00 CT (TikTok + YouTube); Instagram not linked |
+
+Next free slot: 2026-12-15 18:00 CT. Buffer queue: 7 scheduled posts per channel (free plan max 10).

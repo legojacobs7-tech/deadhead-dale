@@ -931,7 +931,7 @@ Dale climbs down, every rung shaking, and the ladder cries the whole way, and so
 At the bottom he finally throws the frisbee to Tyler, and it's a perfect throw, and the frisbee screams with joy, sails over the fence, and lands right back in the damn gutter.
 
 ## 2026-12-10-B — The Rental Counter
-status: approved (random pick, Bill didn't choose)
+status: scheduled 2026-12-15 10:00 CT (episode 43) (random pick, Bill didn't choose) — Buffer, TikTok + YouTube only
 caption share line: Tag the friend who always says no to the insurance.
 script:
 Dale's at the rental car counter at the Spokane airport, and all he wants is the cheapest goddamn car they've got.
