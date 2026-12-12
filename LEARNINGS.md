@@ -20,14 +20,14 @@ Compare episodes at the same age (e.g. 48 h after posting), not raw totals — o
 
 Ages as of the date in "Checked". IG = Instagram, TT = TikTok, YT = YouTube Shorts, FB = Facebook Reels.
 
-**Data freshness (12-11 07:45 CT): TikTok and Facebook synced through Counting Sheep (12-08 18:00); Instagram reels (through Mini Golf 12-06) and YouTube Shorts (through Manager 12-05) are still frozen at the 12-08 sync (3rd day).**
-Followers: TikTok 10 (+1, dated 12-09), FB 2 (dated 12-09), IG 18 (dated 12-06), YT 32 (dated 12-07). TT/FB rows checked 12-11; IG/YT rows keep their 12-08 values (ages as of 12-08).
-**Publishing check (per post, per network, last 3 days) — FAILURES:**
-- **Paint Counter (12-09 18:00), White Elephant (12-10 10:00), Bingo Night (12-10 18:00): FAILED on all 4 in Metricool** ("You have reached your Metricool account limit"); Late Checkout (12-09 10:00) failed the same way. Rescheduled on Buffer (TikTok + YouTube only): Late Checkout went out 12-10 18:00 (Buffer "sent", too early to confirm), Paint Counter 12-11 10:00, White Elephant 12-11 18:00, Bingo Night 12-12 10:00.
-- **Nothing has gone to Instagram or Facebook since Counting Sheep (12-08 18:00)** — Buffer has only TikTok + YouTube linked. Hibachi + Assembly are still "Pending" in Metricool for 12-11 and will hit the same limit (they're on Buffer for 12-12/12-13).
-- **Garbage Day, Backing In, Adult Skate, Counting Sheep: now CONFIRMED on TikTok + Facebook, still UNCONFIRMED on Instagram + YouTube** (no rows, but neither platform has synced anything past 12-06/12-05).
-- **Karaoke Night IG repost (12-07 14:00): UNCONFIRMED**; **Pickle Jar + Mini Golf on YouTube: still UNCONFIRMED** (~110–118 h).
-(Standing notes: IGRE27 retention comes back empty, so "Retention" = avg watch ÷ length. FB reels give no share/save counts; TikTok gives no watch time; FB "reach" reads 0 and is ignored.)
+**Data freshness (12-12 07:40 CT): Metricool has nothing new for a 2nd day on TikTok/Facebook (synced through Counting Sheep 12-08) and a 4th day on Instagram reels (through Mini Golf 12-06) and YouTube Shorts (through Manager 12-05). Buffer's own analytics now cover the Buffer posts (TT + YT): Late Checkout and Paint Counter numbers below come from Buffer.**
+Followers: TikTok 10 (dated 12-09), FB 2 (dated 12-09), IG 18 (dated 12-06), YT 32 (dated 12-07) — no newer counts. TT/FB rows checked 12-11 (unchanged 12-12); IG/YT rows keep their 12-08 values (ages as of 12-08).
+**Publishing check (per post, per network, last 3 days):**
+- **Buffer (TT + YT) — all confirmed:** Late Checkout (12-10 18:00) live on both with numbers; Paint Counter (12-11 10:00) live on both with numbers; White Elephant (12-11 18:00) "sent" on both with no error, too early for numbers. Bingo Night 10:00 and Hibachi 18:00 today are queued.
+- **Metricool:** every post 12-09..12-11 (Late Checkout, Paint Counter, White Elephant, Bingo Night, Hibachi, Assembly) is ERROR on all 4 ("account limit") — all six were moved to Buffer, so only the IG/FB copies are lost.
+- **Nothing has gone to Instagram or Facebook since Counting Sheep (12-08 18:00) — 4 days.** Buffer has only TikTok + YouTube linked.
+- **Still UNCONFIRMED:** Garbage Day, Backing In, Adult Skate, Counting Sheep on IG + YT (live on TT + FB); Karaoke Night IG repost (12-07); Pickle Jar + Mini Golf on YT (~130 h). Neither IG nor YT analytics have synced anything newer since 12-08, so this is most likely sync lag, but none of them can be confirmed yet.
+(Standing notes: IGRE27 retention comes back empty, so "Retention" = avg watch ÷ length. FB reels give no share/save counts; TikTok gives no watch time in Metricool — Buffer does, for Buffer posts; FB "reach" reads 0 and is ignored.)
 
 | Ep | Title | Style | Length | Posted (CT) | Platform | Views | Reach | Likes | Comments | Shares | Saves | Avg watch | Retention | 3-s hold | Checked |
 |----|-------|-------|--------|-------------|----------|-------|-------|-------|----------|--------|-------|-----------|-----------|----------|---------|
@@ -143,12 +143,16 @@ Followers: TikTok 10 (+1, dated 12-09), FB 2 (dated 12-09), IG 18 (dated 12-06),
 | 23 | Karaoke Night (IG repost) | | 94 s | 12-07 14:00 | IG | **UNCONFIRMED** — "Published", no IG row at ~90 h (IG synced only through 12-06) | | | | | | | | | 12-11 |
 | 28, 29 | Pickle Jar, Mini Golf | | 90 s, 76 s | 12-06 10:00, 18:00 | YT | **UNCONFIRMED** — "Published" with links, no YT row at ~110–118 h (YT synced only through Manager 12-05) | | | | | | | | | 12-11 |
 | 30–33 | Garbage Day, Backing In, Adult Skate, Counting Sheep | | 70–83 s | 12-07, 12-08 | IG, YT | **UNCONFIRMED on IG and YT** — "Published" with links, no row on either (neither platform has synced past 12-06/12-05); **confirmed on TikTok and Facebook** (rows above) | | | | | | | | | 12-11 |
-| 34 | Late Checkout | | 93 s | 12-10 18:00 (Buffer) | TT, YT | sent by Buffer 18:00–18:02 CT; too early for analytics. **Not on IG/FB** (Metricool ERROR 12-09 on all 4: account limit) | | | | | | | | | 12-11 |
-| 35, 36, 37 | Paint Counter, White Elephant, Bingo Night | | 86–97 s | Metricool 12-09/12-10 | all 4 | **FAILED** on Metricool (account limit). Rescheduled on Buffer TT + YT: 12-11 10:00, 12-11 18:00, 12-12 10:00. Not on IG/FB | | | | | | | | | 12-11 |
-| 38, 39 | The Hibachi, Some Assembly Required | | 106 s, 99 s | Metricool 12-11 10:00/18:00 "Pending" | all 4 | will hit the Metricool limit; on Buffer TT + YT 12-12 18:00, 12-13 10:00 | | | | | | | | | 12-11 |
+| 34 | Late Checkout | very random, motel checkout (Reno) | 93 s | 12-10 18:01 (Buffer) | TT | 257 | — | 24 | 0 | 0 | — | 33.0 s | 35% | — | 12-12 (Buffer, read at ~16 h) |
+| 34 | Late Checkout | | 93 s | 12-10 18:00 (Buffer) | YT | 930 | — | **34** | 0 | — | — | — | — | — | 12-12 (Buffer, read at ~20 h) |
+| 35 | The Paint Counter | very random, home store paint counter | 86 s | 12-11 10:04 (Buffer) | TT, YT | too early (TT 136 at ~35 min, YT 69 at ~4 h); live on both | | | | | | | | | 12-12 |
+| 36 | White Elephant | trucking-company party, Gary | 90 s | 12-11 18:02 (Buffer) | TT, YT | Buffer "sent", no error; no numbers yet (too early) | | | | | | | | | 12-12 |
+| 37 | Bingo Night | | 97 s | 12-12 10:00 (Buffer) | TT, YT | queued | | | | | | | | | 12-12 |
+| 38, 39 | The Hibachi, Some Assembly Required | | 106 s, 99 s | 12-12 18:00, 12-13 10:00 (Buffer) | TT, YT | queued (Metricool copies 12-11 ERROR: account limit) | | | | | | | | | 12-12 |
 | 40, 41 | The Mall Santa, The Christmas Card | | 113 s, 112 s | 12-13 18:00, 12-14 10:00 (Buffer) | TT, YT | scheduled | | | | | | | | | 12-11 |
+| 42, 43 | The Ladder, The Rental Counter | | — | 12-14 18:00, 12-15 10:00 (Buffer) | TT, YT | scheduled | | | | | | | | | 12-12 |
 
-**All-platform views (platforms with data):** Register Four 4,417 · One Screw 3,877 · The Bathroom Key 3,551 · Parade Balloon 3,549 · The Thermostat 3,417 · The Middle Seat 3,370 · Thanksgiving 3,307 · The Drive-Thru 3,223 · Haircut 3,194 · Let Me Talk to My Manager 3,173 · League Night 3,157 · Memory Foam 3,149 · Gas Station Sushi 3,098 · The Laundromat 3,095 · Gift Wrap 3,032 · The Buffet 2,956 · Unexpected Goose 2,955 · Tuesday 2,933 · The Microwave 2,901 · On Hold 2,888 · The Stampede 2,853 · Christmas Lights 2,710 · Weather Man 2,671 · The Pickle Jar 2,208 (no YT yet) · Mini Golf 2,092 (no YT yet) · Karaoke Night 1,445 (no IG yet) · Backing In 656 · Counting Sheep 554 · Garbage Day 474 · Adult Skate 258 (last four: TT + FB only so far).
+**All-platform views (platforms with data):** Register Four 4,417 · One Screw 3,877 · The Bathroom Key 3,551 · Parade Balloon 3,549 · The Thermostat 3,417 · The Middle Seat 3,370 · Thanksgiving 3,307 · The Drive-Thru 3,223 · Haircut 3,194 · Let Me Talk to My Manager 3,173 · League Night 3,157 · Memory Foam 3,149 · Gas Station Sushi 3,098 · The Laundromat 3,095 · Gift Wrap 3,032 · The Buffet 2,956 · Unexpected Goose 2,955 · Tuesday 2,933 · The Microwave 2,901 · On Hold 2,888 · The Stampede 2,853 · Christmas Lights 2,710 · Weather Man 2,671 · The Pickle Jar 2,208 (no YT yet) · Mini Golf 2,092 (no YT yet) · Karaoke Night 1,445 (no IG yet) · Late Checkout 1,187 (TT + YT, under a day old) · Backing In 656 · Counting Sheep 554 · Garbage Day 474 · Adult Skate 258 (last four: TT + FB only so far).
 
 **Shares (IG + TT + YT):** Register Four 29 · The Buffet 28 · Parade Balloon 26 · League Night 22 · One Screw 19 · Gas Station Sushi 16 · The Drive-Thru 14 · The Middle Seat 13 · Memory Foam 12 · The Pickle Jar 12 · Christmas Lights 10 · The Bathroom Key 10 · Tuesday 9 · The Microwave 7 · Thanksgiving 6 · The Laundromat 5 · On Hold 4 · Counting Sheep 4 (TT only) · Unexpected Goose 3 · Haircut 3 · The Stampede 3 · The Thermostat 3 · Let Me Talk to My Manager 3 · Mini Golf 3 · Weather Man 2 · Gift Wrap 2 · Backing In 2 · Garbage Day 1 · Karaoke Night 0 · Adult Skate 0.
 
@@ -175,8 +179,9 @@ Followers: TikTok 10 (+1, dated 12-09), FB 2 (dated 12-09), IG 18 (dated 12-06),
 | 12-09 | 18 (no newer count; 0/0 on 12-09) | 9 (no newer count) | 32 (no newer count) | 2 (no newer count) | no new follower data anywhere |
 | 12-10 | 18 (no newer count; 0/0 on 12-10) | 9 (no newer count) | 32 (no newer count) | 2 (no newer count) | no new follower data anywhere; Metricool account limit hit |
 | 12-11 | 18 (no newer count; 0/0 on 12-11) | **10** (+1, dated 12-09) | 32 (no newer count) | 2 (dated 12-09, 0/0) | TikTok +1; IG/YT counts still stale |
+| 12-12 | 18 (no newer count; 0/0 on 12-12) | 10 (no newer count) | 32 (no newer count; 0/0 on 12-12) | 2 (no newer count) | no new follower data anywhere |
 
-## Lessons (re-checked 2026-12-11 — TT 30 + FB 30 fresh; IG 25 reels and YT 24 Shorts still at the 12-08 values)
+## Lessons (re-checked 2026-12-12 — no new Metricool numbers; first Buffer reads for Late Checkout; IG/YT still at the 12-08 values)
 
 1. **Shares come from an outing the viewer has done themselves — a shift at work, an errand, a night out, a meal out — with an absurd image early.**
    Top sharers (IG + TT + YT): Register Four 29 (retail shift), **The Buffet 28 (26 on IG — the most IG shares any reel has had)**, Parade Balloon
@@ -207,8 +212,9 @@ Followers: TikTok 10 (+1, dated 12-09), FB 2 (dated 12-09), IG 18 (dated 12-06),
    Pickle Jar 81.3%) vs 66–74% for the first ten, since line 1 started naming the place/errand. Views and shares still follow the premise.
    *Confidence: medium.*
 9. **YouTube Shorts is the steady second platform and the main follower source.** 24 Shorts at 904–1,321 views each (26k total vs 39k on IG),
-   **32 subscribers (+7 since 12-04) — more than IG (18), TikTok (9) and FB (2)**. Views are even across premises; likes/shares stay low (7–32 / 0–3).
-   *Confidence: medium-high (was medium).*
+   **32 subscribers (+7 since 12-04) — more than IG (18), TikTok (10) and FB (2)**. Views are even across premises; likes/shares stay low (7–32 / 0–3).
+   First Buffer-posted Short (Late Checkout, 93 s) read 930 views and 34 likes at ~20 h (most likes on any Short) — posting via Buffer isn't hurting YT.
+   *Confidence: medium-high.*
 10. Posting slot: no difference between 10 AM, 2 PM and 6 PM on any platform (the 2 PM IG reposts got 1,504–1,968). No action.
 11. Swear count shows no link to views, shares or watch time either way. Bill's swear rule stands as his call.
 
@@ -264,3 +270,4 @@ Followers: TikTok 10 (+1, dated 12-09), FB 2 (dated 12-09), IG 18 (dated 12-06),
 - 2026-12-09: No new numbers from any platform (all rows identical to 12-08) and no newer follower counts. Publishing check NOT clean: Garbage Day + Backing In unconfirmed on all 4 (no analytics row on any platform at ~38–46 h), Karaoke IG repost unconfirmed, Pickle Jar/Mini Golf still unconfirmed on YouTube — all "Published" in Metricool, most likely sync lag since nothing newer than 12-06 has synced anywhere; push sent. Lessons, rules and experiments unchanged (no new evidence); experiment 6 waits on numbers. Queue: White Elephant + Bingo Night (random picks) scheduled 12-10; Hibachi + Some Assembly Required approved.
 - 2026-12-10: No new numbers from any platform (2nd day; all rows identical to 12-08) and no newer follower counts. **Late Checkout + Paint Counter (12-09) FAILED on all 4: Metricool "You have reached your Metricool account limit."** Push sent; White Elephant/Bingo Night (12-10) and Hibachi/Assembly (12-11) at risk. Garbage Day, Backing In, Adult Skate, Counting Sheep still unconfirmed on all 4 (no analytics rows; sync may be blocked by the same limit). Lessons, rules and experiments unchanged (no new evidence); experiment 6 waits on numbers.
 - 2026-12-11: TikTok and Facebook synced through Counting Sheep (12-08); IG reels and YT Shorts still frozen at the 12-08 sync (3rd day). TikTok 9 → 10 followers. Backing In 446 TikTok views (best TikTok since Register Four), Counting Sheep 4 TT shares, Adult Skate stuck at 6 on FB. Publishing: Garbage Day/Backing In/Adult Skate/Counting Sheep now confirmed on TT + FB but still unconfirmed on IG + YT; Paint Counter, White Elephant, Bingo Night failed on all 4 in Metricool (account limit) and were moved to Buffer TT + YT; Late Checkout sent by Buffer 12-10 18:00 (TT + YT). **No IG or FB posts since 12-08** (Buffer has only TT + YT linked); push sent. New lesson 12 (trucker-on-the-road episodes top TikTok, low), lessons 6–7 updated, rule + experiment 7 added (one trucker outing per batch); experiment 6 waits on IG.
+- 2026-12-12: No new Metricool numbers (TT/FB 2nd day, IG/YT 4th day frozen) and no newer follower counts. Buffer analytics used for the first time: Late Checkout TT 257 (33 s avg watch — first TikTok watch time we've had) and YT 930 / 34 likes at ~20 h; Paint Counter live on TT + YT (too early). Publishing: all Buffer posts confirmed sent; Metricool copies 12-09..12-11 all ERROR (account limit, moved to Buffer); IG/FB dark since 12-08 (4 days); Garbage Day→Counting Sheep IG/YT, Karaoke IG repost and Pickle Jar/Mini Golf YT still unconfirmed; push sent. Lesson 9 notes the Buffer YT read; lessons, rules and experiments otherwise unchanged (no new evidence). Experiments 6–7 wait on numbers.
