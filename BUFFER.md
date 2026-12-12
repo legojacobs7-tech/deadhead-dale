@@ -48,3 +48,8 @@ Next free slot after the backlog: 2026-12-13 18:00 CT.
 | 41 | The Christmas Card | 6b1bf0185f14333734b06c44 | scheduled on Buffer 12-14 10:00 CT (TikTok + YouTube); Instagram not linked |
 
 Next free slot: 2026-12-14 18:00 CT. Buffer queue: 7 scheduled posts per channel (free plan max 10). If Instagram gets linked, add the backlog episodes to Instagram at the same times when still in the future.
+
+## Scheduled 2026-12-12 (production run)
+| Ep | Title | Buffer video asset id | Status |
+|----|-------|-----------------------|--------|
+| 42 | The Ladder | 6b1d1d6d0ecf221fa3046eeb | scheduled on Buffer 12-14 18:00 CT (TikTok + YouTube); Instagram not linked |

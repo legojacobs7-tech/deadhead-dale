@@ -909,7 +909,7 @@ He mails a hundred copies. His mom says it's lovely. His ex-wife says he looks l
 Then Doreen eats the only copy he kept, so Dale drags the tree back to the corner, stacks up the phone books, and sets the timer for ten seconds.
 
 ## 2026-12-11-D — The Ladder
-status: approved (random pick, Bill didn't choose)
+status: scheduled 2026-12-14 18:00 CT (episode 42) (random pick, Bill didn't choose) — Buffer, TikTok + YouTube only
 caption share line: Tag the friend who'd leave you on the roof and go get tacos.
 script:
 Dale climbs a ladder up onto his roof to get the neighbor kid's frisbee out of the gutter.
