@@ -2683,3 +2683,115 @@ Final pitch: the machine throws itself. The whole damn machine, screaming, right
 Dale swings, and the machine sails over the parking lot, all the way to Cancún, and lands in the hammock next to Rafael, and honestly they both look happier.
 The manager walks out, stares at the empty slot where the machine was, and says that'll be four thousand dollars, you big dumb bastard.
 Dale tells him to go to hell, digs out four more bucks in quarters, and walks over to the next cage down.
+
+## Batch 2026-12-13
+
+Shaped by LEARNINGS.md: shares keep coming from outings the viewer has done (lesson 1) and one setting with escalation holds best (lesson 4), so A, B, C and E name the place in line 1 (a donut shop at 6 AM, a pre-trip inspection in a truck-stop lot, the returns desk, a honky-tonk mechanical bull), absurd image by line 3, swerve ~40% in, back to the same place. Experiment 6 (food vs other outings): A is the batch's one food outing; C and E are the non-food outings to compare. Experiment 7 (trucker outings on TikTok): B is the trucker-on-the-job one. D is the at-home one. Length: 18–19 short lines. Freshness (Bill, 11-30): new shapes (A: an auction for the last donut that ends in a proposal; B: a part-by-part walkaround where every part has a grievance, and a diner under the hood; C: Dale gets returned and put on clearance; D: the ceiling fan takes the bed flying over town; E: a whole lifetime lived inside eight seconds on the bull). Gary only in E, a goose only as one line of D, no horse, no cops/courts/lawyers/unions/rent, no "since 19xx", no "son of a bitch"/"pissed the fuck off"; new towns (Little Rock, Lubbock, Kalamazoo, Billings). Screw callback in D. Endings lead into line 1, never repeat it. Italic line = suggested caption share line (not voiced).
+
+### 2026-12-13-A — The Last Donut (food outing, donut shop at 6 AM)
+_Share line: Tag the friend who'd outbid a grandma for the last donut._
+Dale walks into a donut shop in Little Rock at six in the morning, and there's exactly one donut left in the whole damn case.
+It's a maple bar, lying on a doily like a goddamn movie star, and it winks at him.
+The bell jingles, and in walks a bulldog in a business suit with a briefcase full of cash, the rich slobbering bastard.
+The lady at the counter is a cockatoo in a hairnet, and she says, well, hon, sounds like we got ourselves an auction.
+Dale bids two dollars. The bulldog bids fifty and drools on Dale's boot like a disrespectful asshole.
+An old lady in the corner bids her house, her car and her teeth, and her husband says, those are my teeth, goddamn it, Ruth.
+The coffee pot starts calling the bids like a cattle auctioneer, so fast nobody understands a word, the over-caffeinated little shit.
+Then the donut sits up on its doily and says it will not go home with anybody who dunks, and the whole shop gasps like somebody died.
+The bulldog swears he doesn't dunk. He's got coffee dripping off his jowls right fucking now.
+The case fogs up, and on the glass Dale sees the donut's whole life: born in a fryer at 3 AM, raised by a tough old rolling pin, dumped by a cruller.
+Dale cries into his own plaid, because that's the saddest goddamn thing he's ever seen, and he once watched a raccoon eat his whole lunch.
+The bulldog opens the briefcase, and inside is a smaller bulldog, who bids even higher, the shady little prick.
+So Dale gets down on one knee in front of the case and swears he will never dunk it, he'll eat it slow, like a goddamn gentleman.
+The donut says yes. The whole shop claps, the coffee pot sobs, and the cockatoo throws rice, which is a weird fucking choice.
+Dale walks out with the donut in a little white box, and both bulldogs flip him off with both paws.
+In the truck he takes one slow, gentle, respectful bite, then panics and shoves the whole damn thing in his face like an animal.
+From somewhere deep in his belly, the donut yells, you lying bastard, you said slow.
+The next morning at a minute to six, Dale's parked outside the shop again, licking glaze off his mustache, watching them flip the sign to open.
+
+### 2026-12-13-B — Pre-Trip (trucking, walkaround inspection at a truck stop)
+_Share line: Send this to the trucker whose pre-trip takes longer than the trip._
+Dale's doing his pre-trip inspection in a truck-stop lot outside Lubbock, flashlight in one hand, gas-station coffee in the other.
+He kicks the left front tire, and the tire says, kick me one more time and I'll blow on the next goddamn bridge, you big plaid bully.
+Headlights: the left one's on, and the right one's wearing little sunglasses and says it's off today, the lazy bastard.
+Under the trailer there's a big orange cat on a tiny mattress, and it hisses, get your own damn spot, before the air brakes can.
+The chrome lady on the mudflap stands up, stretches, and says she's been sitting like that for eleven years and her back is fucked.
+She quits on the spot and walks off across the lot to start a new life as a hood ornament, the ungrateful bitch.
+The wipers are slow dancing on the windshield to no music, and they say, one minute, Dale, Jesus Christ, this is our song.
+Inside the fifth wheel something's ringing like a phone, and when Dale answers, it's his ex-wife asking for the crockpot back, for shit's sake.
+Then he pops the hood, and there's no engine. There's a tiny diner, with a tiny waitress pouring coffee for a row of pistons at the counter.
+The whole diner goes quiet and stares at him, and the alternator, who's the fry cook, says, we're closed, you big nosy asshole.
+Dale orders anyway and gets a pancake the size of a quarter, and it's the best goddamn pancake in Texas.
+Back at the clipboard, the checklist is filling itself out, and next to brakes it just wrote, eh.
+He tests the horn, and it doesn't honk, it just sighs, like it's tired of everybody's shit.
+The left front tire is crying now, and the other seventeen tires are all mad at Dale on its behalf, the whole damn family.
+So he apologizes to every tire, one at a time, on his knees in a puddle of God-knows-what, for an hour and a half.
+The mudflap lady walks back, says being a hood ornament is cold as shit, and sits back down in her pose without a word.
+The trucker in the next spot has watched the whole thing and says, buddy, I just kick the tires and go, what the hell is wrong with you.
+Dale climbs in, turns the key, the dash lights up CHECK ENGINE, and the whole diner under the hood laughs at him.
+So he sighs, pours a fresh coffee, grabs the flashlight and climbs back down out of the cab.
+
+### 2026-12-13-C — No Receipt (errand, the store's returns desk)
+_Share line: Tag the friend who tries to return stuff with no receipt and a whole lot of confidence._
+Dale's standing in line at the returns desk of a department store in Kalamazoo, holding a waffle iron and no receipt.
+The guy ahead of him is returning a grandfather clock, and the clock keeps calling him a quitter, which is a shitty thing to hear from furniture.
+The returns lady is a tortoise in reading glasses with a rubber stamp, and she's been stamping the same piece of paper since Dale walked in, slow as hell.
+Behind him, a woman is returning a snowman that melted, and she wants a full refund on the puddle, the cheap-ass.
+The waffle iron whispers, please don't send me back, they keep us in a dark warehouse, it's a goddamn nightmare in there.
+Dale says, buddy, you burn every single waffle, you're a hot little fraud.
+The waffle iron says it only burned them because Dale never once said thank you, the needy little bitch.
+Dale finally gets to the desk. The tortoise looks at him for nine full minutes, says no receipt, store credit only, and stamps RETURNED right on his goddamn forehead.
+Two guys in aprons lift Dale onto a dolly and wheel him into the back room, the big quiet bastards.
+The back room is where every returned thing goes: ugly sweaters, broken lawn mowers, a husband with the tags still on.
+A treadmill says nobody ever ran on it, they just hung their pants on it for three years, and it's lost its goddamn will to live.
+A returned bowling trophy runs the back room, and it tells Dale the top shelf is his, so don't even fucking look at it.
+They put Dale on the clearance rack at forty percent off, with a sticker on his ass that says AS-IS.
+A lady picks him up, checks his teeth, says he's dented, and puts him back, the picky old witch.
+Then the waffle iron rolls in on a cart, says it told the tortoise the whole thing was a mistake, and it's never felt so goddamn brave.
+The tortoise stamps Dale KEEP, so slow it takes until closing time, and the treadmill claps.
+Dale and the waffle iron go home and make waffles, he says thank you after every one, and they come out perfect, golden as hell.
+The next morning he forgets to say it once, the waffle burns, the iron calls him an ungrateful prick, and Dale unplugs it, wraps the cord around it, and drives back to the damn store.
+
+### 2026-12-13-D — The Ceiling Fan (at home, midnight, goose cameo, screw callback)
+_Share line: Send this to the friend who sleeps with the fan on high in December._
+Dale's lying in bed at midnight, staring up at the ceiling fan, which wobbles on low like a drunk at a wedding.
+He clicks it to medium, and the fan says, ooh, somebody's feeling brave tonight, big boy.
+He clicks it to high, the whole house shakes, and his pillows fly against the wall like scared little bastards.
+Ten years of dust blows off the blades and comes down on Dale like a gray goddamn blizzard, and he gets a snow day in his own bed.
+The pull chain starts swinging by itself and says, pull me one more time, you chickenshit.
+He pulls it, and the fan goes to a setting he didn't know it had, and the setting is called TAKEOFF.
+The fan rips out of the ceiling, still plugged in somehow, and lifts the whole goddamn bed up through the roof.
+Now Dale's flying over town in his underwear, and his neighbor in the hot tub looks up and says, oh, for fuck's sake, Dale.
+A goose pulls up alongside and asks if he's got clearance for this airspace, the uptight feathered prick.
+Over the high school, the marching band is practicing at midnight for no damn reason, and they play him a little song as he goes by.
+Then the fan starts coughing up dust, they lose altitude fast, and the alarm clock on the nightstand starts praying out loud.
+They crash-land right in the top of the water tower, which is full, and cold as shit.
+The water tower says, no, absolutely not, get your bed out of me, you fat pervert.
+The fan, soaking wet, says it just wanted to feel the wind once instead of making it, which is pretty goddamn deep for a fan.
+Dale paddles the bed down the overflow pipe, rides a river of tower water down Main Street, and drifts into his own driveway like a Viking.
+He hauls the fan back up and screws it into the ceiling with one screw, the screw from the hardware store, still bitter about the whole damn thing.
+There's a hole in the roof now, with stars in it, and honestly it's nice as hell.
+The fan whispers, real soft, so, we doing that again tomorrow or what?
+Dale clicks it back down to low, pulls the wet blanket up to his mustache, and lies there, staring up at the damn thing.
+
+### 2026-12-13-E — Eight Seconds (night out, honky-tonk mechanical bull, Gary)
+_Share line: Tag the friend who says "just one ride" and then lives a whole life on the bull._
+Dale's at a honky-tonk in Billings, Montana, and Gary just paid twenty bucks to put him on the mechanical bull.
+The bull's name is Widowmaker, and there's a light-up sign above it that just says SORRY.
+Dale climbs on, and the bull turns its head all the way around and says, oh, hell no, not this guy.
+The operator is a goat in a cowboy hat with a joystick and no goddamn mercy.
+The rule is eight seconds. Second one, the bull bucks so hard Dale's hat lands in a different bar across the street.
+Second two, his mustache hangs on with both hands and screams, the brave little bastard.
+Second three, time slows way down, and inside that one second Dale lives a whole other life.
+He meets a woman at the jukebox, they get married at the pool table, and Gary's best man in a tux made of napkins, the cheap asshole.
+They buy a house, have three kids, and the kids all ride mechanical bulls better than Dale, the showoff little shits.
+Second four, he gets old, and the kids move to Denver and never call, the ungrateful brats.
+Second five, he retires and takes up birdwatching, and every single bird he spots flips him off.
+Second six, his wife leaves him for the bull, which, honestly, fair as hell.
+Second seven, he's a ninety-year-old man on a mechanical bull in Billings, and he's never been so goddamn calm.
+The whole bar's chanting his name, the goat's crying on the joystick, and the SORRY sign switches to OKAY FINE.
+Second eight, the buzzer goes off, and Dale's young again, sweaty, shirt ripped clean off, belly out for God and everybody.
+The bull stops, turns around, says, respect, and throws him through the jukebox anyway, the sore-losing bitch.
+Dale crawls out of the jukebox, and the woman standing there says, you look familiar, and Dale says, lady, you left me for a fucking bull.
+Gary hands him a beer and says that was the most beautiful eight seconds he's ever seen, and swears he got it all on video, the lying dumbass.
+Then Gary slaps another twenty on the bar and yells, Widowmaker, one more time.
