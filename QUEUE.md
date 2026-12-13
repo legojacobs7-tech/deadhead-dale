@@ -953,3 +953,48 @@ Damage fee, cleaning fee, raccoon fee, and one called a because-I-can fee, which
 Dale says, I got the insurance, didn't I? And the hedgehog slides the photo of the burning car back across the counter and winks.
 Twenty-two thousand dollars. Dale pays with his truck, his boots and his mustache, and the hedgehog hangs the mustache on the wall with all the others, the smug bastard.
 Next spring, Dale lands in Spokane again with a brand-new mustache, and he walks off the plane with a real bad feeling in his gut.
+
+## 2026-12-11-C — Make a Copy
+status: approved (random pick, Bill didn't choose)
+caption share line: Send this to the friend who thinks they're the better version of you.
+script:
+Dale's at the hardware store in Muncie, getting a spare key made for his front door.
+The key guy is a beaver in a red apron, and he sniffs Dale's key first, like a goddamn wine expert.
+The machine screams, sparks fly everywhere, and out comes a perfect copy, except it's got a little mustache and it's already talking shit.
+The copy says the original is a fat, lazy piece of brass that's been opening the wrong door for years, the dumb bastard.
+Dale asks for one more, just as a backup, and out comes a key that's even meaner, the jagged little asshole.
+By key six, they've formed a gang on the counter, and they jingle at Dale like it's a goddamn threat.
+The beaver says the machine has never done this before, and nervously chews through a whole broom handle.
+Then Dale leans on the counter, his sleeve catches, and the machine sucks him in, the hungry bitch.
+Out the other side comes a second Dale. Same mustache, same plaid, but thinner and cooler, the smug prick.
+Copy Dale walks straight to aisle nine and picks the right screw on the first fucking try. Dale's been hunting that screw for a month.
+Then the machine copies the copy, and that Dale's wearing sunglasses, and he copies himself, and pretty soon there's forty Dales, each one cooler and skinnier than the last.
+The last one looks like a cologne ad, all jawline and no belly, and the cashier, Linda, drops her whole damn register.
+The Dales take over the store: one's restocking mulch, one's flirting with Linda, one's doing donuts on a forklift for no goddamn reason.
+Then the cologne-ad Dale says there can only be one guy with the key to that front door, and forty Dales turn and look at the original, real slow.
+Dale runs. Forty Dales chase him through garden supply and the plumbing aisle, the slowest chase in history, because they all got his shitty knees.
+The beaver yanks the plug out of the wall, and all forty Dales fold up like cheap lawn chairs, back into one fat, sweaty, original pile of Dale.
+All that's left on the counter is one little key with a mustache, who says, the hell you looking at.
+Dale pays three-forty, drives home, sticks it in the lock, and it won't turn, it just laughs at him, so he gets back in the damn truck.
+
+## 2026-12-06-A — Level Four
+status: approved (random pick, Bill didn't choose)
+caption share line: Tag the friend who has never once remembered where they parked.
+script:
+Dale walks out of the mall in Knoxville with one shopping bag and no goddamn clue where he parked.
+The garage has six levels, and every damn one of them looks exactly the same.
+He hits the panic button on his keys, and from somewhere far away, his truck yells, Marco.
+Dale yells, Polo. The truck yells back, colder, dumbass.
+On level two, every minivan in the row honks at once just to screw with him, the lying little shits.
+On level three, a family has been hunting for their Honda since Thanksgiving. They've got a campfire going and a dog they adopted out here.
+The dad draws Dale a map on a napkin. It's just a circle that says, fuck it.
+So Dale takes the stairs, and the stairs keep going. Level nine. Level forty. Level two hundred, and it's snowing.
+At the very top, a bearded old man in a robe sits cross-legged on the hood of a Buick, glowing like hell.
+He says, my son, the car is never lost. You are lost. Also, it's on level four, you absolute turd.
+Back on level four, Dale's spot is empty except for a note: went to the food court, you took too goddamn long.
+He finds his truck in line at the pretzel place, ordering a large, the greedy chrome hog.
+They have it out by the fountain. Fifteen years, the truck says, and Dale has never once remembered where the hell he left it.
+Dale says sorry. The truck says sorry. The pretzel guy cries into the cheese, and the mall walkers slow-clap like jackasses.
+At the exit, the ticket says four hundred bucks for four days, and the gate arm goes up halfway and laughs at him, the skinny little prick.
+Ten miles down the road, Dale realizes he left his shopping bag at the pretzel place, goddamn it.
+So he drives back, parks without looking at a single sign, and heads inside to get it.

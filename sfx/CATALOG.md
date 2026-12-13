@@ -164,3 +164,17 @@ Before that day, whoosh (128 uses) and ding (122) were in almost every shot. See
 | blimp | blimp engine/propeller drone passing overhead | 4 s used (20 s file) |
 | churchbell | heavy church-tower bell bongs | 4 s used (10 s file) |
 | receipt | cash register ka-ching, receipt printer chattering | 4 s used (6 s file) |
+
+## Added 2026-12-13 (ep 44 Make a Copy, ep 45 Level Four)
+| name | sound | length |
+|------|-------|--------|
+| keycut | key-cutting machine motor whine into a screaming metal grind | 2.6 s |
+| keyjingle | a bunch of keys jingling menacingly in a rhythmic shake | 1.7 s |
+| gnaw | beaver gnawing fast through a wooden handle, then a snap | 1.2 s |
+| forklift | forklift doing donuts: tire squeal, motor whir, backup beeper | 2.6 s |
+| registerdrop | cash register drawer dropped: crash, coins spilling and rolling | 1.8 s |
+| panicalarm | car panic alarm honking, far away in a concrete garage | 2.4 s |
+| vanhonks | a whole row of minivans honking at once, overlapping | 1.8 s |
+| gatearm | parking-gate arm whirring up, stopping halfway with a clunk + squeak (quiet file) | 1.9 s |
+| campfire | crackling campfire with wind in a big concrete space | 3 s |
+| choir | heavenly choir swell, one angelic chord with chimes | 1.4 s |
