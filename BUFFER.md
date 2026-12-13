@@ -56,3 +56,8 @@ Next free slot: 2026-12-14 18:00 CT. Buffer queue: 7 scheduled posts per channel
 | 43 | The Rental Counter | 6b1d334f9ac329252be42be6 | scheduled on Buffer 12-15 10:00 CT (TikTok + YouTube); Instagram not linked |
 
 Next free slot: 2026-12-15 18:00 CT. Buffer queue: 7 scheduled posts per channel (free plan max 10).
+
+## Scheduled 2026-12-13 (production run)
+| Ep | Title | Buffer video asset id | Status |
+|----|-------|-----------------------|--------|
+| 44 | Make a Copy | 6b1e79e18181bcd746186dcc | scheduled on Buffer 12-15 18:00 CT (TikTok + YouTube); Instagram not linked |

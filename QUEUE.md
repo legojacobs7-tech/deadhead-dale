@@ -955,7 +955,7 @@ Twenty-two thousand dollars. Dale pays with his truck, his boots and his mustach
 Next spring, Dale lands in Spokane again with a brand-new mustache, and he walks off the plane with a real bad feeling in his gut.
 
 ## 2026-12-11-C — Make a Copy
-status: approved (random pick, Bill didn't choose)
+status: scheduled 2026-12-15 18:00 CT (episode 44) (random pick, Bill didn't choose) — Buffer, TikTok + YouTube only
 caption share line: Send this to the friend who thinks they're the better version of you.
 script:
 Dale's at the hardware store in Muncie, getting a spare key made for his front door.
