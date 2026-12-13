@@ -61,3 +61,6 @@ Next free slot: 2026-12-15 18:00 CT. Buffer queue: 7 scheduled posts per channel
 | Ep | Title | Buffer video asset id | Status |
 |----|-------|-----------------------|--------|
 | 44 | Make a Copy | 6b1e79e18181bcd746186dcc | scheduled on Buffer 12-15 18:00 CT (TikTok + YouTube); Instagram not linked |
+| 45 | Level Four | 6b1e855427e599f27e67b92e | scheduled on Buffer 12-16 10:00 CT (TikTok + YouTube); Instagram not linked |
+
+Next free slot: 2026-12-16 18:00 CT. Buffer queue: 7 scheduled posts per channel (free plan max 10). Metricool December limit still used up (Buffer only until 2027-01-01).

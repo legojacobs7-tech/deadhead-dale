@@ -978,7 +978,7 @@ All that's left on the counter is one little key with a mustache, who says, the 
 Dale pays three-forty, drives home, sticks it in the lock, and it won't turn, it just laughs at him, so he gets back in the damn truck.
 
 ## 2026-12-06-A — Level Four
-status: approved (random pick, Bill didn't choose)
+status: scheduled 2026-12-16 10:00 CT (episode 45) (random pick, Bill didn't choose) — Buffer, TikTok + YouTube only
 caption share line: Tag the friend who has never once remembered where they parked.
 script:
 Dale walks out of the mall in Knoxville with one shopping bag and no goddamn clue where he parked.
