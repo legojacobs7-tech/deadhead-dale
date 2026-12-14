@@ -77,3 +77,7 @@ Re-post Hibachi on YouTube only in a slot that keeps YouTube at ≤2 uploads in 
 | Ep | Title | Buffer video asset id | Status |
 |----|-------|-----------------------|--------|
 | 46 | Eight Seconds | 6b1fc469017cec580f927f38 | scheduled on Buffer 12-16 18:00 CT TikTok, 18:05 CT YouTube (YouTube 24 h cap rule); Instagram not linked |
+| 47 | No Receipt | 6b1fd8f30c164ba554e2b8ee | scheduled on Buffer 12-17 10:00 CT TikTok, 10:05 CT YouTube; Instagram not linked |
+
+Also 12-14: Make a Copy's YouTube copy moved 18:00 → 18:05 CT (12-15) per the YouTube 24 h rule. Moving The Ladder's YouTube copy (12-14 18:00 → 18:05) was blocked by the run's permission check — still at 18:00, right at 24 h after Mall Santa's YT upload, so it may hit the cap.
+Next free slot: 2026-12-17 18:00 CT. Buffer queue: 9 scheduled posts per channel (free plan max 10) — only one more episode fits until posts publish.

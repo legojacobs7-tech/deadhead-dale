@@ -1024,7 +1024,7 @@ Gary hands him a beer and says that was the most beautiful eight seconds he's ev
 Then Gary slaps another twenty on the bar and yells, Widowmaker, one more time.
 
 ## 2026-12-13-C — No Receipt
-status: approved (random pick, Bill didn't choose)
+status: scheduled 2026-12-17 10:00 CT (episode 47) (random pick, Bill didn't choose) — Buffer, TikTok 10:00 + YouTube 10:05 only
 caption share line: Tag the friend who tries to return stuff with no receipt and a whole lot of confidence.
 script:
 Dale's standing in line at the returns desk of a department store in Kalamazoo, holding a waffle iron and no receipt.
