@@ -71,6 +71,7 @@ Next free slot: 2026-12-16 18:00 CT. Buffer queue: 7 scheduled posts per channel
 | 38 | The Hibachi | 6b1ae12e84a72240461ff91b | YouTube only (TikTok went out fine 12-12 18:03) | **ERROR** on YouTube 12-12 18:00 CT: "The daily posting limit for this channel has been reached!" Buffer post id 6b1ae37f893872aee38d0b62. |
 
 YouTube via Buffer looks capped at ~2 uploads per day / 24 h: Paint Counter (12-11 10:03) + White Elephant (12-12 00:02 UTC) + Bingo (12-12 10:03) went out, and Hibachi at 18:00 CT (00:00 UTC) failed while White Elephant was still inside the 24 h window.
+Stats run 2026-12-14: Hibachi YT still not re-posted. **Some Assembly Required (12-13 10:03 YT, Buffer post sent) shows 0 views at ~8 h — UNCONFIRMED on YouTube**; if it is still at 0 tomorrow, treat it as failed and re-post it on YouTube too. The Ladder YT (12-14 18:00) is inside 24 h of Mall Santa's YT upload (12-13 18:02) — at risk.
 Re-post Hibachi on YouTube only in a slot that keeps YouTube at ≤2 uploads in any 24 h (e.g. replace or push back an 18:00 YT copy), and when scheduling 18:00 YT posts, keep each one > 24 h after the previous 18:00 YT post (e.g. 18:05 rather than 18:00) so the cap isn't hit again. This is Bill's call if it means dropping a slot — ask him.
 
 ## Scheduled 2026-12-14 (production run)
