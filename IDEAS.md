@@ -2795,3 +2795,114 @@ The bull stops, turns around, says, respect, and throws him through the jukebox 
 Dale crawls out of the jukebox, and the woman standing there says, you look familiar, and Dale says, lady, you left me for a fucking bull.
 Gary hands him a beer and says that was the most beautiful eight seconds he's ever seen, and swears he got it all on video, the lying dumbass.
 Then Gary slaps another twenty on the bar and yells, Widowmaker, one more time.
+
+## Batch 2026-12-14
+
+Shaped by LEARNINGS.md: shares keep coming from outings the viewer has done (lesson 1), and staying in one setting and escalating holds viewers best (lesson 4). So A, B, C and E name the place in line 1 (a seafood joint's lobster tank, a warehouse receiving window, the pharmacy counter, the kiss cam at a hockey game), show something absurd by line 3, swerve ~40% in, then come back to the same place. Experiment 6 (food vs other outings): A is the batch's one food outing; B, C and E are the non-food outings to compare. Experiment 7 (trucker outings on TikTok): B is the trucker-on-the-job one. D is the at-home one. Length: 18–19 short lines. Freshness (Bill, 11-30) — new shapes: in A the lobsters drag Dale into the tank; in B the window keeps opening on someone new, then the warehouse turns out to be endless; in C Dale takes the lonely blood-pressure machine out to dinner; in D Dale watches his own porch through the camera, then gets bounced from it; in E Dale and Gary run from the kiss cam. Gary only in E, a goose only in D, no horse, no cops/courts/lawyers/unions/rent, no "since 19xx", no "son of a bitch"/"pissed the fuck off"; new towns (Biloxi, Tacoma, Peoria, Fort Wayne). Moon callback in D (Counting Sheep). Each ending leads into line 1 and never repeats it. Italic line = suggested caption share line (not voiced).
+
+### 2026-12-14-A — The Lobster Tank (food outing, seafood joint)
+_Share line: Tag the friend who always has to pick the biggest lobster in the tank._
+Dale's at a seafood joint in Biloxi, and the waiter says, go ahead and pick out your lobster from the tank.
+Dale leans in, and every lobster in there points a claw at a different lobster, the snitching little bastards.
+One old lobster in the back is wearing an eye patch and smoking a cigar underwater, which should not fucking work.
+Dale taps the glass, and the eye-patch lobster says, tap that glass one more time, Chuckles, and see what happens.
+The waiter's a pelican in a bow tie, and he whispers, that's Big Lou, nobody picks Big Lou, dumbass, Lou has a guy.
+Dale picks Big Lou anyway, because he's hungry as shit and he doesn't know any guy.
+The whole restaurant goes dead quiet, and a man at the bar drops his hush puppy and whispers, oh, hell.
+The pelican reaches in with the tongs, and Lou grabs the tongs and yanks the pelican in head first, goddamn.
+Then Lou reaches out, pulls Dale in, plaid and all, and the lid slams shut over his cap.
+Inside the tank it's a whole little town: a bank, a church, a bowling alley made of clam shells, all lit up like a cheap-ass casino.
+Lou gives Dale the tour, introduces the wife, and the wife says he's got kind eyes for a fat murderer.
+The lobsters hold a vote on what to do with him, and it's unanimous: they're gonna eat the big bastard.
+Out on the other side of the glass, a lobster in a bib sits down at Dale's table and orders a Dale, medium rare, the smug red asshole.
+The plastic treasure chest at the bottom keeps opening and closing like it's laughing at him, the hollow prick.
+Dale pleads his case: he's mostly gravy and diesel, and he tastes like a truck-stop bathroom, honest to God.
+Lou takes one sniff, gags, and says, Jesus Christ, he's right, it's like licking a wet ashtray.
+So they spit him out the top of the tank, and he lands back in his chair dripping like a damn mop, with a crab hanging off his mustache.
+The pelican climbs out after him, straightens his soggy bow tie, and says, so, uh, we doing the chicken tonight, sir?
+Dale says, hell no, wrings out his mustache on the tablecloth, and waves the pelican back over to the tank.
+
+### 2026-12-14-B — The Receiving Window (trucking, warehouse loading dock)
+_Share line: Send this to the trucker who's been knocking on the receiving window since breakfast._
+Dale backs into door forty-two at a warehouse in Tacoma, six AM sharp, and knocks on the little receiving window.
+The window slides open, and the clerk is a crow in a hi-vis vest with a pencil behind each ear, chewing gum like an asshole.
+The crow says, you're early, slams the window, opens it again, says, now you're late, and slams it, the feathered little shit.
+Dale knocks again, and this time it's a whole different guy: a moose in a hairnet who just says, no, dickhead, and closes it.
+Third knock, it's the crow, and now he wants the bill of lading, the seal number, and the name of Dale's first goddamn pet.
+Dale's first pet was a rock named Kenny, and the crow says Kenny's not in the system, so that's a hard no, chief.
+At the next door over, a trucker's been waiting so long his beard touches the ground and there's moss growing on his damn truck.
+He's raising a family of squirrels in his sleeper now, and they call him Grandpa, the poor bastard.
+That's it, Dale climbs right through the receiving window, belly first, and gets stuck halfway like a goddamn cork.
+The crow and the moose push on his ass together for an hour, and he finally pops through into the warehouse.
+The warehouse goes on forever: aisles to the horizon, weather in the back, and a little town where the shrink-wrap people live.
+The forklifts are drag racing between the racks, and one pulls up and says, get in, fat-ass, we're going to receiving.
+They hit a pothole in aisle nine thousand, a pallet of mayonnaise explodes, and Dale gets glazed like a holiday ham.
+At the end of the last aisle sits the boss of the whole place: a pallet jack in a necktie, older than dirt, at one tiny desk.
+It stamps his paperwork in slow motion, and it's the most beautiful fucking thing Dale has ever seen.
+Then it says, you're at the wrong warehouse, dumbass, this is Tacoma, your load's for Tacoma.
+Dale says, that's the same damn place, and the pallet jack says, not on a Monday it ain't, sweetheart.
+The forklift drops him back at the window, and the crow slides it open and says, sir, you can't come in through here, what the hell is wrong with you.
+Then the crow hands him a sticky note with a new door number and tells him to pull around and back into door forty-two.
+
+### 2026-12-14-C — The Blood Pressure Machine (errand, the pharmacy counter)
+_Share line: Tag the friend who sits down at the free blood pressure machine every single time._
+Dale's at the pharmacy counter in Peoria to pick up his foot cream, and the pharmacist says it'll be twenty minutes.
+The pharmacist is a giraffe in a white coat, and her head goes up through the ceiling tiles, so she yells down at him like a goddamn angel.
+She asks his date of birth, his address, and whether he's ever been allergic to his own damn feet.
+So Dale sits down at the free blood pressure machine, because it's free, and he's cheap as shit.
+The cuff squeezes his arm, then keeps on squeezing, till his eyes bug out and his mustache stands straight up.
+The machine reads his numbers out loud to the whole store: two hundred and nine over a hundred and sixty, holy fucking shit.
+Every customer drops their basket, and an old man starts praying for him over by the vitamins.
+Then the machine whispers that nobody ever stays after the beep, nobody's squeezed it back in eleven years, and it's lonely as hell.
+So Dale takes the blood pressure machine out to dinner at the steakhouse next door, cuff still on his arm, extension cord running the whole damn way.
+It orders the most expensive steak on the menu and says it's on Dale, the freeloading box of bolts.
+It has three glasses of wine, tells Dale he's a real good listener, and cries into the bread basket like a little bitch.
+By dessert Dale's numbers are normal for the first time since high school, and the whole steakhouse claps like dumbasses.
+Back at the pharmacy, the giraffe says twenty more minutes, and Dale says, you said that two hours ago, you long-necked liar.
+The cough guy in the waiting chairs has coughed so much his cough had a baby cough, and it's crawling under the chairs, coughing on ankles.
+The gummy vitamins have started a fight club on aisle four, and the first rule is nobody tells the giraffe, the chewy little thugs.
+The consultation window opens, and the consultation is a hamster in a lab coat who just says, rub it in, dipshit, and closes it.
+Finally the giraffe lowers her head down through the ceiling with his little white bag, and it's the wrong cream: it's for a cow.
+Dale slaps it back on the counter, and way up in the ceiling the giraffe sighs and punches his order in again.
+
+### 2026-12-14-D — The Doorbell Camera (at home, midnight, goose cameo, moon callback)
+_Share line: Send this to the friend who watches their doorbell camera like it's a TV show._
+Dale's in his recliner at midnight, watching the doorbell camera on his phone like it's a goddamn soap opera.
+A deer in a brown delivery uniform walks up, drops a package on the porch, and kicks it, the hoofed little prick.
+Then the deer leans in, licks the camera lens, and walks off into the dark.
+Two minutes later a goose in a ski mask waddles up, grabs the package and runs, and Dale screams at his phone, drop it, you feathered piece of shit.
+The goose stops, turns around, flips off the camera with one wing, and keeps on running.
+Next come Christmas carolers, and they're all mailboxes, and the song is just a list of Dale's overdue bills, the tin bastards.
+Then the moon rings the doorbell, says it's lost, and asks the camera if this is Delaware.
+Dale's porch light is flicking on and off at the neighbor's porch light, flirting like a couple of horny goddamn teenagers.
+That's it, Dale's going out there, and he opens the front door, and his porch is a nightclub, packed, bass thumping, velvet rope.
+The bouncer is his own doormat, the one that says WELCOME, and it looks him up and down and says, not tonight, big man.
+The deer and the goose are in the VIP section, they opened his package, it's a toaster, and they're making toast for the whole damn club.
+The porch swing is DJing, swinging back and forth over the turntables, sweating its ass off.
+Dale tries to sneak in behind the moon, and the doormat throws him off his own porch into a hedge, the scratchy bitch.
+He lies in that hedge till two AM, when the club closes and everybody stumbles home across his lawn, the drunk assholes.
+The goose leaves the empty package box on his chest, with a little note that says, thx.
+The doormat flips itself over, and on the back it says GO AWAY, which is the most honest it's been all fucking year.
+Back inside, Dale watches the replay, and on camera it's just him in a hedge, legs in the air, looking like a goddamn idiot.
+He cracks a beer, cranks the recliner all the way back, and his phone dings: motion at the front door.
+
+### 2026-12-14-E — Kiss Cam (night out, minor-league hockey game, Gary)
+_Share line: Tag the buddy you'd run from the kiss cam with._
+Dale and Gary are at a minor-league hockey game in Fort Wayne, three beers deep, and the kiss cam lands on them.
+Twelve thousand people go, ooooh, and Gary turns red as a stop sign, the big nervous bastard.
+The team mascot, a giant foam hot dog named Relish, skates over and bangs on the glass, chanting, kiss, kiss, the foam-headed dipshit.
+Dale points at Gary and yells, we're just buddies, he owes me forty bucks, and the jumbotron puts a heart around them anyway.
+Gary points at the guy next to them, a moose with a mullet, who says he's already done the kiss cam four times tonight and wants no goddamn part of it.
+The camera won't leave. The players lean on their sticks, and the ref sits down on the ice, sighing like a tired-ass dad.
+The goalie takes off his mask and yells, just do it, I got a babysitter till ten, you selfish pricks.
+So Dale grabs Gary and they run, down the stairs, over the glass, and out onto the ice in their boots, falling on their asses the whole way.
+They steal the Zamboni, and the Zamboni says, finally, somebody with some balls, and floors it out the back door at nine miles an hour.
+Outside it's a full blizzard, and the kiss cam's chasing them on a drone, playing romantic saxophone, the persistent little fucker.
+They crash the Zamboni through a frozen cornfield, and the corn starts chanting, kiss, kiss, too, the nosy yellow shits.
+Gary gets real quiet and says this same damn camera has been following him since his senior prom.
+The drone lands on the hood, its little red light blinking, and asks real soft why nobody ever does it for the camera.
+So Dale and Gary each give the lens a little peck, and it fogs right up, the sappy bastard.
+The camera's so happy it carries them back to the arena, Zamboni and all, and drops them at center ice.
+Twelve thousand people go nuts, the goalie makes it home to his babysitter, and Relish cries mustard all over the glass.
+Dale and Gary slink back to their seats, crack two fresh beers, and swear to God they'll never speak of it again.
+Then the music changes, the jumbotron flickers, and a little pink heart starts floating across the screen, straight toward their seats.
