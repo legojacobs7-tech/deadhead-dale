@@ -178,3 +178,21 @@ Before that day, whoosh (128 uses) and ding (122) were in almost every shot. See
 | gatearm | parking-gate arm whirring up, stopping halfway with a clunk + squeak (quiet file) | 1.9 s |
 | campfire | crackling campfire with wind in a big concrete space | 3 s |
 | choir | heavenly choir swell, one angelic chord with chimes | 1.4 s |
+
+## Added 2026-12-14 (ep 46 Eight Seconds)
+| name | sound | length |
+|------|-------|--------|
+| bullride | mechanical rodeo bull: motor whir, hydraulic bucking thumps, creaking springs | 2.0 s |
+| jukebox | crashing through a jukebox: glass, splintering wood, record warbling to a stop | 1.5 s |
+| rodeobuzzer | rodeo arena time buzzer, one long harsh buzz | 1.5 s |
+| chant | honky-tonk crowd chanting a name, boots stomping, tables banging | 3 s |
+| slowmo | time slowing down: deep slow-motion whoosh + clock tick stretching lower | 2.2 s |
+
+## Added 2026-12-14 (ep 47 No Receipt)
+| name | sound | length |
+|------|-------|--------|
+| stamp | heavy rubber stamp: ink-pad press, loud thunk on paper on a wooden desk | 2.4 s |
+| dolly | hand-truck dolly wheeled fast, squeaky rattling wheels, swinging doors | 1.5 s |
+| treadmill | old treadmill motor whirring, then sadly winding down with a groan | 2.5 s |
+| clockchime | grandfather clock tick-tock into one deep bong | 1.1 s |
+| waffle | waffle iron lid clack, batter sizzling, steam hiss | 2 s |
