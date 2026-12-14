@@ -998,3 +998,50 @@ Dale says sorry. The truck says sorry. The pretzel guy cries into the cheese, an
 At the exit, the ticket says four hundred bucks for four days, and the gate arm goes up halfway and laughs at him, the skinny little prick.
 Ten miles down the road, Dale realizes he left his shopping bag at the pretzel place, goddamn it.
 So he drives back, parks without looking at a single sign, and heads inside to get it.
+
+## 2026-12-13-E — Eight Seconds
+status: scheduled 2026-12-16 18:00 CT (episode 46) (random pick, Bill didn't choose) — Buffer, TikTok 18:00 + YouTube 18:05 only
+caption share line: Tag the friend who says "just one ride" and then lives a whole life on the bull.
+script:
+Dale's at a honky-tonk in Billings, Montana, and Gary just paid twenty bucks to put him on the mechanical bull.
+The bull's name is Widowmaker, and there's a light-up sign above it that just says SORRY.
+Dale climbs on, and the bull turns its head all the way around and says, oh, hell no, not this guy.
+The operator is a goat in a cowboy hat with a joystick and no goddamn mercy.
+The rule is eight seconds. Second one, the bull bucks so hard Dale's hat lands in a different bar across the street.
+Second two, his mustache hangs on with both hands and screams, the brave little bastard.
+Second three, time slows way down, and inside that one second Dale lives a whole other life.
+He meets a woman at the jukebox, they get married at the pool table, and Gary's best man in a tux made of napkins, the cheap asshole.
+They buy a house, have three kids, and the kids all ride mechanical bulls better than Dale, the showoff little shits.
+Second four, he gets old, and the kids move to Denver and never call, the ungrateful brats.
+Second five, he retires and takes up birdwatching, and every single bird he spots flips him off.
+Second six, his wife leaves him for the bull, which, honestly, fair as hell.
+Second seven, he's a ninety-year-old man on a mechanical bull in Billings, and he's never been so goddamn calm.
+The whole bar's chanting his name, the goat's crying on the joystick, and the SORRY sign switches to OKAY FINE.
+Second eight, the buzzer goes off, and Dale's young again, sweaty, shirt ripped clean off, belly out for God and everybody.
+The bull stops, turns around, says, respect, and throws him through the jukebox anyway, the sore-losing bitch.
+Dale crawls out of the jukebox, and the woman standing there says, you look familiar, and Dale says, lady, you left me for a fucking bull.
+Gary hands him a beer and says that was the most beautiful eight seconds he's ever seen, and swears he got it all on video, the lying dumbass.
+Then Gary slaps another twenty on the bar and yells, Widowmaker, one more time.
+
+## 2026-12-13-C — No Receipt
+status: approved (random pick, Bill didn't choose)
+caption share line: Tag the friend who tries to return stuff with no receipt and a whole lot of confidence.
+script:
+Dale's standing in line at the returns desk of a department store in Kalamazoo, holding a waffle iron and no receipt.
+The guy ahead of him is returning a grandfather clock, and the clock keeps calling him a quitter, which is a shitty thing to hear from furniture.
+The returns lady is a tortoise in reading glasses with a rubber stamp, and she's been stamping the same piece of paper since Dale walked in, slow as hell.
+Behind him, a woman is returning a snowman that melted, and she wants a full refund on the puddle, the cheap-ass.
+The waffle iron whispers, please don't send me back, they keep us in a dark warehouse, it's a goddamn nightmare in there.
+Dale says, buddy, you burn every single waffle, you're a hot little fraud.
+The waffle iron says it only burned them because Dale never once said thank you, the needy little bitch.
+Dale finally gets to the desk. The tortoise looks at him for nine full minutes, says no receipt, store credit only, and stamps RETURNED right on his goddamn forehead.
+Two guys in aprons lift Dale onto a dolly and wheel him into the back room, the big quiet bastards.
+The back room is where every returned thing goes: ugly sweaters, broken lawn mowers, a husband with the tags still on.
+A treadmill says nobody ever ran on it, they just hung their pants on it for three years, and it's lost its goddamn will to live.
+A returned bowling trophy runs the back room, and it tells Dale the top shelf is his, so don't even fucking look at it.
+They put Dale on the clearance rack at forty percent off, with a sticker on his ass that says AS-IS.
+A lady picks him up, checks his teeth, says he's dented, and puts him back, the picky old witch.
+Then the waffle iron rolls in on a cart, says it told the tortoise the whole thing was a mistake, and it's never felt so goddamn brave.
+The tortoise stamps Dale KEEP, so slow it takes until closing time, and the treadmill claps.
+Dale and the waffle iron go home and make waffles, he says thank you after every one, and they come out perfect, golden as hell.
+The next morning he forgets to say it once, the waffle burns, the iron calls him an ungrateful prick, and Dale unplugs it, wraps the cord around it, and drives back to the damn store.

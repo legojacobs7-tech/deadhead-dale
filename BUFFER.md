@@ -72,3 +72,8 @@ Next free slot: 2026-12-16 18:00 CT. Buffer queue: 7 scheduled posts per channel
 
 YouTube via Buffer looks capped at ~2 uploads per day / 24 h: Paint Counter (12-11 10:03) + White Elephant (12-12 00:02 UTC) + Bingo (12-12 10:03) went out, and Hibachi at 18:00 CT (00:00 UTC) failed while White Elephant was still inside the 24 h window.
 Re-post Hibachi on YouTube only in a slot that keeps YouTube at ≤2 uploads in any 24 h (e.g. replace or push back an 18:00 YT copy), and when scheduling 18:00 YT posts, keep each one > 24 h after the previous 18:00 YT post (e.g. 18:05 rather than 18:00) so the cap isn't hit again. This is Bill's call if it means dropping a slot — ask him.
+
+## Scheduled 2026-12-14 (production run)
+| Ep | Title | Buffer video asset id | Status |
+|----|-------|-----------------------|--------|
+| 46 | Eight Seconds | 6b1fc469017cec580f927f38 | scheduled on Buffer 12-16 18:00 CT TikTok, 18:05 CT YouTube (YouTube 24 h cap rule); Instagram not linked |
