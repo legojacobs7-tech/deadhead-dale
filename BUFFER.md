@@ -95,3 +95,5 @@ Which episode gets the daily YouTube spot is Bill's call.
 
 Next free slot: 2026-12-18 18:00 CT (YouTube already used on 12-18 by Trivia Night). Buffer queue at 06:10 CT: TikTok 7, YouTube 6 scheduled (free plan max 10).
 YouTube backlog (never posted there): Hibachi (ep 38), Rocky Road (ep 48). ElevenLabs credits: ~23.5k left until the reset around 12-23 (about 2.2k per two-episode run).
+
+Stats run 2026-12-15: Hibachi YT still not posted. **Some Assembly Required IS live on YouTube (7 views, 1 like at ~35 h — stuck, not failed): don't re-post it without Bill's OK** (it would be a duplicate). The Ladder's YT copy went out fine 12-14 18:02 (404 views in 3 h), so two YT posts went out on 12-14. Make a Copy YT (12-15 18:05) and Eight Seconds YT (12-16 18:05) are second copies of the day — check them after they're due.
