@@ -196,3 +196,21 @@ Before that day, whoosh (128 uses) and ding (122) were in almost every shot. See
 | treadmill | old treadmill motor whirring, then sadly winding down with a groan | 2.5 s |
 | clockchime | grandfather clock tick-tock into one deep bong | 1.1 s |
 | waffle | waffle iron lid clack, batter sizzling, steam hiss | 2 s |
+
+## Added 2026-12-15 (ep 48 Rocky Road)
+| name | sound | length |
+|------|-------|--------|
+| reeferfart | truck reefer unit sputtering and dying with a long sad fart | 2.3 s |
+| tinysobs | lots of tiny cartoon creatures sobbing behind a metal wall | 2.2 s |
+| coyotebell | small hand-rung ice-cream-cart bell (quiet file) | 1.5 s |
+| meltgloop | thick ice cream melting and glooping into a puddle | 3.9 s |
+| brawl | flurry of squishy punches, slaps and tiny grunts | 2 s |
+
+## Added 2026-12-15 (ep 49 Trivia Night)
+| name | sound | length |
+|------|-------|--------|
+| cuckoo | cuckoo clock door springs open, two cuckoos | 1.9 s |
+| raccoons | raccoons chittering smugly to each other | 2.2 s |
+| marker | marker pen scribbling on card, two underline strokes | 1.7 s |
+| tableflip | bar table flipped, glasses and plates smashing | 3 s used (3.8 s file) |
+| pocket | rummaging in a huge junk-filled pocket, pop at the end | 4.2 s used (5 s file) |

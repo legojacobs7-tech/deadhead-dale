@@ -360,6 +360,8 @@ def caption(img, text, age, y=1180, hi=None):
     hi = hi if hi is not None else set(words[-1:]) if len(words) > 1 else set(words)
     size = 112
     f = font(size)
+    while size > 60 and max(f.getlength(w) for w in words) > W - 90:    # a single long word must not run off the frame
+        size -= 4; f = font(size)
     lines, cur = [], []
     for wd in words:
         trial = " ".join(cur + [wd])

@@ -39,7 +39,8 @@ LONG = {"kazoo": 7.0, "slowclap": 5.0, "trombone": 3.5, "catapult": 3.2, "icecra
         "selftimer": 4.0, "smokebeep": 3.5, "windmachine": 4.0, "chimney": 3.0,
         "crow": 3.0, "frisbee": 3.5, "typing": 3.0, "blimp": 4.0, "churchbell": 4.0, "receipt": 4.0,
         "keycut": 2.6, "forklift": 2.6, "panicalarm": 2.5, "campfire": 3.0,
-        "chant": 3.0, "treadmill": 2.5}
+        "chant": 3.0, "treadmill": 2.5,
+        "reeferfart": 2.4, "meltgloop": 4.0, "tableflip": 3.0, "pocket": 4.2}
 def lib(name, maxdur=2.2):
     maxdur = LONG.get(name, maxdur)
     if name not in _lib:
@@ -65,7 +66,9 @@ LIBNAMES = ["honk", "flock", "crash", "cha", "ding", "buzz", "whoosh", "chomp", 
             "ladderrun", "crow", "burner", "beercan", "frisbee",
             "typing", "mariachi", "blimp", "churchbell", "receipt",
             "bullride", "jukebox", "rodeobuzzer", "chant", "slowmo",
-            "stamp", "dolly", "treadmill", "clockchime", "waffle"]
+            "stamp", "dolly", "treadmill", "clockchime", "waffle",
+            "reeferfart", "tinysobs", "coyotebell", "meltgloop", "brawl",
+            "cuckoo", "raccoons", "marker", "tableflip", "pocket"]
 SFX_SYN = {"crash": E.sfx_crash, "horn": E.sfx_horn, "whoosh": E.sfx_whoosh, "ding": E.sfx_ding, "buzz": E.sfx_buzz,
        "chomp": E.sfx_chomp, "ring": E.sfx_ring, "burp": E.sfx_burp, "pop": E.sfx_pop, "honk": sfx_honk, "cha": sfx_cha}
 
