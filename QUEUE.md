@@ -1045,3 +1045,48 @@ Then the waffle iron rolls in on a cart, says it told the tortoise the whole thi
 The tortoise stamps Dale KEEP, so slow it takes until closing time, and the treadmill claps.
 Dale and the waffle iron go home and make waffles, he says thank you after every one, and they come out perfect, golden as hell.
 The next morning he forgets to say it once, the waffle burns, the iron calls him an ungrateful prick, and Dale unplugs it, wraps the cord around it, and drives back to the damn store.
+
+## 2026-12-08-C — Rocky Road
+status: approved (random pick, Bill didn't choose)
+caption share line: Send this to the friend who'd hold a funeral for a dropped ice cream cone.
+script:
+Dale's hauling forty thousand pounds of ice cream through Yuma, Arizona, and the reefer unit just died with a long sad fart, the useless piece of shit.
+It's a hundred and nine degrees, and Dale can hear the ice cream crying through the trailer wall, which is some sad-ass shit.
+He opens the doors, and the ice cream is standing there in rows, holding little candles, already planning a funeral.
+The first to go is Vanilla. Everybody says he was boring as hell, but he was there for everybody.
+Dale gives the eulogy at a rest stop: Vanilla was plain, he was proud of it, and he was never once a dick to anybody.
+Then Mint Chip stands up and says Vanilla owed him forty bucks, the cheap bastard, and the funeral turns into a fistfight.
+Rocky Road throws the first punch. Rocky Road has always been a goddamn problem.
+A hearse pulls up, driven by a melted popsicle in sunglasses who says he does this every summer, and business is fucking great.
+He drives them all out into the desert to the ice cream graveyard, where ten thousand wooden sticks poke up out of the sand.
+The groundskeeper is a coyote in a paper hat, ringing a little bell, and he says, you didn't keep 'em cold, did you, dumbass?
+He charges nine hundred bucks a plot. Dale tells him to go to hell and pays it anyway.
+Neapolitan can't decide whose funeral to go to, so it splits into three and goes to all of them, because Neapolitan has never made a damn decision in its life.
+Butter Pecan gives the saddest speech anybody's ever heard, and a cactus nearby cries its goddamn spines out.
+At sundown, they all hold hands and melt together into one big brown puddle, and honestly, it smells amazing.
+Back at the truck, the shipper calls: where the hell is my ice cream? Dale says, it's complicated, you heartless prick.
+He gets fired, sunburned, and billed for forty thousand pounds of ice cream, which is a lot of fucking ice cream.
+Next week dispatch gives him one more chance, another load of ice cream through Yuma, and the reefer unit already sounds a little gassy.
+
+## 2026-12-12-C — Trivia Night
+status: approved (random pick, Bill didn't choose)
+caption share line: Tag the friend who's 100% sure and 100% wrong at trivia.
+script:
+Dale and Gary are at trivia night at a bar in Missoula, team name: Two Dumbasses and a Pitcher.
+The team that wins every Thursday is four raccoons in turtlenecks called Big Brain Garbage, and they've been smug as shit about it for six years.
+The quizmaster is a cuckoo clock on the wall that pops out every fifteen minutes to read a question and insult somebody's mother.
+Question one, the capital of Australia. Gary writes "Kangaroo," confident as hell.
+Question two, how many bones in the human body. Gary writes "depends," and underlines it twice, the stubborn prick.
+The raccoons get every answer right and whisper to each other in French just to piss off the whole damn bar.
+Music round: the jukebox plays one note, and the raccoons buzz in with the song, the year, and the drummer's mom's maiden name, the showoff little bastards.
+Question five: what's in Gary's left pocket? And the whole bar goes quiet, because nobody knows, not even Gary, and he's scared shitless to look.
+Gary reaches in, his arm keeps going to the shoulder, and he pulls out a ferret, a fax machine, a wedding ring that isn't his, and a whole live mariachi band, already playing.
+The mariachi band plays the Jeopardy song, and the cuckoo clock cries, because it's the first goddamn music he's liked since disco.
+The raccoons wrote "lint." First wrong answer in six years, and the biggest one faints face-first into the nachos.
+Final round: Dale bets everything, which is eleven points and his truck, like a goddamn idiot.
+Final question: what is the meaning of life? Gary writes "Kangaroo" again.
+The cuckoo clock pops out, stares at the card for a long time, and says, holy shit, that's correct.
+The raccoons flip their table, call Gary a lucky fuckstick, and leave through the ceiling tiles.
+Dale and Gary win a forty-dollar bar tab and a bowling pin somebody spray-painted gold, which is the ugliest damn trophy in Montana.
+The trophy looks at them and says, you two? Seriously? And goes back to sleep.
+Next Thursday the raccoons come back in matching sweaters, and Gary's already got the pen out, writing the team name on a fresh sheet.
