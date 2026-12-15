@@ -2906,3 +2906,115 @@ The camera's so happy it carries them back to the arena, Zamboni and all, and dr
 Twelve thousand people go nuts, the goalie makes it home to his babysitter, and Relish cries mustard all over the glass.
 Dale and Gary slink back to their seats, crack two fresh beers, and swear to God they'll never speak of it again.
 Then the music changes, the jumbotron flickers, and a little pink heart starts floating across the screen, straight toward their seats.
+
+## Batch 2026-12-15
+
+Shaped by LEARNINGS.md: TikTok watch time flattens past ~95 s (lesson 3), so every script here is cut shorter than the last few batches (285–320 words, roughly 75–87 s at the pace of recent episodes). Shares keep coming from outings the viewer has done (lesson 1), so A, B, C and E name the place in line 1 (coffee shop, mountain grade, the vet, a drugstore on Christmas Eve), absurd image by line 3, and stay mostly in that one place (lesson 4). Experiment 6 (food vs other outings): A is the food/drink outing; C and E are the comparison. Experiment 7 (trucker outings on TikTok): B. D is the at-home one. Freshness (Bill, 11-30): new shapes (A: wrong name on the cup, so Dale has to live that person's life; B: up a ramp that never ends, then everything again in reverse; C: the dog is the owner and Dale is the pet; D: "five more minutes" jumps further into the future each time; E: a melting snowman is the countdown clock and Santa forgot too). No Gary, a goose only as one line of C, no horse, no cops/courts/lawyers/unions/rent, no "since 19xx", nobody gets shrunk or swallowed, far fewer "the ___ little bastard" line endings; new towns (Savannah, Grand Junction, Eau Claire, Shreveport). Endings lead into line 1, never repeat it. E is a Christmas Eve script: if picked, post it by 12-24. Italic line = suggested caption share line (not voiced).
+
+### 2026-12-15-A — Denise (coffee outing, wrong name on the cup)
+_Share line: Tag the friend whose name has never once been right on the cup._
+Dale's at a coffee shop in Savannah, ordering one small black coffee, and they write Denise on the goddamn cup.
+He says, it's Dale. The kid says, that's what I put, Denise.
+The espresso machine screams DENISE, and eleven ostriches by the window look up and go, oh my God, bitch, you made it.
+It's Denise's birthday. They've got a cake. They've got a fucking slideshow.
+Every picture is Dale. Dale as a bridesmaid. Dale punching a dolphin. Dale's never even been to the damn beach.
+He checks his wallet. The license says Denise, five foot two, and the photo looks amazing.
+His phone rings, and a man says, where the hell are you, doctor, the patient's on his way in.
+The ostriches clear off the pastry table, and somebody hands Dale a butter knife.
+The patient is a six-foot blueberry muffin with chest pains, and he's scared shitless.
+Dale says, I don't know shit about muffins. Then his hands just start doing it, and it's beautiful.
+He pulls out one bad blueberry. It has a mustache. Nobody says a damn word.
+The muffin lives, and his wife calls Dale the best goddamn surgeon in Georgia.
+Then the door opens, and there's the real Denise: tiny, furious, holding a cup that says Dale.
+She's been Dale all morning. She says, your truck smells like feet, and your knees are absolute horseshit.
+They trade cups, real slow, like a hostage swap.
+The ostriches leave with her, and not one of those bitches says goodbye.
+Dale takes a sip. It's lavender oat milk, and it tastes like a candle's ass.
+So he gets back in line, and practices it under his breath: Dale. D, A, L, E.
+
+### 2026-12-15-B — Runaway Ramp (trucking, a mountain grade)
+_Share line: Send this to the trucker who looks at every runaway ramp and thinks, what if._
+Dale's coming down a mountain outside Grand Junction with forty thousand pounds of canned soup and no fucking brakes.
+The sign says RUNAWAY TRUCK RAMP, and under that, in marker, it says, oh thank God, company.
+He hits the gravel at ninety, and the truck goes up, and up, and it just doesn't goddamn stop.
+A mountain goat's jogging next to his window, selling sunscreen and phone chargers. Dale buys both, because he's weak as shit.
+He passes a guy named Curtis who's been rolling up this ramp since Tuesday. Curtis waves. He's shaving.
+Dale goes through a cloud, and the cloud says, use the door, asshole.
+Then it's snow, then it's stars, then it's one vending machine, and it's out of order, which is bullshit.
+At the very top, the truck stops, real gentle, on a spot the size of a card table.
+There's a guest book. Dale writes, nice view, shit parking.
+It's quiet up there. It's the first quiet Dale's heard in years, and he fucking hates it.
+Then, back in the trailer, one can of soup rolls over. Tink.
+Dale says, don't you goddamn dare.
+And the whole truck starts rolling backwards, and so does everything else.
+The vending machine takes back a dollar he never gave it. The cloud spits him out ass first.
+Curtis is un-shaving. His beard's going back on one hair at a time, and he's mad as hell.
+The goat runs by backwards, hands Dale his money, and wipes the sunscreen right off his damn face.
+The truck shoots out the bottom, backs all the way up the highway, and parks on top of the mountain like nothing happened.
+The brakes say, sorry, we dozed off, we're good now. They're lying through their goddamn teeth.
+Dale says, good enough for me, and drops it in gear.
+
+### 2026-12-15-C — The Vet (errand, the waiting room, goose cameo)
+_Share line: Tag the friend who'd need three nurses and a slice of ham._
+Dale's in the waiting room at the vet in Eau Claire with his dog, Biscuit, and Biscuit's filling out the damn paperwork.
+Under "patient," Biscuit writes, Dale. Under "problem," he writes, where the fuck do I start.
+Dale looks around. A poodle's got a banker on a leash. A parrot's got a whole grandma in a carrier, and she's pissed.
+There's a goose who's only here for the magazines, and everybody's too scared to say shit about it.
+The vet's a Saint Bernard in glasses. She says, who's a big boy, and Dale's ass starts wagging. He can't help it.
+He won't get on the scale. It takes three nurses and a slice of ham.
+Biscuit says, he eats shit right off the floor, doc, I've tried everything.
+Then Dale sees the thermometer, and he sees where it's headed, and he says, the hell you are.
+He runs. He makes it nine feet, because he's in socks.
+Under the chairs he finds six husbands, hiding, passing around one beef stick, and they've got a plan.
+The plan is, everybody barks. It's a dumbass plan.
+The Saint Bernard says, oh, good, a group rate.
+Dale wakes up in a big plastic cone, and it's picking up a polka station out of Winnipeg, clear as hell.
+He asks what they took out. Biscuit can't look at him. It was his opinions. They got the whole goddamn bucket.
+Biscuit drives home with jazz on. Dale hates jazz. He can't remember why the fuck.
+He sticks his cone out the window, and it's the best damn day of his life.
+Then the cone catches the wind, and he sails out over a car dealership like a big-ass kite.
+Biscuit finds him in a pond with a limp, sighs, says, goddamn it, buddy, and turns the truck around.
+
+### 2026-12-15-D — Just Resting My Eyes (at home, the recliner)
+_Share line: Tag the friend who's "just resting my eyes."_
+Dale leans back in his recliner after lunch, just to rest his eyes for twenty damn minutes.
+He wakes up with a bird's nest in his mustache, and the bird says, shh, I just got the baby down, dickhead.
+It was December when he sat down. It's spring now, which is a bad fucking sign.
+Dale says, five more minutes.
+He wakes up, and the TV's gone gray, and all it wants to talk about is its goddamn hip.
+Five more minutes.
+He wakes up to forty sloths in matching visors, and a tour guide saying, no flash, folks, it makes him fart.
+There's a gift shop. They sell little Dales for nineteen bucks, and the belly's way too big, and that's bullshit.
+Five more minutes.
+He wakes up, and the house is gone. It's just him, on a hill, and ten thousand cockroaches in little robes, kneeling.
+They call him The Sleeper. They built a whole damn religion out of shit he mumbles.
+The holy book is one page. It says, no, Linda, I said mustard. They've fought two goddamn wars over it.
+The head roach is crying. He says, he's awake, ask him what it all means.
+Dale scratches his belly and says, who the fuck ate my sandwich?
+Ten thousand roaches gasp and write it down. Then somebody throws a chair, and that's war number three.
+The recliner says, nine thousand years I've had your fat ass on me, and throws him off.
+He lands on his own living room rug. It's twelve-twenty. He was out for twenty minutes.
+There's one roach on the armrest, finishing the sandwich. It looks Dale dead in the eye and puts on a little robe.
+Dale says, nope, hell no, and he's so goddamn tired now he can barely stand up.
+
+### 2026-12-15-E — Last Minute (errand, a drugstore on Christmas Eve)
+_Share line: Tag the friend who hasn't bought one single present yet._
+It's nine-fifty on Christmas Eve, and Dale runs into a drugstore in Shreveport to buy every goddamn present on his list.
+The cashier's a snowman, right under the heater. When he's a puddle, they're closed, and he's already lost his ass.
+All that's left is one flip-flop, a card that says Sorry About Your Hip, and a wet teddy bear who won't talk about it.
+Dale takes the flip-flop. Hell, that's Mom done.
+The bear says, who am I for? Dale says, my nephew. The bear says, is he an asshole? Dale says, he's eleven. The bear says, so, yeah.
+Over by the cough drops there's a fat guy in a red suit, breathing into a paper bag.
+It's Santa. He hasn't bought shit.
+He says, I had it in my phone as the twenty-sixth, goddamn it.
+He's got two billion kids, forty dollars, and a coupon for shampoo, and he's fucked.
+The snowman yells, five minutes, and his head slides down to his belt.
+So Dale and Santa split a cart: batteries, corn pads, reading glasses, every damn thing that isn't bolted down.
+Then they take the photo machine, which is bolted down, and it cusses them out the whole way to the sleigh.
+By midnight Dale's on a roof in Belgium, shoving a plunger down a chimney, and it's the best damn job he's ever had.
+A little girl in Peru unwraps a knee brace and holds it over her head like the goddamn Stanley Cup.
+Christmas morning, Dale's mom opens one flip-flop. She goes to the closet and comes back with the other one, from last year.
+Dale cries like a little bitch.
+He swears to God, next year, he's shopping in July, and he means that shit.
+July goes by. October goes by. Dale waves at both of them.
+Then he looks at the calendar, looks at the clock, says, oh, fuck, and grabs his keys.
