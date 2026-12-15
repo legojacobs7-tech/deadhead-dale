@@ -82,3 +82,12 @@ Re-post Hibachi on YouTube only in a slot that keeps YouTube at ≤2 uploads in 
 
 Also 12-14: Make a Copy's YouTube copy moved 18:00 → 18:05 CT (12-15) per the YouTube 24 h rule. Moving The Ladder's YouTube copy (12-14 18:00 → 18:05) was blocked by the run's permission check — still at 18:00, right at 24 h after Mall Santa's YT upload, so it may hit the cap.
 Next free slot: 2026-12-17 18:00 CT. Buffer queue: 7 scheduled posts per channel (free plan max 10).
+
+## Scheduled 2026-12-15 (production run)
+**NEW YouTube limit:** Buffer refused a second YouTube post on 12-17 at scheduling time: "You have already scheduled the maximum number of posts YouTube allows in a day (1)."
+So from now on only ONE YouTube copy per calendar day can be scheduled through Buffer. The two-a-day YouTube copies already queued for 12-15 and 12-16 were accepted earlier but may fail when they go out (The Ladder, 12-14 18:02, went out fine).
+Which episode gets the daily YouTube spot is Bill's call.
+
+| Ep | Title | Buffer video asset id | Status |
+|----|-------|-----------------------|--------|
+| 48 | Rocky Road | 6b21187a4d06ff07e3002d4c | scheduled on Buffer 12-17 18:00 CT TikTok only; **YouTube copy NOT scheduled** (daily limit, No Receipt has 12-17); Instagram not linked |

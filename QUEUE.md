@@ -1047,7 +1047,7 @@ Dale and the waffle iron go home and make waffles, he says thank you after every
 The next morning he forgets to say it once, the waffle burns, the iron calls him an ungrateful prick, and Dale unplugs it, wraps the cord around it, and drives back to the damn store.
 
 ## 2026-12-08-C — Rocky Road
-status: approved (random pick, Bill didn't choose)
+status: scheduled 2026-12-17 18:00 CT (episode 48) (random pick, Bill didn't choose) — Buffer, TikTok only (YouTube refused: 1 post/day limit)
 caption share line: Send this to the friend who'd hold a funeral for a dropped ice cream cone.
 script:
 Dale's hauling forty thousand pounds of ice cream through Yuma, Arizona, and the reefer unit just died with a long sad fart, the useless piece of shit.
