@@ -1069,7 +1069,7 @@ He gets fired, sunburned, and billed for forty thousand pounds of ice cream, whi
 Next week dispatch gives him one more chance, another load of ice cream through Yuma, and the reefer unit already sounds a little gassy.
 
 ## 2026-12-12-C — Trivia Night
-status: approved (random pick, Bill didn't choose)
+status: scheduled 2026-12-18 10:00 CT (episode 49) (random pick, Bill didn't choose) — Buffer, TikTok 10:00 + YouTube 10:10 only
 caption share line: Tag the friend who's 100% sure and 100% wrong at trivia.
 script:
 Dale and Gary are at trivia night at a bar in Missoula, team name: Two Dumbasses and a Pitcher.

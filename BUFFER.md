@@ -91,3 +91,7 @@ Which episode gets the daily YouTube spot is Bill's call.
 | Ep | Title | Buffer video asset id | Status |
 |----|-------|-----------------------|--------|
 | 48 | Rocky Road | 6b21187a4d06ff07e3002d4c | scheduled on Buffer 12-17 18:00 CT TikTok only; **YouTube copy NOT scheduled** (daily limit, No Receipt has 12-17); Instagram not linked |
+| 49 | Trivia Night | 6b212e01e2b1b883dfe0614b | scheduled on Buffer 12-18 10:00 CT TikTok, 10:10 CT YouTube; Instagram not linked |
+
+Next free slot: 2026-12-18 18:00 CT (YouTube already used on 12-18 by Trivia Night). Buffer queue at 06:10 CT: TikTok 7, YouTube 6 scheduled (free plan max 10).
+YouTube backlog (never posted there): Hibachi (ep 38), Rocky Road (ep 48). ElevenLabs credits: ~23.5k left until the reset around 12-23 (about 2.2k per two-episode run).
