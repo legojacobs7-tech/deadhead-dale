@@ -3021,7 +3021,7 @@ Then he looks at the calendar, looks at the clock, says, oh, fuck, and grabs his
 
 ## Batch 2026-12-16
 
-Shaped by LEARNINGS.md: the scripts people watch longest are one stubborn standoff in one spot (lesson 4: Backing In 44% on TikTok, Rental Counter 39 s, Make a Copy 33 s), so B is one trucker vs one sign and E is a whole party trying to get one guy off a couch. Shares come from outings the viewer has done (lesson 1), so A, B, C and E name the place in line 1 (a company potluck, a one-lane construction zone, a massage, a New Year's Eve party), absurd image by line 3. Experiment 6 (food vs other outings): A is the food outing; C and E are the comparison. Experiment 7 (trucker outings on TikTok): B. D is the at-home one. Length: 17–19 short lines, kept near 300 words like the 12-15 batch. Freshness (Bill, 11-30): new shapes (A: an archaeological dig, layer by layer, that ends by explaining its own second line; B: a sign everybody has to obey; C: Dale's knots get untied until he's yarn; D: a literal pun played straight as an election; E: a guest who won't leave, and it's the year). Gary only in E, no geese, no horse, no cops/courts/lawyers/unions/rent, no "since 19xx", very few "the ___ bastard" line endings; new towns (Paducah, Chadron, Sheboygan, Dubuque). Endings lead into line 1, never repeat it. E is a New Year's Eve script: only post it 12-28 to 12-31 (random picks: skip it outside those dates). Italic line = suggested caption share line (not voiced).
+Shaped by LEARNINGS.md: the scripts people watch longest are one stubborn standoff in one spot (lesson 4: Backing In 44% on TikTok, Rental Counter 39 s, Make a Copy 33 s), so B is one trucker vs one sign and E is a whole party trying to get one guy off a couch. Shares come from outings the viewer has done (lesson 1), so A, B, C and E name the place in line 1 (a company potluck, a one-lane construction zone, a massage, a New Year's Eve party), absurd image by line 3. Experiment 6 (food vs other outings): A is the food outing; C and E are the comparison. Experiment 7 (trucker outings on TikTok): B. D is the at-home one. Length: 17–19 short lines, 300–345 words each, roughly 80–92 s at the pace of recent episodes. Freshness (Bill, 11-30): new shapes (A: an archaeological dig, layer by layer, that ends by explaining its own second line; B: a sign everybody has to obey; C: Dale's knots get untied until he's yarn; D: a literal pun played straight as an election; E: a guest who won't leave, and it's the year). Gary only in E, no geese, no horse, no cops/courts/lawyers/unions/rent, no "since 19xx", very few "the ___ bastard" line endings; new towns (Paducah, Chadron, Sheboygan, Yakima). Endings lead into line 1, never repeat it. E is a New Year's Eve script: only post it 12-28 to 12-31 (random picks: skip it outside those dates). Italic line = suggested caption share line (not voiced).
 
 ### 2026-12-16-A — Seven-Layer Dip (food outing, the company potluck)
 _Share line: Tag the coworker whose potluck dish you do not trust._
@@ -3048,9 +3048,9 @@ The chip goes back up through the hole, and way up there, a great big plaid bell
 ### 2026-12-16-B — Stop, Slow (trucking, a one-lane construction zone)
 _Share line: Send this to the trucker who's been staring at the same STOP sign since lunch._
 Dale's sitting in his truck at a one-lane construction zone outside Chadron, Nebraska, and the flagger will not flip the goddamn sign.
-The flagger's a flamingo in a hard hat, standing on one leg, and the sign says STOP.
+The flagger's a stork in a hard hat, standing on one leg, and the sign says STOP.
 Dale's coffee goes cold. Then it gets hot again. Now he doesn't trust that shit at all.
-Finally, the flamingo flips the sign. It says, SIT UP STRAIGHT.
+Finally, the stork flips the sign. It says, SIT UP STRAIGHT.
 Dale sits up straight, and he doesn't know why the hell he did that.
 Flip. CALL YOUR SISTER. Forty trucks go quiet, and forty truckers call their goddamn sisters.
 Flip. TRADE PANTS WITH THE GUY BEHIND YOU. The guy behind him is a figure skater named Walt.
@@ -3058,7 +3058,7 @@ Now Dale's in sequins, and it kills him to say it, but his ass looks fantastic.
 Flip. SLOW. Everybody starts their engines. Flip. DANCE. Oh, for fuck's sake.
 So forty truckers slow dance down the centerline, and a cement mixer cries on Dale's shoulder, because nobody's ever asked her before.
 Dale walks up there and says, who the hell is writing this shit?
-The flamingo says, I just hold it, man, and he turns it around to look. It says, TELL HIM, KEVIN.
+The stork says, I just hold it, man, and he turns it around to look. It says, TELL HIM, KEVIN.
 Kevin falls apart. He says, there's no construction. There was never any fucking construction.
 He put out one cone in April, because he was lonely, and people stopped.
 Well, goddamn. Nobody knows what to say, so Walt lights a grill.
@@ -3071,14 +3071,14 @@ Dale climbs back up in his truck, still in the sequins, and Kevin looks him dead
 _Share line: Tag the friend who carries all their stress in one shoulder._
 Dale's getting a massage in Sheboygan, off a gift card, with his whole face jammed in that little goddamn hole.
 The music is whales. There's two of them, in the corner, and one's flat as hell.
-The massage lady is a tiny old mole named Dolores, and she touches his back and says, what the fuck happened to you?
+The massage lady is a tiny old lemur named Dolores, and she touches his back and says, what the fuck happened to you?
 She finds a knot and pulls on it, and out comes forty feet of garden hose.
-Then a string of Christmas lights, still on. Then a jump rope, and some kid's on the other end of it, and she's pissed.
+Then a jump rope, and some kid's still on the other end of it, and she's pissed.
 Dale says, is that normal? Dolores says, don't talk, goddamn it.
 She knocks on the second knot. The second knot says, occupied.
 It's his old gym teacher, Coach Pruitt. He says, walk it off, you big sweaty baby.
-Dale looks down through the hole, and there's a guy under there eating a sandwich. He says, don't mind me, shit, I'm on break.
-Dolores leans on a spot by his left kidney, and every light in Sheboygan goes out. She leans on it again. They come back on. She says, well, shit.
+Dale looks down through the hole, and there's a guy under there eating a sandwich. He says, shit, don't mind me.
+Dolores leans on a spot by his left kidney, and every light in Sheboygan goes out. She says, well, shit.
 There's a spot that opens garage doors. There's a spot that makes it Tuesday.
 Then she finds the big one, dead center, and says, I pull this, I don't know what the hell happens.
 Dale says, pull it.
@@ -3095,7 +3095,7 @@ Dale's toilet has been running all goddamn night.
 He gets up and jiggles the handle, and the toilet says, hands off, pal, I'm up six points in the suburbs.
 It's running for mayor. There's yard signs in the hallway. There's a fucking balloon arch.
 The slogan is, Sooner Or Later, You'll Need Me. And shit, that's a good slogan.
-The plunger's the campaign manager. He's got suspenders and two phones, and he hasn't slept since the damn primary.
+The plunger's the campaign manager, and he hasn't slept since the damn primary.
 Dale says, I gotta pee. The plunger says, he can give you four minutes on Thursday.
 So Dale goes out in the yard, and the garden gnome says, can we count on your vote? Dale says, can you look the hell away?
 There's a debate. The other guy's a hand dryer from the bus station, and he's loud as shit, and nobody's ever walked away from him satisfied.
@@ -3108,24 +3108,24 @@ If the toilet wins, it moves to City Hall, and Dale's got nothing to piss in. He
 It wins. It gives a beautiful speech, and at the end it flushes, and nine hundred people take off their hats.
 It quits by lunch. It says, I've had people unload on me my whole life, but holy fuck, have you ever been to a zoning meeting?
 It comes home in a cab. Dale's standing at the front door with his legs crossed. Nobody says shit.
-That night, the house is quiet, for the first time in a month.
+That night, the house is finally quiet.
 Then, way down the hall, there's a little trickle of water, and somebody starts blowing up a goddamn balloon.
 
 ### 2026-12-16-E — The Old Year Won't Leave (night out, New Year's Eve party, Gary)
 _Share line: Tag the friend who's always the last one to leave the party._
-It's ten seconds to midnight at a New Year's Eve party in Dubuque, and Dale and Gary are counting down with a bunch of drunk-ass strangers.
+It's ten seconds to midnight at a New Year's Eve party in Yakima, and Dale and Gary are counting down with a bunch of drunk-ass strangers.
 Three, two, one, and nothing fucking happens.
 Everybody looks at the couch. The old year's still sitting there, in a bathrobe, eating all the goddamn shrimp.
 He says, what? I'm comfortable.
-Out the window, the new year's waiting in the snow. He's a baby in a top hat, he's smoking, and he's pissed as hell.
+Out the window, the new year's waiting in the snow. He's a baby in a top hat, and he's pissed as hell.
 The clock on the wall says eleven-sixty, and it doesn't want to talk about it.
 Dale tries the polite shit. He stretches. He slaps his knees. He says, welp.
 The old year says, oh, you guys heading out?
 Gary turns on all the lights. Gary vacuums around the guy's feet. Gary does the dishes, and it's not even Gary's fucking house.
-By eleven seventy-five, a couple by the fridge has been kissing so long they've fallen in love, gotten sick of each other, and split up the damn furniture.
+By eleven seventy-five, the couple kissing by the fridge has gotten sick of each other and split up the damn furniture.
 So Dale sits down on the couch and says, buddy, what the hell's going on?
 The old year says, you all hate me. I was in the bathroom. I heard every goddamn word.
-Well, shit. So they go around the room, and everybody has to say one nice thing.
+Well, shit. So everybody has to go around and say one nice thing.
 A lady says, I learned to parallel park. A guy says, my rash cleared up. Gary thinks real hard and says, I found five bucks in a parking lot.
 The old year's chin starts going. He says, that was me. I put that there.
 Now the whole party's crying their asses off, and he ties his robe, takes the rest of the shrimp, and goes.
