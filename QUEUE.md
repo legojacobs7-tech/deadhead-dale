@@ -1092,7 +1092,7 @@ The trophy looks at them and says, you two? Seriously? And goes back to sleep.
 Next Thursday the raccoons come back in matching sweaters, and Gary's already got the pen out, writing the team name on a fresh sheet.
 
 ## 2026-12-12-B — You Are Here
-status: approved (random pick, Bill didn't choose)
+status: scheduled 2026-12-18 18:00 CT (episode 50) (random pick, Bill didn't choose) — Buffer, TikTok only (YouTube: 1 post/day limit, Trivia Night has 12-18)
 caption share line: Send this to the friend who says "I know exactly where we are" and has never once known.
 script:
 Dale pulls his rig into a rest area outside Elko, Nevada, at four in the morning to check the big map by the bathrooms.
