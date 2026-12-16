@@ -3018,3 +3018,117 @@ Dale cries like a little bitch.
 He swears to God, next year, he's shopping in July, and he means that shit.
 July goes by. October goes by. Dale waves at both of them.
 Then he looks at the calendar, looks at the clock, says, oh, fuck, and grabs his keys.
+
+## Batch 2026-12-16
+
+Shaped by LEARNINGS.md: the scripts people watch longest are one stubborn standoff in one spot (lesson 4: Backing In 44% on TikTok, Rental Counter 39 s, Make a Copy 33 s), so B is one trucker vs one sign and E is a whole party trying to get one guy off a couch. Shares come from outings the viewer has done (lesson 1), so A, B, C and E name the place in line 1 (a company potluck, a one-lane construction zone, a massage, a New Year's Eve party), absurd image by line 3. Experiment 6 (food vs other outings): A is the food outing; C and E are the comparison. Experiment 7 (trucker outings on TikTok): B. D is the at-home one. Length: 17–19 short lines, kept near 300 words like the 12-15 batch. Freshness (Bill, 11-30): new shapes (A: an archaeological dig, layer by layer, that ends by explaining its own second line; B: a sign everybody has to obey; C: Dale's knots get untied until he's yarn; D: a literal pun played straight as an election; E: a guest who won't leave, and it's the year). Gary only in E, no geese, no horse, no cops/courts/lawyers/unions/rent, no "since 19xx", very few "the ___ bastard" line endings; new towns (Paducah, Chadron, Sheboygan, Dubuque). Endings lead into line 1, never repeat it. E is a New Year's Eve script: only post it 12-28 to 12-31 (random picks: skip it outside those dates). Italic line = suggested caption share line (not voiced).
+
+### 2026-12-16-A — Seven-Layer Dip (food outing, the company potluck)
+_Share line: Tag the coworker whose potluck dish you do not trust._
+Dale's at the company potluck in Paducah with a seven-layer dip he does not fucking remember making.
+He sticks a chip in, and it comes back with a bite taken out of it.
+So payroll, which is three badgers in cardigans, puts on hard hats and starts digging.
+Layer one is cheese. Regular goddamn cheese. Everybody relaxes.
+Layer two is sour cream, and there's ski tracks in it, and they're fresh as hell.
+Layer three is guacamole, and there's a guy down there mowing it. He says, shoes off, asshole, I just seeded.
+Layer four is brown shag carpet, and Dale says, oh, shit, that's my mom's den.
+His mom looks up from the vacuum and says, you wore those pants to a party?
+Layer five is just a phone, ringing. A badger picks it up, goes white, and says, it's the beans. They know we're coming.
+Back up on the table, the macaroni salad holds a press conference and denies everything, and nobody fucking asked.
+Layer six is the beans. Nine thousand of them, shoulder to shoulder, holding tiny folding chairs.
+The fight lasts four seconds. Payroll gets its ass kicked.
+Dale climbs down there himself and says, what the hell do you people want?
+The littlest bean says, we want to be chili. That's it. That's all we ever goddamn wanted.
+So Dale carries them to the crockpot, one at a time, nine thousand trips, and he cries like a bitch on every one.
+Layer seven is a little wooden door. Behind it there's a potluck, and a table, and three even smaller badgers.
+Then the ceiling cracks open, and a chip the size of a truck comes down through the lights.
+Dale's hungry as shit, so he takes a bite out of it.
+The chip goes back up through the hole, and way up there, a great big plaid belly leans in for a closer look.
+
+### 2026-12-16-B — Stop, Slow (trucking, a one-lane construction zone)
+_Share line: Send this to the trucker who's been staring at the same STOP sign since lunch._
+Dale's sitting in his truck at a one-lane construction zone outside Chadron, Nebraska, and the flagger will not flip the goddamn sign.
+The flagger's a flamingo in a hard hat, standing on one leg, and the sign says STOP.
+Dale's coffee goes cold. Then it gets hot again. Now he doesn't trust that shit at all.
+Finally, the flamingo flips the sign. It says, SIT UP STRAIGHT.
+Dale sits up straight, and he doesn't know why the hell he did that.
+Flip. CALL YOUR SISTER. Forty trucks go quiet, and forty truckers call their goddamn sisters.
+Flip. TRADE PANTS WITH THE GUY BEHIND YOU. The guy behind him is a figure skater named Walt.
+Now Dale's in sequins, and it kills him to say it, but his ass looks fantastic.
+Flip. SLOW. Everybody starts their engines. Flip. DANCE. Oh, for fuck's sake.
+So forty truckers slow dance down the centerline, and a cement mixer cries on Dale's shoulder, because nobody's ever asked her before.
+Dale walks up there and says, who the hell is writing this shit?
+The flamingo says, I just hold it, man, and he turns it around to look. It says, TELL HIM, KEVIN.
+Kevin falls apart. He says, there's no construction. There was never any fucking construction.
+He put out one cone in April, because he was lonely, and people stopped.
+Well, goddamn. Nobody knows what to say, so Walt lights a grill.
+They stay all weekend. Somebody builds a gazebo. It's the nicest damn road in Nebraska.
+Then a real road crew pulls up, says, who the fuck put a gazebo in the road, and sets out four hundred cones.
+They hire Kevin on the spot, and they give him a brand-new sign, and it only says the two damn things.
+Dale climbs back up in his truck, still in the sequins, and Kevin looks him dead in the eye and turns it to STOP.
+
+### 2026-12-16-C — Deep Tissue (outing, a gift-card massage)
+_Share line: Tag the friend who carries all their stress in one shoulder._
+Dale's getting a massage in Sheboygan, off a gift card, with his whole face jammed in that little goddamn hole.
+The music is whales. There's two of them, in the corner, and one's flat as hell.
+The massage lady is a tiny old mole named Dolores, and she touches his back and says, what the fuck happened to you?
+She finds a knot and pulls on it, and out comes forty feet of garden hose.
+Then a string of Christmas lights, still on. Then a jump rope, and some kid's on the other end of it, and she's pissed.
+Dale says, is that normal? Dolores says, don't talk, goddamn it.
+She knocks on the second knot. The second knot says, occupied.
+It's his old gym teacher, Coach Pruitt. He says, walk it off, you big sweaty baby.
+Dale looks down through the hole, and there's a guy under there eating a sandwich. He says, don't mind me, shit, I'm on break.
+Dolores leans on a spot by his left kidney, and every light in Sheboygan goes out. She leans on it again. They come back on. She says, well, shit.
+There's a spot that opens garage doors. There's a spot that makes it Tuesday.
+Then she finds the big one, dead center, and says, I pull this, I don't know what the hell happens.
+Dale says, pull it.
+And he comes completely undone. He's just one long piece of plaid yarn on the floor, and he's never felt so goddamn good in his life.
+One of the whales stops singing and says, holy shit, lady.
+There's eleven minutes left on the gift card, so Dolores gets her needles and starts knitting.
+First try, he's an oven mitt. Second try, he's Dale, and there's a foot of yarn left over, and she says, that's your worrying, you don't need that shit.
+He makes it one block. Some dick in a Buick cuts him off, and he feels all forty feet of that hose go right back in.
+Coach Pruitt says, scoot over, and Dale pulls into a gas station and asks the kid, real quiet, if they sell gift cards.
+
+### 2026-12-16-D — The Toilet's Running (at home, the bathroom)
+_Share line: Send this to the friend whose toilet has been running for six months._
+Dale's toilet has been running all goddamn night.
+He gets up and jiggles the handle, and the toilet says, hands off, pal, I'm up six points in the suburbs.
+It's running for mayor. There's yard signs in the hallway. There's a fucking balloon arch.
+The slogan is, Sooner Or Later, You'll Need Me. And shit, that's a good slogan.
+The plunger's the campaign manager. He's got suspenders and two phones, and he hasn't slept since the damn primary.
+Dale says, I gotta pee. The plunger says, he can give you four minutes on Thursday.
+So Dale goes out in the yard, and the garden gnome says, can we count on your vote? Dale says, can you look the hell away?
+There's a debate. The other guy's a hand dryer from the bus station, and he's loud as shit, and nobody's ever walked away from him satisfied.
+They ask the toilet about its record. It says, I've seen every one of you at your worst, and I never said a goddamn word.
+The place goes fucking nuts.
+Then, the night before the election, there's a leak. It's the toilet. It's all over the damn floor.
+A reporter shoves a microphone at Dale and says, is it true you've been sitting on this for years? Dale says, twice a day.
+It comes down to one vote, and it's Dale's, and he's been holding it since Thursday.
+If the toilet wins, it moves to City Hall, and Dale's got nothing to piss in. He votes for it anyway. He's a goddamn patriot.
+It wins. It gives a beautiful speech, and at the end it flushes, and nine hundred people take off their hats.
+It quits by lunch. It says, I've had people unload on me my whole life, but holy fuck, have you ever been to a zoning meeting?
+It comes home in a cab. Dale's standing at the front door with his legs crossed. Nobody says shit.
+That night, the house is quiet, for the first time in a month.
+Then, way down the hall, there's a little trickle of water, and somebody starts blowing up a goddamn balloon.
+
+### 2026-12-16-E — The Old Year Won't Leave (night out, New Year's Eve party, Gary)
+_Share line: Tag the friend who's always the last one to leave the party._
+It's ten seconds to midnight at a New Year's Eve party in Dubuque, and Dale and Gary are counting down with a bunch of drunk-ass strangers.
+Three, two, one, and nothing fucking happens.
+Everybody looks at the couch. The old year's still sitting there, in a bathrobe, eating all the goddamn shrimp.
+He says, what? I'm comfortable.
+Out the window, the new year's waiting in the snow. He's a baby in a top hat, he's smoking, and he's pissed as hell.
+The clock on the wall says eleven-sixty, and it doesn't want to talk about it.
+Dale tries the polite shit. He stretches. He slaps his knees. He says, welp.
+The old year says, oh, you guys heading out?
+Gary turns on all the lights. Gary vacuums around the guy's feet. Gary does the dishes, and it's not even Gary's fucking house.
+By eleven seventy-five, a couple by the fridge has been kissing so long they've fallen in love, gotten sick of each other, and split up the damn furniture.
+So Dale sits down on the couch and says, buddy, what the hell's going on?
+The old year says, you all hate me. I was in the bathroom. I heard every goddamn word.
+Well, shit. So they go around the room, and everybody has to say one nice thing.
+A lady says, I learned to parallel park. A guy says, my rash cleared up. Gary thinks real hard and says, I found five bucks in a parking lot.
+The old year's chin starts going. He says, that was me. I put that there.
+Now the whole party's crying their asses off, and he ties his robe, takes the rest of the shrimp, and goes.
+On the porch, the baby says, how bad is it in there? The old year hands him the slippers and says, oh, kid, you're fucked.
+Midnight hits like a truck. Then the baby walks in, sits down on the couch, puts his feet up, and says, where the hell's the shrimp?
+By June he's got a mustache. By Thanksgiving he's got the robe. And Gary looks at the clock and yells, oh, shit, everybody grab a drink.
