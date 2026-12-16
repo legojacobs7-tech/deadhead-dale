@@ -1090,3 +1090,51 @@ The raccoons flip their table, call Gary a lucky fuckstick, and leave through th
 Dale and Gary win a forty-dollar bar tab and a bowling pin somebody spray-painted gold, which is the ugliest damn trophy in Montana.
 The trophy looks at them and says, you two? Seriously? And goes back to sleep.
 Next Thursday the raccoons come back in matching sweaters, and Gary's already got the pen out, writing the team name on a fresh sheet.
+
+## 2026-12-12-B — You Are Here
+status: approved (random pick, Bill didn't choose)
+caption share line: Send this to the friend who says "I know exactly where we are" and has never once known.
+script:
+Dale pulls his rig into a rest area outside Elko, Nevada, at four in the morning to check the big map by the bathrooms.
+He finds the little red dot that says YOU ARE HERE, and while he's looking right at it, the dot slides two inches to the left.
+Then a tiny voice comes out of the map and says, catch me, fatass.
+Dale chases it with his finger across half of Nevada, and the dot hides in Lake Tahoe like a slippery little bitch.
+Behind him, the vending machine laughs so hard it drops a free bag of Funyuns, the only nice thing it's done in its whole shitty life.
+A trucker named Moose walks out of the men's room in a bathrobe and says the dot does this every night, and nobody's ever caught the damn thing.
+Dale lunges, trips, and falls face-first into the map, and now he's three inches tall, standing on Interstate 80, which is just red ink and smells like a goddamn marker.
+The little picnic-table symbols are real picnic tables, and a family of tiny ink bears is having a barbecue, and they won't share one hot dog, the cheap furry assholes.
+He finds the dot in Tahoe, floating on an inner tube with a margarita, and it says, buddy, I've been YOU ARE HERE for thirty years, I need a goddamn vacation.
+Dale says he's got a load of eggs due in Sacramento by noon and he doesn't give one tiny shit about its vacation.
+The dot cries, and one little red tear rolls all the way down to Death Valley.
+So they trade: the dot hauls the eggs, and Dale stands in for YOU ARE HERE, glowing red on the map by the bathrooms.
+Out in the lot, the dot climbs into the cab, can't reach the pedals, and drives off anyway, honking like a fucking maniac.
+Every trucker who walks by looks at Dale glowing on the map and says, damn, at least I finally know where the hell I am.
+Moose taps on the glass and says Dale looks real good up there, very accurate, the sweet dumb bastard.
+At hour three, a raccoon uses Dale to find the dumpster and still gets lost, the useless trash goblin.
+At sunrise the dot comes back, sunburned and happy, with a signed delivery receipt and somebody's eggs all over the windshield.
+Dale climbs out of the map full size, mustache crooked, and shakes the dot's hand, or whatever the hell it's got.
+He drives forty minutes down the interstate, realizes he has no fucking idea where he is, and turns around for the rest area.
+
+## 2026-12-13-B — Pre-Trip
+status: approved (random pick, Bill didn't choose)
+caption share line: Send this to the trucker whose pre-trip takes longer than the trip.
+script:
+Dale's doing his pre-trip inspection in a truck-stop lot outside Lubbock, flashlight in one hand, gas-station coffee in the other.
+He kicks the left front tire, and the tire says, kick me one more time and I'll blow on the next goddamn bridge, you big plaid bully.
+Headlights: the left one's on, and the right one's wearing little sunglasses and says it's off today, the lazy bastard.
+Under the trailer there's a big orange cat on a tiny mattress, and it hisses, get your own damn spot, before the air brakes can.
+The chrome lady on the mudflap stands up, stretches, and says she's been sitting like that for eleven years and her back is fucked.
+She quits on the spot and walks off across the lot to start a new life as a hood ornament, the ungrateful bitch.
+The wipers are slow dancing on the windshield to no music, and they say, one minute, Dale, Jesus Christ, this is our song.
+Inside the fifth wheel something's ringing like a phone, and when Dale answers, it's his ex-wife asking for the crockpot back, for shit's sake.
+Then he pops the hood, and there's no engine. There's a tiny diner, with a tiny waitress pouring coffee for a row of pistons at the counter.
+The whole diner goes quiet and stares at him, and the alternator, who's the fry cook, says, we're closed, you big nosy asshole.
+Dale orders anyway and gets a pancake the size of a quarter, and it's the best goddamn pancake in Texas.
+Back at the clipboard, the checklist is filling itself out, and next to brakes it just wrote, eh.
+He tests the horn, and it doesn't honk, it just sighs, like it's tired of everybody's shit.
+The left front tire is crying now, and the other seventeen tires are all mad at Dale on its behalf, the whole damn family.
+So he apologizes to every tire, one at a time, on his knees in a puddle of God-knows-what, for an hour and a half.
+The mudflap lady walks back, says being a hood ornament is cold as shit, and sits back down in her pose without a word.
+The trucker in the next spot has watched the whole thing and says, buddy, I just kick the tires and go, what the hell is wrong with you.
+Dale climbs in, turns the key, the dash lights up CHECK ENGINE, and the whole diner under the hood laughs at him.
+So he sighs, pours a fresh coffee, grabs the flashlight and climbs back down out of the cab.
