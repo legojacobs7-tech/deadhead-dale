@@ -214,3 +214,22 @@ Before that day, whoosh (128 uses) and ding (122) were in almost every shot. See
 | marker | marker pen scribbling on card, two underline strokes | 1.7 s |
 | tableflip | bar table flipped, glasses and plates smashing | 3 s used (3.8 s file) |
 | pocket | rummaging in a huge junk-filled pocket, pop at the end | 4.2 s used (5 s file) |
+
+## Added 2026-12-16 (ep 50 You Are Here)
+| name | sound | length |
+|------|-------|--------|
+| dotslide | small plastic disc skidding across glass, squeaky zip | 0.9 s |
+| vendlaugh | vending machine's wheezy mechanical laugh, rattling, a bag clunks into the tray | 4.4 s |
+| mapfall | man trips, yelps, crashes into a giant paper map, crumple | 3 s |
+| maniactruck | semi peeling out, horn honking over and over, tires squealing | 4.2 s |
+| eggsplat | raw eggs splatting on a windshield, wipers smearing them | 3.5 s used (4.8 s file) |
+
+## Added 2026-12-16 (ep 51 Pre-Trip)
+| name | sound | length |
+|------|-------|--------|
+| tirekick | boot kicks a big rubber tire, hollow thump | 0.3 s |
+| hornsigh | truck horn giving up: a long falling, breathy sigh | 2.6 s |
+| tinydiner | hood creaks open, then a tiny diner: cups, griddle, chatter | 5.5 s |
+| tinylaugh | crowd of tiny voices laughing, muffled under a hood | 4.4 s |
+| wiperwaltz | windshield wipers squeaking in a slow waltz | 6 s |
+| cathiss | angry cat hiss running into an air-brake release | 2 s |
