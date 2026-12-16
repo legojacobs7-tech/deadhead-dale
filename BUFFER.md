@@ -108,3 +108,8 @@ Stats run 2026-12-15: Hibachi YT still not posted. **Some Assembly Required IS l
 
 Next free slot: 2026-12-19 18:00 CT (YouTube already used on 12-19 by Pre-Trip). Buffer queue at 04:37 CT: TikTok 7, YouTube 5 scheduled (free plan max 10).
 YouTube backlog (never posted there): Hibachi (ep 38), Rental Counter (ep 43), Rocky Road (ep 48), You Are Here (ep 50). At risk: Eight Seconds YouTube (12-16 18:05, second copy that day). ElevenLabs credits: ~21k left until the reset around 12-23.
+
+Stats run 2026-12-16: Rental Counter YT confirmed FAILED, Hibachi YT still not posted. Best guess from the send times of all 11 Buffer Shorts: **a cap of 2 YouTube posts in any rolling 24 h, counted from the actual send time** (a 10:00 post can go out as late as 10:06):
+- Failed: Hibachi (due 12-12 18:00; White Elephant 12-11 18:02:06 + Bingo still in the window) and Rental Counter (due 12-15 10:00; Christmas Card 12-14 10:05:40 + The Ladder still in the window).
+- Tight but went out: White Elephant and The Ladder, each sent 1-2 min after an older post left the window. Make a Copy (12-15 18:05:09) had room.
+**Eight Seconds YT (12-16 18:05:00) could go either way**: Make a Copy went out 12-15 18:05:09 and Level Four goes out at 10:00 today. 18:15 CT or later should clear it; the stats run did not move it (it doesn't change the schedule), Bill was told. Keep 10+ min of margin whenever a YouTube post would be the third in 24 h.
