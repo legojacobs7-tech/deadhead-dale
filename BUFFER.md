@@ -104,3 +104,7 @@ Stats run 2026-12-15: Hibachi YT still not posted. **Some Assembly Required IS l
 | Ep | Title | Buffer video asset id | Status |
 |----|-------|-----------------------|--------|
 | 50 | You Are Here | 6b226091620d2f9d17bf4f27 | scheduled on Buffer 12-18 18:00 CT TikTok only; **YouTube copy NOT scheduled** (daily limit, Trivia Night has 12-18); Instagram not linked |
+| 51 | Pre-Trip | 6b2269a15e93792054b92c3d | scheduled on Buffer 12-19 10:00 CT TikTok, 10:15 CT YouTube; Instagram not linked |
+
+Next free slot: 2026-12-19 18:00 CT (YouTube already used on 12-19 by Pre-Trip). Buffer queue at 04:37 CT: TikTok 7, YouTube 5 scheduled (free plan max 10).
+YouTube backlog (never posted there): Hibachi (ep 38), Rental Counter (ep 43), Rocky Road (ep 48), You Are Here (ep 50). At risk: Eight Seconds YouTube (12-16 18:05, second copy that day). ElevenLabs credits: ~21k left until the reset around 12-23.

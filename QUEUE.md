@@ -1116,7 +1116,7 @@ Dale climbs out of the map full size, mustache crooked, and shakes the dot's han
 He drives forty minutes down the interstate, realizes he has no fucking idea where he is, and turns around for the rest area.
 
 ## 2026-12-13-B — Pre-Trip
-status: approved (random pick, Bill didn't choose)
+status: scheduled 2026-12-19 10:00 CT (episode 51) (random pick, Bill didn't choose) — Buffer, TikTok 10:00 + YouTube 10:15 only
 caption share line: Send this to the trucker whose pre-trip takes longer than the trip.
 script:
 Dale's doing his pre-trip inspection in a truck-stop lot outside Lubbock, flashlight in one hand, gas-station coffee in the other.
