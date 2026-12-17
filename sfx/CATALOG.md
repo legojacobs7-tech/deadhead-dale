@@ -233,3 +233,22 @@ Before that day, whoosh (128 uses) and ding (122) were in almost every shot. See
 | tinylaugh | crowd of tiny voices laughing, muffled under a hood | 4.4 s |
 | wiperwaltz | windshield wipers squeaking in a slow waltz | 6 s |
 | cathiss | angry cat hiss running into an air-brake release | 2 s |
+
+## Added 2026-12-17 (ep 52 Ice Fishing)
+| name | sound | length |
+|------|-------|--------|
+| fishpop | big wet fish bursts up out of an ice hole: bubbling, splash, flopping | 2 s |
+| whalebeat | whale song over a thumping club beat | 6 s |
+| buickhonk | old sedan slipping away across ice, honking over and over | 4 s |
+| shacksink | wooden shack slowly sinking: creaks, glugging bubbles, water pouring in | 4 s |
+| auger | gas ice auger drilling through lake ice, breaks through with a splash | 3 s |
+| underwater | deep, muffled underwater ambience with slow bubbles | 4 s |
+
+## Added 2026-12-17 (ep 53 The Conveyor Belt)
+| name | sound | length |
+|------|-------|--------|
+| beltclink | sushi conveyor belt: motor hum, little plates clinking | 4 s |
+| handslap | one sharp hand slap + a small offended "ow" | 1 s |
+| shipwreck | ocean waves, screaming seagulls, creaky shipwreck | 4 s |
+| platestack | tall stack of plates wobbling, almost falling | 4 s |
+| sleevegrab | machine grabs a sleeve: fabric zips in, yelp, dragged onto a belt, plates clatter | 3 s |

@@ -42,7 +42,9 @@ LONG = {"kazoo": 7.0, "slowclap": 5.0, "trombone": 3.5, "catapult": 3.2, "icecra
         "chant": 3.0, "treadmill": 2.5,
         "reeferfart": 2.4, "meltgloop": 4.0, "tableflip": 3.0, "pocket": 4.2,
         "vendlaugh": 4.4, "mapfall": 3.0, "maniactruck": 4.2, "eggsplat": 3.5,
-        "hornsigh": 2.7, "tinydiner": 5.5, "tinylaugh": 4.4, "wiperwaltz": 6.0}
+        "hornsigh": 2.7, "tinydiner": 5.5, "tinylaugh": 4.4, "wiperwaltz": 6.0,
+        "whalebeat": 6.0, "buickhonk": 4.0, "shacksink": 4.0, "auger": 3.0, "underwater": 4.0,
+        "beltclink": 4.0, "shipwreck": 4.0, "platestack": 4.0, "sleevegrab": 3.0}
 def lib(name, maxdur=2.2):
     maxdur = LONG.get(name, maxdur)
     if name not in _lib:
@@ -72,7 +74,9 @@ LIBNAMES = ["honk", "flock", "crash", "cha", "ding", "buzz", "whoosh", "chomp", 
             "reeferfart", "tinysobs", "coyotebell", "meltgloop", "brawl",
             "cuckoo", "raccoons", "marker", "tableflip", "pocket",
             "dotslide", "vendlaugh", "mapfall", "maniactruck", "eggsplat",
-            "tirekick", "hornsigh", "tinydiner", "tinylaugh", "wiperwaltz", "cathiss"]
+            "tirekick", "hornsigh", "tinydiner", "tinylaugh", "wiperwaltz", "cathiss",
+            "fishpop", "whalebeat", "buickhonk", "shacksink", "auger", "underwater",
+            "beltclink", "handslap", "shipwreck", "platestack", "sleevegrab"]
 SFX_SYN = {"crash": E.sfx_crash, "horn": E.sfx_horn, "whoosh": E.sfx_whoosh, "ding": E.sfx_ding, "buzz": E.sfx_buzz,
        "chomp": E.sfx_chomp, "ring": E.sfx_ring, "burp": E.sfx_burp, "pop": E.sfx_pop, "honk": sfx_honk, "cha": sfx_cha}
 
