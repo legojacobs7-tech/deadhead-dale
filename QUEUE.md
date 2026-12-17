@@ -1138,3 +1138,49 @@ The mudflap lady walks back, says being a hood ornament is cold as shit, and sit
 The trucker in the next spot has watched the whole thing and says, buddy, I just kick the tires and go, what the hell is wrong with you.
 Dale climbs in, turns the key, the dash lights up CHECK ENGINE, and the whole diner under the hood laughs at him.
 So he sighs, pours a fresh coffee, grabs the flashlight and climbs back down out of the cab.
+
+## 2026-12-11-E — Ice Fishing
+status: approved (random pick, Bill didn't choose)
+caption share line: Tag the friend who brings a whole recliner to go fishing.
+script:
+Dale and Gary are out in an ice-fishing shack on Mille Lacs, Minnesota, nine below, staring at a hole like a couple of dumbasses.
+Gary brought a space heater, a TV and his whole recliner, so it's just his living room, only colder and with worse goddamn company.
+First bite: a perch in a little knitted scarf, who says, close the fucking door, you're letting the cold in.
+Second bite: a walleye who asks Gary to borrow twenty bucks till Friday, and Gary hands it over, the soft-headed dope.
+Third bite: a mailbox full of letters, every one a bill addressed to Gary, who says, so that's where those bastards went.
+Fourth bite: a whole Buick, sideways, with an old man inside who asks the way to Brainerd and drives off across the ice honking like an asshole.
+Then word gets around down there about the space heater, and the whole goddamn lake starts coming up the hole.
+Pike, a family of muskies, a snapping turtle in a bathrobe, all crammed into the shack, wet as shit, warming their fins.
+A catfish plugs his phone into Gary's TV and DJs nothing but whale noises, and it fucking slaps.
+The snapping turtle bites Gary's toe and won't let go till it thunders, which, in a Minnesota December, is a long goddamn time.
+Dale's slow-dancing with a sturgeon who smells like a tire fire, and it's the best night of his whole sad-ass life.
+Then the space heater melts the ice under the shack, real slow, and the whole party starts sinking, and nobody gives a shit.
+The water's up past the TV. The walleye says, welcome to our place, assholes.
+Dale and Gary sit on the bottom of the lake in the recliner, holding their breath, watching the ice hole glow up above like the moon.
+The walleye pays Gary back the twenty bucks, and Gary cries one little bubble.
+Then the Buick comes back, and the old man drives them up and out through the hole, still lost and still honking, the cranky old bastard.
+Gary drags out a brand-new shack and a brand-new space heater, drills a fresh hole, and says, best damn night of my life, let's go again.
+
+## 2026-12-12-A — The Conveyor Belt
+status: approved (random pick, Bill didn't choose)
+caption share line: Tag the friend who grabs every plate that goes by and asks what it was later.
+script:
+Dale's at a conveyor-belt sushi place in Des Moines, in the seat right where the belt comes out of the kitchen.
+First plate, two pieces of tuna, fine. Second plate, one wet sock, and the sock winks at him, the nasty little shit.
+Third plate is a lobster in a tiny tuxedo, riding the belt like a goddamn parade float and waving at nobody.
+Dale grabs a California roll, and the lady next to him slaps his hand and says she's been waiting on that one for an hour, the greedy old bat.
+Then the belt brings his own wallet. He checks his pocket. Empty. The belt's a goddamn pickpocket.
+Then his truck keys, then his left boot, then his high school yearbook, open to the page where he looks like a fucking potato.
+The chef is an octopus rolling eight rolls at once and flipping Dale off with a ninth arm nobody's ever asked about.
+Dale reaches for the yearbook, the belt grabs his sleeve, and it pulls him right on, the hungry bastard.
+Now he's riding sideways between a salmon roll and a bowl of edamame that won't shut the hell up about its podcast.
+Through the little flap into the kitchen, and the kitchen is the ocean. Waves, seagulls, a shipwreck, the whole damn thing.
+A tuna treads water next to him and says, oh, now you know how it feels, asshole.
+A sea turtle runs a bar on the shipwreck, and it's happy hour, so Dale has two beers and a little cry, for shit's sake.
+The belt carries him out the other flap, back around the restaurant, soaking wet, with a starfish stuck to his face who says she's his wife now.
+The starfish takes one look at the place, says she's not living like this, and walks to the bathroom forever, the stuck-up bitch.
+The waiter is a sloth with a notepad who's been walking toward Dale since he sat down, and he's still not fucking there.
+Dale's empty plates are stacked to the ceiling, and the stack leans on purpose just to make him nervous, the passive-aggressive prick.
+The check comes around on the belt: three hundred and twelve dollars, plus one boot, plus one emotional starfish.
+Dale pays out of the wallet the belt gave back, which is somehow full of some other poor bastard's money.
+He's halfway out the door when the spicy tuna comes around the bend, so he turns right the hell around and sits back down in the same seat.
