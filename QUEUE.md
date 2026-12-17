@@ -1162,7 +1162,7 @@ Then the Buick comes back, and the old man drives them up and out through the ho
 Gary drags out a brand-new shack and a brand-new space heater, drills a fresh hole, and says, best damn night of my life, let's go again.
 
 ## 2026-12-12-A — The Conveyor Belt
-status: approved (random pick, Bill didn't choose)
+status: scheduled 2026-12-20 10:00 CT (episode 53) (random pick, Bill didn't choose) — Buffer, TikTok 10:00 + YouTube 10:20 only
 caption share line: Tag the friend who grabs every plate that goes by and asks what it was later.
 script:
 Dale's at a conveyor-belt sushi place in Des Moines, in the seat right where the belt comes out of the kitchen.

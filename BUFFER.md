@@ -116,8 +116,12 @@ Stats run 2026-12-16: Rental Counter YT confirmed FAILED, Hibachi YT still not p
 
 ## Scheduled 2026-12-17 (production run)
 **Failed since the last run:** Level Four (ep 45, 12-16 10:00 CT) and Eight Seconds (ep 46, 12-16 18:05 CT) on YouTube, both "daily posting limit for this channel has been reached". TikTok copies not affected. Not re-posted.
-Make a Copy (sent 12-15 18:05:09) was the only YouTube post in the 24 h before each of them, so the cap now looks like **1 YouTube post per rolling 24 h** (not 2). Keep each day's YouTube copy 24 h + a few minutes after the last one: No Receipt 12-17 10:05, Trivia Night 12-18 10:10, Pre-Trip 12-19 10:15, next 12-20 10:20. But No Receipt (12-17 10:05) is fine only because nothing went out on 12-16.
+Make a Copy (sent 12-15 18:05:09) was the only YouTube post in the 24 h before each of them, so the cap now looks like **1 YouTube post per rolling 24 h** (not 2). Keep each day's YouTube copy 24 h + a few minutes after the last one: No Receipt 12-17 10:05, Trivia Night 12-18 10:10, Pre-Trip 12-19 10:15, next 12-20 10:20.
 
 | Ep | Title | Buffer video asset id | Status |
 |----|-------|-----------------------|--------|
 | 52 | Ice Fishing | 6b23b01a92c8cc357523d15a | scheduled on Buffer 12-19 18:00 CT TikTok only; **YouTube copy NOT scheduled** (daily limit, Pre-Trip has 12-19); Instagram not linked |
+| 53 | The Conveyor Belt | 6b23b98fa400ff854d373ad3 | scheduled on Buffer 12-20 10:00 CT TikTok, 10:20 CT YouTube; Instagram not linked |
+
+Next free slot: 2026-12-20 18:00 CT (YouTube already used on 12-20 by The Conveyor Belt). Buffer queue at 04:30 CT: TikTok 7, YouTube 4 scheduled (free plan max 10).
+YouTube backlog (never posted there): Hibachi (ep 38), Rental Counter (ep 43), Level Four (ep 45), Eight Seconds (ep 46), Rocky Road (ep 48), You Are Here (ep 50), Ice Fishing (ep 52). ElevenLabs credits: ~18.7k left until the reset around 12-23.
