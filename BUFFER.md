@@ -125,3 +125,7 @@ Make a Copy (sent 12-15 18:05:09) was the only YouTube post in the 24 h before e
 
 Next free slot: 2026-12-20 18:00 CT (YouTube already used on 12-20 by The Conveyor Belt). Buffer queue at 04:30 CT: TikTok 7, YouTube 4 scheduled (free plan max 10).
 YouTube backlog (never posted there): Hibachi (ep 38), Rental Counter (ep 43), Level Four (ep 45), Eight Seconds (ep 46), Rocky Road (ep 48), You Are Here (ep 50), Ice Fishing (ep 52). ElevenLabs credits: ~18.7k left until the reset around 12-23.
+
+Stats run 2026-12-17: Level Four and Eight Seconds YT confirmed FAILED; Hibachi and Rental Counter YT still not posted. Agree with **1 YouTube post per rolling 24 h, counted from the actual send time**.
+**Trivia Night YT (12-18 10:10) is too tight:** No Receipt is due 12-17 10:05, but the 10:00 Shorts have gone out 3-6 min after their due time, so it can land less than 24 h before 10:10. Same 5-min margin on 12-19 (10:15) and 12-20 (10:20). Use a gap of at least 24 h 30 min from the previous actual send time (e.g. 10:40, then 11:15, 11:50), or alternate 10 AM and 6 PM with a skipped slot. The stats run did not move anything.
+Make a Copy YT is live but stuck (50 views at ~32 h), like Some Assembly Required (7): don't re-post either without Bill's OK.
