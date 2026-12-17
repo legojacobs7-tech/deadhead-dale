@@ -3132,3 +3132,107 @@ Now the whole party's crying their asses off, and he ties his robe, takes the re
 On the porch, the baby says, how bad is it in there? The old year hands him the slippers and says, oh, kid, you're fucked.
 Midnight hits like a truck. Then the baby walks in, sits down on the couch, puts his feet up, and says, where the hell's the shrimp?
 By June he's got a mustache. By Thanksgiving he's got the robe. And Gary looks at the clock and yells, oh, shit, everybody grab a drink.
+
+## Batch 2026-12-17
+
+Shaped by LEARNINGS.md: Level Four (lost in the parking garage) just got 8 TikTok shares in a day, the most since Register Four, and Eight Seconds got the most watch-seconds of any TikTok by staying on one bull ride (lessons 1, 4, 7). So A, C and D are small "everybody's done this" moments (faking a birthday for the free dessert, a passport photo, hunting for glasses that are on your head), each kept in one spot with one swerve around 40–50% and a return. Line 1 names the place or the errand, absurd image by line 3. Experiment 6 (food vs other outings): A is the food outing; C and E are the comparison. Experiment 7 (trucker outings on TikTok): B. D is the at-home one. Length: 17 short lines each, roughly 75–90 s at recent pace. Freshness (Bill, 11-30): new shapes (A: a song that chases him across state lines; B: a man-vs-weather tug of war that ends in a cloud town; C: one counter, the same click rejected for weirder and weirder reasons; D: the whole world knows something he doesn't; E: everything at the party proposes to him). Gary only in E, geese only in D (one goose), no horse, no cops/courts/lawyers/unions/rent, no "since 19xx"; new towns (Dothan, Pueblo, Beckley, Rapid City); varied insults. Endings lead into line 1, never repeat it. Italic line = suggested caption share line (not voiced).
+
+### 2026-12-17-A — The Birthday Song (food outing, chain restaurant, a fake birthday)
+_Share line: Tag the friend who's had four birthdays this year._
+Dale's at a chain restaurant in Dothan, Alabama, and he tells the waitress it's his birthday, which is a goddamn lie.
+The waitress is a flamingo with forty pieces of flair, and she stares at him on one leg like she's met this exact kind of asshole before.
+She rings a cowbell, and the whole kitchen comes running out clapping, and the fry cook is on fire and doesn't give a shit.
+They sing him the birthday song, but it's not the normal one. It has verses, and every verse is about Dale, and they are not fucking nice.
+Verse two is about his credit score. Verse three rhymes Dale with "smells like a wet tent," which doesn't even rhyme, and it still hurts like hell.
+The booth behind him is a family of otters, and they know all the harmonies, the little show-off bastards.
+A guy at the bar plays a harmonica solo so beautiful that the mustard gets down on one goddamn knee in front of the ketchup.
+Dale sneaks out to his truck, but the song follows him into the parking lot, and then onto the highway, and it's gaining on his ass.
+By Georgia it's on every radio station. Verse eleven is about the time he cried at a car commercial, and that shit was private.
+He hides at a truck stop, and the cashier hands him his change and sings, and many more, you big lying piece of shit.
+So Dale drives back to Dothan, sits down in the same booth, and says, fine, goddamn it, finish it.
+The last verse is one long note. The flamingo holds it for nine minutes, the windows crack, and a busboy's hair goes gray. Holy shit.
+Then the sundae comes out. It's one sad scoop of vanilla with one candle, and the candle is a tiny old man who says, make a wish, dumbass.
+Dale wishes for a bigger damn sundae.
+The candle says, then don't lie on a Tuesday, and blows himself out.
+Dale eats the scoop in one bite, and it's the best goddamn free thing he's ever had.
+He's still hungry as hell, so he waves the flamingo back over, clears his throat, and puts on his saddest little face.
+
+### 2026-12-17-B — Tarp It (trucking, tarping a flatbed load in the wind)
+_Share line: Send this to the trucker who's lost a fight with a tarp._
+Dale's tarping a flatbed load at a truck stop outside Pueblo, Colorado, and the wind is blowing sixty goddamn miles an hour.
+He gets one corner strapped down, and the tarp says, don't you fucking dare.
+It's forty feet of black vinyl, it's got opinions, and it has never been folded right for shit.
+It rips out of his hands and slaps a parked cattle hauler so hard the cows inside say sorry, and they didn't do shit.
+Dale grabs it again, and now he's flying, ten feet up, hanging on like a big dumbass kite.
+A seagull flies alongside him and says, first time? Pueblo's a thousand miles from the ocean, and the seagull won't say why, the weird bastard.
+They sail over the fuel island. Every trucker down there looks up, and not one of them helps, the lazy pricks.
+Then the tarp takes him up into a cloud, and up there is a whole town of tarps that blew off trucks.
+The mayor is a blue tarp named Phyllis, who used to cover a swimming pool in Tucson. She says, we're free up here, Dale. Nobody ratchets our asses down.
+Dale says, lady, I got a load of drywall due in Cheyenne by noon, and I'm not getting fired over a goddamn shower curtain.
+That's when the tarps see the ratchet strap in his back pocket, and the whole cloud goes real fucking quiet.
+They drop him. He lands right back on his flatbed, flat on his ass, and the tarp comes down on top of him like a big sweaty blanket.
+And for the first time ever, it lets him fold it. Corners to the middle. A perfect little square. It even says, thanks, man.
+Dale's never been prouder in his damn life. He holds it up so the whole fuel island can see that shit.
+They start a slow clap. The seagull wipes its eye.
+Then the tarp whispers, you know you still have to put me on the load, right?
+Dale looks at the perfect little square, looks at the drywall, says, oh, for fuck's sake, and starts unfolding it.
+
+### 2026-12-17-C — Passport Photo (errand, the drugstore photo counter)
+_Share line: Tag the friend whose ID photo looks like a hostage picture._
+Dale's getting his passport photo taken at a drugstore in Beckley, West Virginia, and the photo guy says no smiling, no hat, and no goddamn mustache.
+The photo guy is a bald eagle in a cardigan, and he has seen some shit.
+Dale says, the mustache stays. The eagle says, fine, it's your funeral, dipshit.
+Click. Rejected. His ears look too goddamn happy.
+Click. Rejected. There's a tiny man standing in the background of the photo, and there's no tiny man in the drugstore, and the eagle goes real fucking quiet.
+Click. The tiny man is closer. He's holding a sign that says, DON'T TAKE THE FISHING TRIP.
+Dale's only getting a passport for one fishing trip to Canada, and now he's scared as hell.
+The line behind him is a guy with nine hundred antacids and a nun with a parrot, and the parrot calls Dale a cheap asshole, and the nun doesn't correct it.
+Click. The flash is so bright that Dale's standing on a frozen lake in Canada, holding a fish, and the fish says, oh, you dumb bastard, you came anyway.
+The tiny man is there, two inches tall, and it's Dale, with a much nicer mustache. He says, you catch a fish in a little hat, and he ruins your whole goddamn life. Look at me. I live in a photo.
+Click. Dale's back on the stool in Beckley, sweating his ass off, and the eagle says, chin up, and quit looking so haunted, for fuck's sake.
+Click. Rejected. Now there's two tiny men in the back, and the second one is a fish in a little hat, waving, the creepy little shit.
+The nun says, sweetie, just shave it, and hands him a disposable razor out of her habit, which is a hell of a place to keep a razor.
+So Dale shaves it off. Click. Accepted. He looks twelve years old and naked as shit.
+The eagle hands him the photo, and the mustache is in it, standing behind him, holding a sign that says, YOU'LL BE SORRY.
+Dale feels like a goddamn traitor.
+So he glues the mustache back on with a glue stick from aisle nine, pays another fourteen bucks, and sits back down on that little stool.
+
+### 2026-12-17-D — On Your Head (at home, the missing reading glasses, goose cameo)
+_Share line: Tag the friend who looks for their sunglasses while wearing them._
+Dale can't find his reading glasses, and he's been looking for forty goddamn minutes.
+He just wants to read the back of the cereal box, and the cereal box is tapping its foot like an impatient bitch.
+The glasses are on his head. Everybody can see they're on his head.
+The couch cushion says, they're on your head, and Dale says, mind your own business, you lumpy son of a gun.
+The leftover meatloaf in the fridge says, Dale, buddy, look up, and Dale slams the door on that smug-ass meatloaf.
+The bathroom mirror shows him the glasses, right there, and does a whole thing with its eyebrows, and Dale says, quit making that face, you shiny prick.
+A goose walks in through the cat door with a clipboard. It's from the city. It's here to tell him they're on his head. Dale throws a slipper at the goddamn thing.
+So he calls in a search party. Two hundred volunteers walk his yard in a line, holding hands, every one of them staring straight at his head.
+A news helicopter circles the house, and the reporter says, Bob, I can see them from up here, and Bob says, holy shit.
+Meanwhile, up on top of his head, it's peaceful. The glasses have a little lawn chair and a cooler. They've been on vacation this whole fucking time.
+The left lens says, should we tell him? The right lens says, hell no, this is the best week of my life.
+Down in the kitchen, Dale's on his knees, crying into the junk drawer, and he finds an old pair of glasses in there under the dead batteries.
+He puts them on, and he can finally see, and in the toaster there's a reflection of a man in two pairs of glasses, one on his face and one on his head, like a goddamn idiot.
+Dale says, oh, for fuck's sake, and grabs the pair on his head, and the cooler goes flying, and there's tiny beer everywhere.
+He reads the cereal box. It says, PART OF A COMPLETE BREAKFAST. Well, shit. That's nice.
+The whole search party claps, and the goose signs off on the clipboard.
+Then his eyes get tired, so he pushes both pairs up on top of his head and goes to make coffee.
+
+### 2026-12-17-E — The Bouquet (night out, a wedding reception, Gary)
+_Share line: Send this to the friend who hides by the dessert table when the bouquet toss starts._
+Dale's at his cousin's wedding reception in Rapid City, and the bride is about to throw the goddamn bouquet.
+Dale is not in the crowd. Dale is at the chocolate fountain with a pretzel, minding his own fucking business.
+The bride throws it, and the bouquet sails past forty bridesmaids, turns left in midair, and smacks Dale in the back of the head.
+It's a bunch of lilies with a cigarette, and it says, you're next, big boy.
+Dale says, I'm not marrying anybody, you pushy-ass salad.
+Then the wedding cake rolls over on its little cart and gets down on one knee, which takes a while, because it's five tiers and has no fucking knees.
+Dale says no, and the cake cries buttercream all over the dance floor, and the bridesmaids look at Dale like he's a real piece of shit.
+Then a folding chair proposes. Then the DJ booth proposes, in the middle of a song, which is a shitty time to propose.
+Gary leans over and says, Dale, the DJ booth's got a steady job, and Dale tells him to shut his dumb mouth.
+The bouquet drags him out to the parking lot, and every single thing Dale ever said no to is waiting there in a line.
+A timeshare in Branson. A free kitten. The extended warranty. A guy from 2003 who wanted to show him a rash.
+The extended warranty says, we've been trying to reach you, Dale, and its voice cracks, and honestly, it's sad as hell.
+So Dale walks back inside, takes the chocolate fountain by the hand, and says, goddamn it, fine. I do.
+Gary's the best man. The cake sits in the back row with its arms crossed and won't clap for shit.
+The first dance is slow, and the fountain gets chocolate all over his good shirt, and it's the happiest Dale's been in his whole damn life.
+Then the DJ says, all the single ladies, get your asses out here, and somebody hands Dale the lilies.
+So Dale's the bride now. He turns his back on the whole room, cocks his arm, and the bouquet lights a fresh cigarette.
