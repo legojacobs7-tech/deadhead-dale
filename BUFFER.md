@@ -113,3 +113,11 @@ Stats run 2026-12-16: Rental Counter YT confirmed FAILED, Hibachi YT still not p
 - Failed: Hibachi (due 12-12 18:00; White Elephant 12-11 18:02:06 + Bingo still in the window) and Rental Counter (due 12-15 10:00; Christmas Card 12-14 10:05:40 + The Ladder still in the window).
 - Tight but went out: White Elephant and The Ladder, each sent 1-2 min after an older post left the window. Make a Copy (12-15 18:05:09) had room.
 **Eight Seconds YT (12-16 18:05:00) could go either way**: Make a Copy went out 12-15 18:05:09 and Level Four goes out at 10:00 today. 18:15 CT or later should clear it; the stats run did not move it (it doesn't change the schedule), Bill was told. Keep 10+ min of margin whenever a YouTube post would be the third in 24 h.
+
+## Scheduled 2026-12-17 (production run)
+**Failed since the last run:** Level Four (ep 45, 12-16 10:00 CT) and Eight Seconds (ep 46, 12-16 18:05 CT) on YouTube, both "daily posting limit for this channel has been reached". TikTok copies not affected. Not re-posted.
+Make a Copy (sent 12-15 18:05:09) was the only YouTube post in the 24 h before each of them, so the cap now looks like **1 YouTube post per rolling 24 h** (not 2). Keep each day's YouTube copy 24 h + a few minutes after the last one: No Receipt 12-17 10:05, Trivia Night 12-18 10:10, Pre-Trip 12-19 10:15, next 12-20 10:20. But No Receipt (12-17 10:05) is fine only because nothing went out on 12-16.
+
+| Ep | Title | Buffer video asset id | Status |
+|----|-------|-----------------------|--------|
+| 52 | Ice Fishing | 6b23b01a92c8cc357523d15a | scheduled on Buffer 12-19 18:00 CT TikTok only; **YouTube copy NOT scheduled** (daily limit, Pre-Trip has 12-19); Instagram not linked |

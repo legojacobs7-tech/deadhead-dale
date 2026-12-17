@@ -1140,7 +1140,7 @@ Dale climbs in, turns the key, the dash lights up CHECK ENGINE, and the whole di
 So he sighs, pours a fresh coffee, grabs the flashlight and climbs back down out of the cab.
 
 ## 2026-12-11-E — Ice Fishing
-status: approved (random pick, Bill didn't choose)
+status: scheduled 2026-12-19 18:00 CT (episode 52) (random pick, Bill didn't choose) — Buffer, TikTok only (YouTube: 1 post/day limit, Pre-Trip has 12-19)
 caption share line: Tag the friend who brings a whole recliner to go fishing.
 script:
 Dale and Gary are out in an ice-fishing shack on Mille Lacs, Minnesota, nine below, staring at a hole like a couple of dumbasses.
