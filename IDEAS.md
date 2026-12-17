@@ -3202,7 +3202,7 @@ _Share line: Tag the friend who looks for their sunglasses while wearing them._
 Dale can't find his reading glasses, and he's been looking for forty goddamn minutes.
 He just wants to read the back of the cereal box, and the cereal box is tapping its foot like an impatient bitch.
 The glasses are on his head. Everybody can see they're on his head.
-The couch cushion says, they're on your head, and Dale says, mind your own business, you lumpy son of a gun.
+The couch cushion says, they're on your head, and Dale says, mind your own goddamn business, you lumpy asshole.
 The leftover meatloaf in the fridge says, Dale, buddy, look up, and Dale slams the door on that smug-ass meatloaf.
 The bathroom mirror shows him the glasses, right there, and does a whole thing with its eyebrows, and Dale says, quit making that face, you shiny prick.
 A goose walks in through the cat door with a clipboard. It's from the city. It's here to tell him they're on his head. Dale throws a slipper at the goddamn thing.
