@@ -3236,3 +3236,104 @@ Gary's the best man. The cake sits in the back row with its arms crossed and won
 The first dance is slow, and the fountain gets chocolate all over his good shirt, and it's the happiest Dale's been in his whole damn life.
 Then the DJ says, all the single ladies, get your asses out here, and somebody hands Dale the lilies.
 So Dale's the bride now. He turns his back on the whole room, cocks his arm, and the bouquet lights a fresh cigarette.
+
+## Batch 2026-12-18
+
+Shaped by LEARNINGS.md: shares keep coming from outings the viewer has done themselves (Level Four 10 TikTok shares, Rocky Road 5 in 14 h, Register Four, The Buffet), and one setting holds best (lessons 1, 4, 7, 12). So all five are outings this time, no at-home one: A a meal out (experiment 6, the food outing), B a truck stop (experiment 7, the trucker outing), C an errand, D a shift at a normal job (Register Four's lane), E a night out. Each stays in one spot, shows the absurd image by line 2–3, swerves ~40–50% in and comes back. Length: 17 lines each, aiming under ~95 s. Freshness (Bill, 11-30): new shapes (A: the leftovers he abandoned come for him; B: a stubborn eating standoff; C: noise that keeps getting louder in a quiet room plus a better copy of Dale; D: a parade of weirder and weirder customers and a door with a dream; E: a bad painting he climbs into and fixes from the inside). Gary only in A, no geese, no horse, no cops/courts/lawyers/unions/rent, no "since 19xx"; one callback (the One Screw screw, D). New towns (Valdosta, Lordsburg, Bemidji, Kokomo, Bangor); varied insults. Endings lead into line 1, never repeat it. Italic line = suggested caption share line (not voiced).
+
+### 2026-12-18-A — The Doggy Bag (food outing, steakhouse, Gary)
+_Share line: Tag the friend who asks for a to-go box for one bite._
+Dale's finishing dinner at a steakhouse in Valdosta, Georgia, and there's one bite of steak left, so he asks for a damn box.
+The waiter brings the box, and the bite of steak looks up and says, buddy, I am not getting in that fucking box.
+It's one inch of ribeye in a tiny leather jacket, and it's got a girlfriend, a baked potato two tables over, giving Dale a look like, try it, asshole.
+Gary says, just leave it, it's one bite, and Dale says, it's twelve dollars of bite, Gary, shut your cheap-ass mouth.
+Dale reaches with his fork, and the piano player stops dead, like it's a goddamn Western.
+The steak bolts across the tablecloth, dives into the bread basket, and hides under a roll, the slippery little shit.
+Dale chases it through the kitchen, out the back door, and into the dumpster, and in there is every leftover he ever took home and never ate.
+Half a burrito. Four cold fries. A whole birthday cake he left in a cab. And they're all pissed at him for shit he did years ago.
+The burrito says, you said tomorrow, Dale. You put me behind the mustard for three weeks. You know what that does to a burrito, you heartless bastard?
+Dale can't even look at the burrito. He feels like a real piece of shit.
+So he eats them. All of them. Right there in the dumpster, like a sad raccoon in a plaid shirt.
+The bite of steak watches from the lid with the potato and says, damn, man. That was beautiful.
+Dale walks back in covered in frosting, and Gary says, where the hell were you? The check came an hour ago.
+Gary paid with Dale's card. Gary ordered three desserts on it. Gary is a freeloading weasel.
+Dale's so full he can barely breathe, and he swears to God he's never leaving food on a plate again.
+So he loosens his belt, orders the biggest ribeye in Valdosta, and eats every goddamn bite but one.
+
+### 2026-12-18-B — Pump Nine (trucking, a rig left parked at the fuel pump)
+_Share line: Send this to the trucker who parks at the pump and goes inside to eat._
+Dale's waiting to fuel at a truck stop in Lordsburg, New Mexico, because some jackass left his rig at pump nine and went inside to eat.
+It's been forty minutes. The empty truck at the pump is asleep, snoring through its grille, farting diesel every time it rolls over.
+Behind Dale, the line goes back to the interstate, and every truck in it is honking at him like it's his goddamn fault.
+So Dale goes inside, and the only guy in the restaurant is a snapping turtle in a trucker hat, eating a chicken-fried steak the size of a fucking manhole cover.
+Dale says, that your truck on nine? The turtle chews for four minutes and says, it's a free country, numbnuts.
+Dale says, there's sixty trucks behind me. The turtle says, then they better get comfortable, and orders pie, the slow-chewing bastard.
+So Dale sits down across from him and orders the exact same steak, just to see who quits first.
+Three hours later, they're both still eating, and the whole truck stop is watching, and the waitress is selling programs, the hustling little shit.
+The turtle's on his fourth pie. Dale's belt buckle pops off and ricochets around the room like a goddamn pinball.
+Then the turtle pulls his head into his shell. Dale waits. Ten minutes. Twenty. He's not coming out, the sneaky asshole.
+Dale knocks on the shell. A tiny voice says, nobody's home, and a forty-dollar check slides out.
+Dale pays it. Of course Dale pays it. He's been a sucker his whole damn life.
+He waddles back out, and the line is now sixty empty trucks, because every driver came inside to watch, and they're all eating pie, the hungry jackasses.
+The snoring rig on nine wakes up, stretches, and drives off by itself, and nobody even pays for its fuel.
+Pump nine is wide open. Dale's the only driver outside. He's never been so goddamn happy.
+He pulls up, sets the brake, smells the chicken-fried steak through the door, and thinks, well, hell. I could eat.
+
+### 2026-12-18-C — Ten Cents a Page (errand, printing one page at the library)
+_Share line: Send this to the friend who still doesn't own a printer._
+Dale's at the public library in Bemidji, Minnesota, because he needs to print one goddamn page.
+The librarian is a heron in a turtleneck, and she shushes him before he even opens his damn mouth.
+The printer in the corner is the size of a pickup, and it growls when he walks up, the cranky piece of shit.
+He puts in a dime. The printer eats the dime, burps, and prints a picture of Dale's ass. Not his form. His actual ass.
+Shhh, says the heron.
+Second dime. It prints his whole search history, and it's mostly videos of guys pressure-washing driveways, and the entire library sees that shit.
+Shhh.
+Third dime. It jams and makes a noise like a dying cow, and the heron shushes so hard her glasses fly into the biographies.
+Dale gives it one little kick, and now it prints everything anybody ever sent it, nine hundred pages a minute, and it's snowing paper in the goddamn library.
+Grocery lists. A breakup letter. A lasagna recipe from a lady named Barb. The kids' section is buried, and the heron is up to her beak in it, still going shhh, the stubborn old hardass.
+Then the 3-D printer in the back wakes up and prints a second Dale.
+The second Dale is quiet. He's polite. He has a library card. He has a nicer mustache. The heron loves him, and Dale hates his plastic guts.
+The second Dale walks up to the big printer, pats it once, and it prints Dale's form, perfect, still warm, like a goddamn angel did it.
+It's the wrong form.
+And the heron says that'll be ten cents, and Dale doesn't have one more fucking dime.
+So he drives all the way home to Bemidji, finds the right form, and grabs his keys and a big jar of dimes.
+
+### 2026-12-18-D — The Greeter (a shift as a big-box store greeter, screw callback)
+_Share line: Tag the friend who'd be the worst store greeter in America._
+Dale's working a shift as the greeter at a big-box store in Kokomo, Indiana, and his only job is to say welcome. That's it. One goddamn word.
+First guy through the door is a normal guy. Dale says welcome. Easy as shit.
+Second customer is a refrigerator, walking in on its own, with a coupon for itself, and it says, don't talk to me, I'm shopping, dumbass.
+Then a family of bears in matching sweatpants, looking for patio furniture, and the dad bear growls at Dale like he's a nosy little prick.
+Then a guy returning one screw. It's the screw. Dale knows that screw. They've got history, and none of it's good, and they both just nod like a couple of assholes.
+The manager says, Dale, more joy, and her vest has eleven pins on it, and one of them is Dale's face with a line through it.
+So Dale says WELCOME with more joy, so hard that a lady's wig flies into the garden center and lands on a cactus, and the cactus looks fucking fantastic.
+Then the automatic door stops opening. It's done. Its name is Wendell, and he's done letting these assholes in.
+Wendell says he's opened for these people for fifteen years, and not one of them ever said thank you. Not one goddamn time.
+So Dale and Wendell take their break out by the dumpster, and Wendell tells him his dream. He wants to be a revolving door at a fancy hotel in Paris.
+Dale says, Wendell, you're beautiful, and you'll spin someday. And Wendell cries a little, which on a sliding door is just a shitload of condensation.
+They go back in, and there's a sale on TVs, and the line outside is three miles long and mean as hell.
+Wendell opens up, four thousand people rush in, and Dale says welcome to every single one of them while they stomp him flat as a goddamn doormat.
+He's lying there with a shoe print on his face, and the last guy in steps right over him and says, thank you, Wendell.
+Wendell opens and closes, opens and closes, so happy he can't stop, the big glass sap.
+The manager peels Dale off the floor, takes back his vest, and says, see you tomorrow, champ.
+So Dale goes home, irons that damn vest, and sets his alarm for six.
+
+### 2026-12-18-E — Paint Night (night out, a paint-and-sip class)
+_Share line: Tag the friend whose painting looked nothing like the example._
+Dale's at a paint-and-sip night in Bangor, Maine, and the teacher says tonight we're all painting the same goddamn lighthouse.
+Everybody gets a canvas, a brush, and a glass of wine, and Dale's wine is gone before she finishes talking.
+The sample painting up front is a lighthouse at sunset, and the lighthouse winks at him, the cocky bastard.
+Dale paints his sunset. It comes out brown. All of it. He doesn't even have brown paint. Where the hell did the brown come from?
+The lady next to him painted a perfect seagull, and it flies right off her canvas and shits on Dale's shoe.
+The teacher walks by and says, oh, that's a choice, like he just spit in her goddamn soup.
+Dale tries to fix it with a little boat. The boat sinks right there on the canvas, and tiny guys jump off yelling, Dale, you fucking idiot.
+Dale drinks four more glasses of wine, and then he's inside the painting, and it's brown in there, and it smells like a wet basement.
+The tiny sailors are on a raft, and they're still pissed at him. A brown sun hangs over them and says, I was supposed to be orange, Dale. I had dreams, you clumsy asshole.
+Dale says, look, I've got one brush and I don't know what the shit I'm doing, and the sun says, clearly.
+So Dale and the sailors build a lighthouse out of mud, and it's crooked as hell, and it's the ugliest thing anybody ever built.
+Then they turn it on, and it shines brown. Nobody's ever seen brown light. The sailors cry like little bitches.
+Dale's back in the class, and his canvas is glowing brown, and the whole room turns around to look at it.
+The sample lighthouse up front gets so jealous it falls into its own ocean, the drama-queen son of a gun.
+Everybody votes, and Dale wins, and the prize is one more glass of wine, which is the only prize that's ever made any damn sense.
+He hangs it over his couch, and the couch says, what the fuck is that.
+So next Thursday he signs up again, and he brings his own brush, and a whole gallon of brown.
