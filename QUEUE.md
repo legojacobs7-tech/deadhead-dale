@@ -1184,3 +1184,50 @@ Dale's empty plates are stacked to the ceiling, and the stack leans on purpose j
 The check comes around on the belt: three hundred and twelve dollars, plus one boot, plus one emotional starfish.
 Dale pays out of the wallet the belt gave back, which is somehow full of some other poor bastard's money.
 He's halfway out the door when the spicy tuna comes around the bend, so he turns right the hell around and sits back down in the same seat.
+
+## 2026-12-14-D — The Doorbell Camera
+status: approved (random pick, Bill didn't choose)
+caption share line: Send this to the friend who watches their doorbell camera like it's a TV show.
+script:
+Dale's in his recliner at midnight, watching the doorbell camera on his phone like it's a goddamn soap opera.
+A deer in a brown delivery uniform walks up, drops a package on the porch, and kicks it, the hoofed little prick.
+Then the deer leans in, licks the camera lens, and walks off into the dark.
+Two minutes later a goose in a ski mask waddles up, grabs the package and runs, and Dale screams at his phone, drop it, you feathered piece of shit.
+The goose stops, turns around, flips off the camera with one wing, and keeps on running.
+Next come Christmas carolers, and they're all mailboxes, and the song is just a list of Dale's overdue bills, the tin bastards.
+Then the moon rings the doorbell, says it's lost, and asks the camera if this is Delaware.
+Dale's porch light is flicking on and off at the neighbor's porch light, flirting like a couple of horny goddamn teenagers.
+That's it, Dale's going out there, and he opens the front door, and his porch is a nightclub, packed, bass thumping, velvet rope.
+The bouncer is his own doormat, the one that says WELCOME, and it looks him up and down and says, not tonight, big man.
+The deer and the goose are in the VIP section, they opened his package, it's a toaster, and they're making toast for the whole damn club.
+The porch swing is DJing, swinging back and forth over the turntables, sweating its ass off.
+Dale tries to sneak in behind the moon, and the doormat throws him off his own porch into a hedge, the scratchy bitch.
+He lies in that hedge till two AM, when the club closes and everybody stumbles home across his lawn, the drunk assholes.
+The goose leaves the empty package box on his chest, with a little note that says, thx.
+The doormat flips itself over, and on the back it says GO AWAY, which is the most honest it's been all fucking year.
+Back inside, Dale watches the replay, and on camera it's just him in a hedge, legs in the air, looking like a goddamn idiot.
+He cracks a beer, cranks the recliner all the way back, and his phone dings: motion at the front door.
+
+## 2026-12-16-E — The Old Year Won't Leave
+status: approved (random pick, Bill didn't choose)
+caption share line: Tag the friend who's always the last one to leave the party.
+script:
+It's ten seconds to midnight at a New Year's Eve party in Yakima, and Dale and Gary are counting down with a bunch of drunk-ass strangers.
+Three, two, one, and nothing fucking happens.
+Everybody looks at the couch. The old year's still sitting there, in a bathrobe, eating all the goddamn shrimp.
+He says, what? I'm comfortable.
+Out the window, the new year's waiting in the snow. He's a baby in a top hat, and he's pissed as hell.
+The clock on the wall says eleven-sixty, and it doesn't want to talk about it.
+Dale tries the polite shit. He stretches. He slaps his knees. He says, welp.
+The old year says, oh, you guys heading out?
+Gary turns on all the lights. Gary vacuums around the guy's feet. Gary does the dishes, and it's not even Gary's fucking house.
+By eleven seventy-five, the couple kissing by the fridge has gotten sick of each other and split up the damn furniture.
+So Dale sits down on the couch and says, buddy, what the hell's going on?
+The old year says, you all hate me. I was in the bathroom. I heard every goddamn word.
+Well, shit. So everybody has to go around and say one nice thing.
+A lady says, I learned to parallel park. A guy says, my rash cleared up. Gary thinks real hard and says, I found five bucks in a parking lot.
+The old year's chin starts going. He says, that was me. I put that there.
+Now the whole party's crying their asses off, and he ties his robe, takes the rest of the shrimp, and goes.
+On the porch, the baby says, how bad is it in there? The old year hands him the slippers and says, oh, kid, you're fucked.
+Midnight hits like a truck. Then the baby walks in, sits down on the couch, puts his feet up, and says, where the hell's the shrimp?
+By June he's got a mustache. By Thanksgiving he's got the robe. And Gary looks at the clock and yells, oh, shit, everybody grab a drink.

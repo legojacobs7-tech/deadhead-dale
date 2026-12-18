@@ -252,3 +252,19 @@ Before that day, whoosh (128 uses) and ding (122) were in almost every shot. See
 | shipwreck | ocean waves, screaming seagulls, creaky shipwreck | 4 s |
 | platestack | tall stack of plates wobbling, almost falling | 4 s |
 | sleevegrab | machine grabs a sleeve: fabric zips in, yelp, dragged onto a belt, plates clatter | 3 s |
+
+## Added 2026-12-18 (ep 54 The Doorbell Camera)
+| name | sound | length |
+|------|-------|--------|
+| doorbell | cheap two-tone ding-dong doorbell, close up | 2.2 s |
+| clubopen | door opens onto a packed nightclub: thumping bass, crowd cheering | 5 s used (13.7 s file) |
+| toastpop | toaster pops with a springy clunk, small crowd cheers | 3.5 s |
+| tincarol | tinny off-key Christmas carol from rattling tin mailboxes | 6 s used (13.1 s file) |
+
+## Added 2026-12-18 (ep 55 The Old Year Won't Leave)
+| name | sound | length |
+|------|-------|--------|
+| countcrickets | party crowd yells "three, two, one!" then dead silence and crickets | 3.6 s |
+| vacuum | upright vacuum switching on and running over carpet | 4.5 s used (12.1 s file) |
+| trucknewyear | semi air horn crashing into fireworks, party horns, cheering | 5 s used (6.7 s file) |
+| babygrumble | grumpy baby grumbling and huffing, no crying | 2.9 s |
