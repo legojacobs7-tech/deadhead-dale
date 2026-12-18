@@ -1209,7 +1209,7 @@ Back inside, Dale watches the replay, and on camera it's just him in a hedge, le
 He cracks a beer, cranks the recliner all the way back, and his phone dings: motion at the front door.
 
 ## 2026-12-16-E — The Old Year Won't Leave
-status: approved (random pick, Bill didn't choose)
+status: scheduled 2026-12-21 10:00 CT (episode 55) (random pick, Bill didn't choose) — Buffer, TikTok 10:00 + YouTube 12:30 only
 caption share line: Tag the friend who's always the last one to leave the party.
 script:
 It's ten seconds to midnight at a New Year's Eve party in Yakima, and Dale and Gary are counting down with a bunch of drunk-ass strangers.

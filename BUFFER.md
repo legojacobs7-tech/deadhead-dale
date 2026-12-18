@@ -136,3 +136,7 @@ Make a Copy YT is live but stuck (50 views at ~32 h), like Some Assembly Require
 | Ep | Title | Buffer video asset id | Status |
 |----|-------|-----------------------|--------|
 | 54 | The Doorbell Camera | 6b24ff84f9fb0f20176168b4 | scheduled on Buffer 12-20 18:00 CT TikTok only (post 6b24ff8c5eede3945fe7c2a0); **YouTube copy NOT scheduled** (Conveyor Belt has 12-20); Instagram not linked |
+| 55 | The Old Year Won't Leave | 6b25050ffa13c1dc45fe68ec | scheduled on Buffer 12-21 10:00 CT TikTok (post 6b250518528dc8e768447320), **12:30 CT YouTube** (post 6b250518d38ef6b539309fda, 24 h 35 min after Conveyor Belt's 11:55); Instagram not linked |
+
+Next free slot: 2026-12-21 18:00 CT (YouTube already used on 12-21 by The Old Year Won't Leave; next YouTube no earlier than 12-22 13:05 CT). Buffer queue at ~04:05 CT: TikTok 7, YouTube 4 scheduled (free plan max 10).
+YouTube backlog (never posted there): Hibachi (38), Rental Counter (43), Level Four (45), Eight Seconds (46), Rocky Road (48), You Are Here (50), Ice Fishing (52), The Doorbell Camera (54). ElevenLabs: this run used ~2.0k credits (two voices + 8 SFX).
