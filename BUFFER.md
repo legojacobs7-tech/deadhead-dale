@@ -129,3 +129,10 @@ YouTube backlog (never posted there): Hibachi (ep 38), Rental Counter (ep 43), L
 Stats run 2026-12-17: Level Four and Eight Seconds YT confirmed FAILED; Hibachi and Rental Counter YT still not posted. Agree with **1 YouTube post per rolling 24 h, counted from the actual send time**.
 **Trivia Night YT (12-18 10:10) is too tight:** No Receipt is due 12-17 10:05, but the 10:00 Shorts have gone out 3-6 min after their due time, so it can land less than 24 h before 10:10. Same 5-min margin on 12-19 (10:15) and 12-20 (10:20). Use a gap of at least 24 h 30 min from the previous actual send time (e.g. 10:40, then 11:15, 11:50), or alternate 10 AM and 6 PM with a skipped slot. The stats run did not move anything.
 Make a Copy YT is live but stuck (50 views at ~32 h), like Some Assembly Required (7): don't re-post either without Bill's OK.
+
+## Scheduled 2026-12-18 (production run)
+**YouTube times moved this run** (LEARNINGS rule: each Short >= 24 h 30 min after the previous one's actual send): No Receipt actually went out 12-17 10:11, so Trivia Night 10:10 -> **10:45** (12-18), Pre-Trip 10:15 -> **11:20** (12-19), Conveyor Belt 10:20 -> **11:55** (12-20). TikTok copies unchanged.
+
+| Ep | Title | Buffer video asset id | Status |
+|----|-------|-----------------------|--------|
+| 54 | The Doorbell Camera | 6b24ff84f9fb0f20176168b4 | scheduled on Buffer 12-20 18:00 CT TikTok only (post 6b24ff8c5eede3945fe7c2a0); **YouTube copy NOT scheduled** (Conveyor Belt has 12-20); Instagram not linked |

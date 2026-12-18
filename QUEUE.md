@@ -1186,7 +1186,7 @@ Dale pays out of the wallet the belt gave back, which is somehow full of some ot
 He's halfway out the door when the spicy tuna comes around the bend, so he turns right the hell around and sits back down in the same seat.
 
 ## 2026-12-14-D — The Doorbell Camera
-status: approved (random pick, Bill didn't choose)
+status: scheduled 2026-12-20 18:00 CT (episode 54) (random pick, Bill didn't choose) — Buffer, TikTok only (YouTube: 1 post per rolling 24 h, Conveyor Belt has 12-20)
 caption share line: Send this to the friend who watches their doorbell camera like it's a TV show.
 script:
 Dale's in his recliner at midnight, watching the doorbell camera on his phone like it's a goddamn soap opera.
