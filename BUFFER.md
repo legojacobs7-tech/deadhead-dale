@@ -140,3 +140,8 @@ Make a Copy YT is live but stuck (50 views at ~32 h), like Some Assembly Require
 
 Next free slot: 2026-12-21 18:00 CT (YouTube already used on 12-21 by The Old Year Won't Leave; next YouTube no earlier than 12-22 13:05 CT). Buffer queue at ~04:05 CT: TikTok 7, YouTube 4 scheduled (free plan max 10).
 YouTube backlog (never posted there): Hibachi (38), Rental Counter (43), Level Four (45), Eight Seconds (46), Rocky Road (48), You Are Here (50), Ice Fishing (52), The Doorbell Camera (54). ElevenLabs: this run used ~2.0k credits (two voices + 8 SFX).
+
+## Scheduled 2026-12-19 (production run)
+| Ep | Title | Buffer video asset id | Status |
+|----|-------|-----------------------|--------|
+| 56 | Runaway Ramp | 6b264bf76543c7db530f0e66 | scheduled on Buffer 12-21 18:00 CT TikTok only (post 6b264bfe4d1fecd24a9c4fd8); **YouTube copy NOT scheduled** (Old Year has 12-21 12:30); Instagram not linked |

@@ -1231,3 +1231,27 @@ Now the whole party's crying their asses off, and he ties his robe, takes the re
 On the porch, the baby says, how bad is it in there? The old year hands him the slippers and says, oh, kid, you're fucked.
 Midnight hits like a truck. Then the baby walks in, sits down on the couch, puts his feet up, and says, where the hell's the shrimp?
 By June he's got a mustache. By Thanksgiving he's got the robe. And Gary looks at the clock and yells, oh, shit, everybody grab a drink.
+
+## 2026-12-15-B — Runaway Ramp
+status: scheduled 2026-12-21 18:00 CT (episode 56) (random pick, Bill didn't choose) — Buffer, TikTok only (YouTube: 1 post per rolling 24 h, Old Year has 12-21 12:30)
+caption share line: Send this to the trucker who looks at every runaway ramp and thinks, what if.
+script:
+Dale's coming down a mountain outside Grand Junction with forty thousand pounds of canned soup and no fucking brakes.
+The sign says RUNAWAY TRUCK RAMP, and under that, in marker, it says, oh thank God, company.
+He hits the gravel at ninety, and the truck goes up, and up, and it just doesn't goddamn stop.
+A mountain goat's jogging next to his window, selling sunscreen and phone chargers. Dale buys both, because he's weak as shit.
+He passes a guy named Curtis who's been rolling up this ramp since Tuesday. Curtis waves. He's shaving.
+Dale goes through a cloud, and the cloud says, use the door, asshole.
+Then it's snow, then it's stars, then it's one vending machine, and it's out of order, which is bullshit.
+At the very top, the truck stops, real gentle, on a spot the size of a card table.
+There's a guest book. Dale writes, nice view, shit parking.
+It's quiet up there. It's the first quiet Dale's heard in years, and he fucking hates it.
+Then, back in the trailer, one can of soup rolls over. Tink.
+Dale says, don't you goddamn dare.
+And the whole truck starts rolling backwards, and so does everything else.
+The vending machine takes back a dollar he never gave it. The cloud spits him out ass first.
+Curtis is un-shaving. His beard's going back on one hair at a time, and he's mad as hell.
+The goat runs by backwards, hands Dale his money, and wipes the sunscreen right off his damn face.
+The truck shoots out the bottom, backs all the way up the highway, and parks on top of the mountain like nothing happened.
+The brakes say, sorry, we dozed off, we're good now. They're lying through their goddamn teeth.
+Dale says, good enough for me, and drops it in gear.
