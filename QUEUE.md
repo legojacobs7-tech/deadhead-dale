@@ -1255,3 +1255,26 @@ The goat runs by backwards, hands Dale his money, and wipes the sunscreen right 
 The truck shoots out the bottom, backs all the way up the highway, and parks on top of the mountain like nothing happened.
 The brakes say, sorry, we dozed off, we're good now. They're lying through their goddamn teeth.
 Dale says, good enough for me, and drops it in gear.
+
+## 2026-12-15-A — Denise
+status: scheduled 2026-12-22 10:00 CT (episode 57) (random pick, Bill didn't choose) — Buffer, TikTok 10:00 + YouTube 13:15 only
+caption share line: Tag the friend whose name has never once been right on the cup.
+script:
+Dale's at a coffee shop in Savannah, ordering one small black coffee, and they write Denise on the goddamn cup.
+He says, it's Dale. The kid says, that's what I put, Denise.
+The espresso machine screams DENISE, and eleven ostriches by the window look up and go, oh my God, bitch, you made it.
+It's Denise's birthday. They've got a cake. They've got a fucking slideshow.
+Every picture is Dale. Dale as a bridesmaid. Dale punching a dolphin. Dale's never even been to the damn beach.
+He checks his wallet. The license says Denise, five foot two, and the photo looks amazing.
+His phone rings, and a man says, where the hell are you, doctor, the patient's on his way in.
+The ostriches clear off the pastry table, and somebody hands Dale a butter knife.
+The patient is a six-foot blueberry muffin with chest pains, and he's scared shitless.
+Dale says, I don't know shit about muffins. Then his hands just start doing it, and it's beautiful.
+He pulls out one bad blueberry. It has a mustache. Nobody says a damn word.
+The muffin lives, and his wife calls Dale the best goddamn surgeon in Georgia.
+Then the door opens, and there's the real Denise: tiny, furious, holding a cup that says Dale.
+She's been Dale all morning. She says, your truck smells like feet, and your knees are absolute horseshit.
+They trade cups, real slow, like a hostage swap.
+The ostriches leave with her, and not one of those bitches says goodbye.
+Dale takes a sip. It's lavender oat milk, and it tastes like a candle's ass.
+So he gets back in line, and practices it under his breath: Dale. D, A, L, E.

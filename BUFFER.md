@@ -145,3 +145,7 @@ YouTube backlog (never posted there): Hibachi (38), Rental Counter (43), Level F
 | Ep | Title | Buffer video asset id | Status |
 |----|-------|-----------------------|--------|
 | 56 | Runaway Ramp | 6b264bf76543c7db530f0e66 | scheduled on Buffer 12-21 18:00 CT TikTok only (post 6b264bfe4d1fecd24a9c4fd8); **YouTube copy NOT scheduled** (Old Year has 12-21 12:30); Instagram not linked |
+| 57 | Denise | 6b2650d88802ed390b7e0e24 | scheduled on Buffer 12-22 10:00 CT TikTok (post 6b2650e187352906be144c73), **13:15 CT YouTube** (post 6b2650e226775268ff403682, 24 h 45 min after Old Year's 12:30); Instagram not linked |
+
+Next free slot: 2026-12-22 18:00 CT (YouTube already used on 12-22 by Denise; next YouTube no earlier than 12-23 13:50 CT). Buffer queue at ~03:40 CT: TikTok 8, YouTube 4 scheduled (free plan max 10).
+YouTube backlog (never posted there): Hibachi (38), Rental Counter (43), Level Four (45), Eight Seconds (46), Rocky Road (48), You Are Here (50), Ice Fishing (52), The Doorbell Camera (54), Runaway Ramp (56). ElevenLabs: this run used ~1.75k credits (two voices + 10 SFX); ~14.9k left until the reset around 12-23.
