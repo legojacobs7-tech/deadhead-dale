@@ -3337,3 +3337,103 @@ The sample lighthouse up front gets so jealous it falls into its own ocean, the 
 Everybody votes, and Dale wins, and the prize is one more glass of wine, which is the only prize that's ever made any damn sense.
 He hangs it over his couch, and the couch says, what the fuck is that.
 So next Thursday he signs up again, and he brings his own brush, and a whole gallon of brown.
+
+## Batch 2026-12-19
+
+Shaped by LEARNINGS.md: shares keep coming from outings the viewer has done themselves, held in one setting (lessons 1, 4), and Trivia Night (746 TikTok views in ~17 h) is the current top of the floor — so all five are outings again: A a meal out (experiment 6, the one food outing), B Dale on the job at a shipper's dock (experiment 7, the trucker outing), C a motel hallway at 2 AM, D the Trivia Night shape (dive-bar darts vs a smug champion team, rounds, underdog win; lesson 7), E an errand at a fair's lost-and-found window. Line 1 names the place in plain words, the first absurd image lands by line 2–3, the swerve comes ~40–45% in and returns. 16–17 lines each, aiming under ~95 s. Freshness (Bill, 11-30): Gary only in D, one goose cameo (E), no horse, no cops/courts/lawyers/unions/rent, no "since 19xx"; new shapes (A: dragged along by the thing he's waiting on; B: Dale becomes the load; C: a hidden kingdom he has to bargain with; D: competition with a cheating ally; E: a maze of everything he ever lost); new towns (Ocala, Beaumont, Flagstaff, Scranton, Bakersfield); varied insults. Endings lead into line 1, never repeat it. Italic line = suggested caption share line (not voiced).
+
+### 2026-12-19-A — The Food Truck (food outing, lunch line)
+_Share line: Tag the friend who'll wait forty minutes in line for one taco._
+Dale's in line at a food truck in Ocala, Florida, for one goddamn taco.
+The truck is called Lil' Ricky's, and it's alive, and it keeps revving its engine at Dale's semi across the lot like a horny little shit.
+The cook in the window is a pelican, and he takes every order in his beak and swallows it, the greedy bastard.
+The menu has one item. It says TACO, and under that, in tiny letters, PROBABLY. Real fucking confidence.
+Dale finally gets to the window, and the pelican says, we're out, pal, and slams the window shut on his mustache.
+Then Lil' Ricky honks twice and peels out of the lot with Dale still stuck in the window by his goddamn face.
+Now Dale's flapping off the side of a food truck on the interstate at seventy miles an hour, yelling every swear word he knows, and a couple brand-new ones.
+They pass Dale's own semi going the other way, and nobody's driving it, and it's chasing Lil' Ricky like a lovesick dumbass.
+Inside, the pelican flips the sign from PROBABLY to DEFINITELY and starts cooking, and it smells incredible, which pisses Dale off even more.
+At a red light in Gainesville, the window cracks open, and the pelican hands Dale a taco. Just hands it to him. While he's still stuck by the mustache.
+It's the best taco Dale has ever eaten, and he cries, a big hairy man, crying on the side of a food truck at a red light like a goddamn baby.
+The pelican says, that'll be fourteen dollars. Fourteen dollars for one taco, you feathery crook.
+Dale pays. Lil' Ricky turns around, drives back to Ocala, and parks in the exact same spot like nothing happened, the lying piece of shit.
+Dale's semi pulls in next to him, and the two trucks just idle there, not making eye contact, like a couple of exes at a damn funeral.
+The window lets go of his mustache, and Dale stands up, and he's starving again, because it was one fucking taco.
+So he walks to the back of the line.
+
+### 2026-12-19-B — Detention (trucking, waiting at the shipper to get loaded)
+_Share line: Send this to the trucker who's been waiting at the shipper all damn day._
+Dale's backed into door twelve at a shipper in Beaumont, Texas, and he's been waiting to get loaded since six in the goddamn morning.
+It's four in the afternoon, and the only forklift in the building is parked in the doorway reading a newspaper, upside down, like a big orange dumbass.
+Dale knocks on the shipping window, and a little sign slides out that says LOADING SOON, then slides back in, the lying little bitch.
+He knocks again. SOONER THAN YOU THINK. Again. WHO ASKED YOU. Again. GO SIT IN YOUR TRUCK, FATSO.
+So Dale sits in his truck and waits so long his mustache grows down into the cupholder.
+Two spiders build a web across his windshield, fall in love and get married on it, and Dale's not even invited, the rude-ass spiders.
+Then he dozes off and wakes up shrink-wrapped to a pallet inside the warehouse, because somebody finally loaded something, and it's him.
+He's stacked between forty pallets of canned beans, and they're all whispering about his belly, the gossipy little bastards.
+One pallet says it got left behind at a dock in Tulsa once and never got over that shit. Nobody asked, Kevin.
+The forklift folds up its newspaper, lifts Dale up and spins him around the warehouse like a ballerina, because it's bored as hell.
+It drops him on the floor scale. He weighs more than the beans. The beans laugh their goddamn heads off.
+Then the forklift loads Dale into his own trailer and slams the doors, and the paperwork says forty-two thousand pounds of Dale, which is rude as shit.
+The clerk, a tiny tortoise in a hairnet, slides the bills under the door and says, you're all set, hon. Drive safe.
+Dale bangs on the trailer doors and yells, I'm the goddamn driver! And the tortoise says, well, why didn't you say so, sweetie.
+She lets him out at midnight, checks her clipboard, and says, oh, your load's not ready. Pull around and back into door twelve.
+So Dale pulls around, lines it up, and backs that big bitch in.
+
+### 2026-12-19-C — The Ice Machine (a motel hallway at 2 AM)
+_Share line: Tag the friend who walks to the ice machine in their socks._
+Dale's at a motel in Flagstaff, Arizona, at two in the morning, shuffling down the hall in his socks for one damn bucket of ice.
+The ice machine at the end of the hall is humming so goddamn loud it sounds like a lawnmower having a nightmare.
+He pushes the button, and it spits out one single ice cube, and the cube looks up and says, what?
+Dale says, I need a whole bucket. And the cube says, oh, you need. Everybody needs, you thirsty bastard.
+He pushes again, and out come a set of car keys, a wedding ring, and somebody's goddamn dentures, but no ice.
+The door to room 114 flies open, and a moose in a bathrobe yells, some of us are trying to sleep, asshole.
+So Dale sticks his whole arm in to dig for ice, and the machine sucks him in, socks first.
+Inside, it's a frozen kingdom with an ice castle, and a little ice-cube king on a throne, and he's pissed the hell off.
+The king says every night fat men in socks show up with their little plastic buckets and drag his people off to cool their shitty motel sodas.
+Dale says, I was just gonna put it in a cup of tap water. The whole kingdom gasps, because somehow that's worse.
+The royal guards are ice cubes with toothpick spears, and they jab Dale in the belly like a bunch of frosty little pricks.
+So Dale offers a trade: his socks. The king has never felt warmth in his life. He puts them on and sobs like a goddamn baby.
+A hundred cubes volunteer to go with Dale, and they climb into his bucket singing a song about him, and the song is mostly about his ass.
+The machine spits him back into the hallway, barefoot, with frost in his mustache, and the moose is standing there in line with an empty bucket, the impatient jackass.
+Dale gets back to his room, and the bucket's empty, because the cubes all hopped out in the hallway and caught a ride to Vegas.
+So he puts on his other socks, grabs the bucket, and heads back down the hall.
+
+### 2026-12-19-D — Double Out (night out, dive-bar darts, Gary)
+_Share line: Tag the friend who thinks they're a darts pro after two beers._
+Dale and Gary are at a dive bar in Scranton, Pennsylvania, for darts night, because Gary signed them up without asking, the pushy bastard.
+The champs are two flamingos in matching bowling shirts, standing on one leg each, sipping wine coolers like they own the goddamn place.
+Their team name is Pink Death. Gary named Dale's team The Mustache and the Mistake, and he won't say which one is which, the little shit.
+Round one: the flamingos throw three bullseyes without even looking. Dale's dart sticks in the jukebox, and it starts playing a sad country song about Dale, by name.
+Round two: Gary throws a dart into the ceiling, and a raccoon falls out holding a beer and says, I live up there, dipshit.
+The flamingos laugh the way only flamingos laugh, like a car alarm full of spit.
+Round three: the dartboard starts dodging. Dale throws, the board ducks. Dale throws, the board ducks, the round little coward.
+Then it pops off the wall, rolls out the back door, and Dale chases it a mile through Scranton in the snow like a goddamn idiot.
+He finds it hiding in a pizza place, in the stack of pizzas, pretending to be a pepperoni, the sneaky bastard.
+Dale orders a large, carries it back to the bar, and slaps the board back on the wall, still covered in cheese.
+Final round. Dale needs a double sixteen to win. The whole bar goes dead quiet. Even the raccoon puts his beer down.
+Gary says, Dale, I believe in you. First nice thing Gary's said in eleven years, and it scares the shit out of Dale.
+Dale throws. He misses the board completely and hits the light switch, and the whole bar goes black.
+In the dark, one flamingo falls off its one leg, takes down the other one, and they both go over like a couple of drunk-ass lawn ornaments.
+Lights come on, and Dale's dart is right in the double sixteen, and the raccoon is standing on the board holding it there, winking, the crooked little hero.
+The trophy is a slightly bigger dart. Pink Death hops out the door on one leg each, hopping mad.
+Gary hangs the trophy over the urinal, then grabs a pen and goes straight for next week's sign-up sheet.
+
+### 2026-12-19-E — Lost and Found (errand, the county fair's lost-and-found window, goose cameo)
+_Share line: Send this to the friend who loses their phone every single week._
+Dale's at the lost-and-found window at the county fair in Bakersfield, California, because he lost his goddamn phone on the teacup ride.
+The window is run by a crow in a visor, and crows steal shit, so this is a terrible system from the start.
+Dale says, black phone, cracked screen. The crow drags out a bin of four hundred black phones with cracked screens, and every damn one of them is ringing.
+Dale checks one. It's his mom calling. He checks another. His mom. They're all getting calls from his mom, the persistent woman.
+Behind the crow, the shelves go back forever: umbrellas, retainers, a lost weekend in Reno, somebody's whole marriage in a shoebox, for fuck's sake.
+The crow says go look yourself, and in about four steps Dale is lost in the lost and found, which is the dumbest fucking way to get lost.
+Way in the back, there's a whole lost county fair, Ferris wheel and corn dogs and everything, and the ticket booth is run by a goose who honks at him like he owes it money.
+Dale finds his old hairline in a jar, with a label. It waves at him. He doesn't wave back, the quitter.
+He finds the sock from his high-school gym locker, and it remembers him, and it is not happy to see his ass.
+Then he finds the fun Dale, the one he lost on his fortieth birthday, doing a keg stand, and that asshole doesn't want to come home either.
+Fun Dale says, man, you got boring. Dale says, I have a mortgage, you dumbass. Fun Dale throws up on a goat.
+Finally, at the very bottom, under a pile of left-handed gloves, there's his phone, with four hundred missed calls from his mom.
+He calls her back. She says she's at the lost-and-found window at the fair. She lost her goddamn phone on the teacup ride.
+Dale climbs out, and the crow charges him five bucks for storage, the greedy feathered crook.
+So he celebrates with one more spin on the teacups, and it whips him around so fast his phone flies out of his pocket and over the fence into the goat pen.
+He watches it go, sighs like a man who's done this before, and walks right back to that little window.
