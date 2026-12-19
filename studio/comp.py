@@ -44,7 +44,9 @@ LONG = {"countcrickets": 3.7, "vacuum": 4.5, "trucknewyear": 5.0, "babygrumble":
         "vendlaugh": 4.4, "mapfall": 3.0, "maniactruck": 4.2, "eggsplat": 3.5,
         "hornsigh": 2.7, "tinydiner": 5.5, "tinylaugh": 4.4, "wiperwaltz": 6.0,
         "whalebeat": 6.0, "buickhonk": 4.0, "shacksink": 4.0, "auger": 3.0, "underwater": 4.0,
-        "beltclink": 4.0, "shipwreck": 4.0, "platestack": 4.0, "sleevegrab": 3.0}
+        "beltclink": 4.0, "shipwreck": 4.0, "platestack": 4.0, "sleevegrab": 3.0,
+        "brakefail": 4.5, "gravelramp": 4.5, "goatbleat": 3.0, "canroll": 4.5, "rewind": 2.9,
+        "steamscream": 3.5, "ostrichparty": 4.5, "heartmonitor": 6.0, "slurpgag": 3.8}
 def lib(name, maxdur=2.2):
     maxdur = LONG.get(name, maxdur)
     if name not in _lib:
@@ -56,7 +58,7 @@ def lib(name, maxdur=2.2):
             a = a[:L].copy(); fade = int(0.3 * SR); a[-fade:] *= np.linspace(1, 0, fade)
         _lib[name] = a
     return _lib[name]
-LIBNAMES = ["countcrickets", "vacuum", "trucknewyear", "babygrumble", "doorbell", "clubopen", "toastpop", "tincarol", "honk", "flock", "crash", "cha", "ding", "buzz", "whoosh", "chomp", "ring", "burp", "horn", "siren", "party", "grind", "picfall", "sob", "sneeze", "beep",
+LIBNAMES = ["steamscream", "ostrichparty", "heartmonitor", "projector", "slurpgag", "brakefail", "gravelramp", "goatbleat", "canroll", "rewind", "countcrickets", "vacuum", "trucknewyear", "babygrumble", "doorbell", "clubopen", "toastpop", "tincarol", "honk", "flock", "crash", "cha", "ding", "buzz", "whoosh", "chomp", "ring", "burp", "horn", "siren", "party", "grind", "picfall", "sob", "sneeze", "beep",
             "rimshot", "boing", "slide", "scratch", "applause", "slowclap", "gasp", "laugh", "splat", "punch", "glass", "thud", "knock", "slam", "steps", "baa", "moo", "alarm", "snore", "skates", "icecrack", "catapult", "kazoo", "gurgle", "shaker", "camera", "tada", "trombone", "bark", "squeak", "puck", "kiss", "splinter", "organ", "exitdoor", "fencepull", "nutshot", "dieselsnore", "gavel", "hooves",
             "cartroll", "bottlerain", "dresserdrag", "blanketrip", "mintcrunch", "staple", "whispers", "roller", "gallery",
             "singingfish", "breathing", "tackle", "snowsteps", "cheeseboom",

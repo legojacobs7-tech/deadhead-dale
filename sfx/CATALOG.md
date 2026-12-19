@@ -268,3 +268,21 @@ Before that day, whoosh (128 uses) and ding (122) were in almost every shot. See
 | vacuum | upright vacuum switching on and running over carpet | 4.5 s used (12.1 s file) |
 | trucknewyear | semi air horn crashing into fireworks, party horns, cheering | 5 s used (6.7 s file) |
 | babygrumble | grumpy baby grumbling and huffing, no crying | 2.9 s |
+
+## Added 2026-12-19 (ep 56 Runaway Ramp)
+| name | sound | length |
+|------|-------|--------|
+| brakefail | semi air brakes failing downhill: pedal clacking, air hiss, engine racing | 4.5 s used (12 s file) |
+| gravelramp | semi plowing into a deep gravel runaway ramp, gravel spraying, engine roaring | 4.5 s used (10.5 s file) |
+| goatbleat | one mountain goat bleating twice, light wind | 3 s used (4.6 s file) |
+| canroll | one soup can rolling across an empty metal trailer floor, small tink at the wall | 4.5 s used (6.5 s file) |
+| rewind | cartoon tape-rewind whir, warbly, sharp stop | 2.9 s |
+
+## Added 2026-12-19 (ep 57 Denise)
+| name | sound | length |
+|------|-------|--------|
+| steamscream | espresso machine steam wand screeching and hissing, busy coffee shop | 3.5 s used (7.4 s file) |
+| ostrichparty | a flock of ostriches booming and squawking like a party crowd cheering | 4.5 s used (10.8 s file) |
+| heartmonitor | hospital heart monitor beeping, speeding up, flatline, beeping again | 6 s used (14.5 s file) |
+| projector | old slide projector click to the next slide | 0.6 s |
+| slurpgag | long loud slurp of hot coffee, then gagging and coughing | 3.8 s |
