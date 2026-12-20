@@ -3437,3 +3437,105 @@ He calls her back. She says she's at the lost-and-found window at the fair. She 
 Dale climbs out, and the crow charges him five bucks for storage, the greedy feathered crook.
 So he celebrates with one more spin on the teacups, and it whips him around so fast his phone flies out of his pocket and over the fence into the goat pen.
 He watches it go, sighs like a man who's done this before, and walks right back to that little window.
+
+## Batch 2026-12-20
+
+Shaped by LEARNINGS.md: Ice Fishing became the biggest TikTok ever (1,234 views, 33 shares in ~8 h) by aiming at a crowd with its own culture, and the trucker outings keep getting shared (Pre-Trip 8, Rocky Road 6) — so B is Dale on the job in a drop yard (#truckerlife) and C is deer camp, a hobby crowd in season (experiment 8), each with a share line that names the crowd. A is the Trivia Night shape (one public place, a smug champion, judged rounds, underdog win; lesson 7) and the batch's one food outing (experiment 6). D is a shift at a normal job, E a seasonal errand (lesson 1). Line 1 names the place in plain words, the absurd image lands by line 2–3, the swerve comes ~40–50% in and returns. 16–17 short lines each, aiming under ~95 s. Freshness (Bill, 11-30): Gary only in C, one goose cameo (E), no horse, no cops/courts/lawyers/unions/rent, no "since 19xx"; new shapes (A: judged rounds; B: a chase after a trailer that doesn't want to go; C: a tall tale whose subject shows up to correct it; D: parking a car farther and farther away against a clock; E: boxes inside boxes, then bubble-wrap weather); new towns (Roanoke, Laredo, Hayward, Little Rock, Fargo); varied insults. Endings lead into line 1, never repeat it. Italic line = suggested caption share line (not voiced).
+
+### 2026-12-20-A — Chili Cook-Off (food outing, fire-hall cook-off, smug champion)
+_Share line: Tag the friend who swears their chili is the best in the county._
+Dale's at the fire hall in Roanoke, Virginia, for the chili cook-off, with one crockpot and a whole lot of goddamn confidence.
+The champ is a rattlesnake in a chef's hat, nine years running, and his chili is so hot the crockpot is screaming.
+He's got a banner, a trophy case and a fan club of moths, the smug scaly bastard.
+Dale's chili is mostly ketchup, and it knows it. It keeps whispering, Dale, I'm not ready, you dumbass.
+Round one. The head judge is a fire hydrant. He tastes the snake's chili and sprays water out of every hole he's got.
+He tastes Dale's and says, this is spaghetti sauce, you lying sack of shit.
+Round two is the spice round. The snake drops in one pepper, and the fire alarm goes off for real.
+The whole fire department suits up, hoses down the snake's pot, then sits down and eats it anyway, the hungry idiots.
+Dale panics and dumps in every spice on the table, and his crockpot blasts straight up through the roof like a goddamn rocket.
+It lands in a cow pasture two counties over, and forty cows take one sip and start line dancing, which cows should not fucking do.
+One cow carries the pot all the way back on her head and sets it on the judges' table, because she's a real one.
+Final round. The hydrant tastes Dale's chili. The hydrant goes quiet. The hydrant starts to cry.
+He says it tastes like his mother's kitchen. Dale says, hydrants don't have mothers. The hydrant says, shut the hell up and let me have this.
+Dale wins, and the snake throws his chef's hat on the floor and slithers out the back like a sore-loser little prick.
+The trophy is a golden ladle, and Dale's chili climbs out of the pot and holds it over its head like it did all the fucking work.
+That night, Dale eats three bowls of victory, and his stomach sounds like a fire truck backing up.
+Next fall, he dusts off the crockpot, buys one bottle of ketchup, and signs up to defend his title.
+
+### 2026-12-20-B — Drop and Hook (trucking, hunting for a trailer in a drop yard)
+_Share line: Send this to the trucker who's spent an hour hunting for his trailer in the drop yard._
+Dale pulls into a drop yard outside Laredo, Texas, to hook trailer 5317, and there are four thousand trailers that all look exactly the goddamn same.
+He finds 5317 in row one, backs up to it, and it rolls away on its own, like a shy-ass dog at the pound.
+The yard jockey is a prairie dog in a hi-vis vest who pops out of a hole and says, oh, that one bites, buddy.
+Dale backs up again. 5317 scoots two rows over and hides behind a reefer, giggling, the sneaky tin bitch.
+Every trailer in the yard is talking. A tanker hasn't shut the hell up about its divorce since Dale got there.
+A dented dry van in row nine asks Dale if he's single, and it's been sitting in this yard way too damn long.
+Dale chases 5317 around the yard in his truck at four miles an hour, the slowest, saddest chase in fucking history.
+It busts out the back gate, and Dale follows it to a trailer park. An actual park. Retired fifty-three-footers in lawn chairs, grilling hot dogs.
+They've got a pool. They've got shuffleboard. One of them is wearing a goddamn visor.
+5317 says it's not going to Fresno. Fresno is where trailers go to get their hearts broken, you cold-blooded jackass.
+Dale says, it's paper towels, it's two days, you'll be home Friday, you overdramatic tin can.
+An old trailer up on cinderblocks rolls over and says, kid, go. I never went anywhere, and look at me. I'm a shed now. I hold a fucking lawnmower.
+5317 thinks about it for one second, then backs right up under Dale's fifth wheel. Click. Locked.
+Dale's crying. The prairie dog's crying. The shed's leaking, but that's just the shed.
+At the gate, the guard looks at the paperwork and says, your bill says 5317, genius. That's 5371.
+Dale's been chasing the wrong trailer for six hours, and 5371 knew it the whole damn time.
+So he unhooks it at the trailer park, hands it a hot dog, and drives back across town to the drop yard.
+
+### 2026-12-20-C — Deer Camp (hobby crowd in season, the tall tale, Gary)
+_Share line: Tag the guy at deer camp whose buck gets bigger every time he tells it._
+Dale's at deer camp up near Hayward, Wisconsin, and Gary's telling the one about the buck that got away. Again.
+The cabin smells like wet wool and Gary's goddamn feet, and every night the buck gets bigger.
+Monday it's an eight-pointer. Tuesday, sixteen points. Wednesday it's got a mustache and a bass boat, you lying bastard.
+Thursday there's a knock at the door, and it's the buck. Regular-sized. And pissed.
+He's wearing a blaze-orange vest so nobody can shoot him, the smart little shit.
+He says, I'm a six-pointer, Gary. I've never owned a boat. Quit dragging my name through the goddamn mud.
+Gary says he saw that boat Wednesday. The buck says Wednesday he was at his sister's in Eau Claire, dumbass.
+So Gary tells it again anyway, and this time the buck in the story steps right out of it: forty points, the size of a grain elevator, standing in the yard.
+The real buck looks out the window and says, oh, for fuck's sake, Gary.
+The giant buck eats the outhouse. Then the truck. Then the cooler with all the beer, and now it's fucking personal.
+Dale grabs the only weapon in camp, a greasy deck of euchre cards, and challenges the giant buck to a game.
+The giant buck doesn't know euchre. Dale takes him for everything, antlers included, the big dumb tourist.
+With every hand he loses, the giant buck shrinks, until he's a little two-pointer crying into his hooves.
+The real buck makes Gary sign a paper: six points, no boat, and he only walked off because Gary was eating a sandwich too loud.
+Gary signs it, and the real buck takes the last beer and leaves, classy as hell.
+For one whole night, Gary sits by the stove and doesn't say a goddamn word.
+Next morning, a new guy shows up at camp, and Gary leans over and says, kid, you ever hear about the one that got away?
+
+### 2026-12-20-D — The Valet (a shift as a valet, against the clock)
+_Share line: Tag the friend who'd park your car three towns away._
+Dale's working a shift as a valet at a fancy steakhouse in Little Rock, Arkansas, in a tiny red vest that's choking the shit out of him.
+The lot is full. Every spot. A Buick is lying across four of them on its back, like a goddamn cat in the sun.
+First customer is a lady in a mink stole, and the mink is alive, and he says, scratch the car and I'll eat your eyebrows, fatso.
+She hands Dale her keys and says, dinner's forty minutes, sweetie.
+No spots. So he tries the Walgreens next door, and the Walgreens says, absolutely not, you clown.
+He tries a church, a bowling alley and some guy's driveway, and the guy comes out in his underwear with a leaf blower like a fucking maniac.
+Twenty minutes left. Dale's doing ninety on the interstate in a stranger's car, and the radio keeps singing, she's gonna find out, Dale, the snitching little shit.
+He parks it on a barge on the Mississippi, and the barge says, this ain't a parking lot, you plaid dipshit, and floats off toward New Orleans.
+Dale swims after it. A catfish the size of a canoe paddles up next to him and says, valet? I can tell by the vest.
+The catfish used to be a valet. Lost a Lexus in this river and never went back, because his manager's a real piece of shit.
+Dale gets the car back to the steakhouse with nine seconds left, soaking wet, with the catfish riding shotgun, and it won't get out.
+The lady comes out, gets in, and doesn't notice one goddamn thing. Not the river water. Not the fish.
+She tips him one dollar. The mink snatches it and stuffs it in his cheek, the greedy little weasel.
+Then the catfish climbs up onto her shoulders in the mink's spot, and they drive off together, and honestly, she looks fucking incredible.
+The mink's left on the curb with Dale's dollar, and he asks Dale if they're hiring.
+The manager walks out, looks at Dale dripping on the curb with a mink, and says, great work, buddy, you're on valet again tomorrow. Wear the vest.
+
+### 2026-12-20-E — Break It Down (errand, the recycling center the day after Christmas, goose cameo)
+_Share line: Send this to the friend who still has every Christmas box stacked in the garage._
+It's the day after Christmas, and Dale's at the recycling center in Fargo, North Dakota, with a pickup full of goddamn boxes.
+The cardboard dumpster is already full, and a goose in snow boots is standing on top of it, stomping boxes flat like he's making wine.
+The sign says BREAK DOWN ALL BOXES, and every time Dale looks at it, the goose honks, the feathered little hall monitor.
+First box is the TV box. Dale stomps on it. It stands right back up and says, I have structural integrity, asshole.
+He opens it to fold it, and there's another box inside. Smaller. With a tiny mustache. Already pissed off.
+Inside that one is another box, and that one says, Dale, please, I've got a family. They're shoeboxes, for God's sake.
+Box, box, box, for two goddamn hours, until it's dark out and Dale is up to his armpits in cardboard.
+In the very last box, the size of a sugar cube, there's one little sheet of bubble wrap, and Dale pops one bubble out of habit.
+Thunder cracks over Fargo. He pops another. Hail the size of golf balls, right on his own damn truck.
+He can't stop. Nobody can stop popping bubble wrap. Pop, a blizzard. Pop, a tornado grabs the goose and spins him like a pissed-off pinwheel.
+Pop, and it rains packing peanuts on the whole city, two feet deep, the worst storm in North Dakota's fucking history.
+The goose lands back on the dumpster, beak first, and gives Dale a look that could kill a man.
+The whole town shows up with shovels. Dale says it was the wind. The goose says it was Dale, the rat bastard.
+Meanwhile, the TV box folds itself flat and slides into the slot on its own while nobody's looking, polite as shit.
+The recycling guy says the peanuts aren't recyclable, buddy, take 'em home, so Dale shovels two feet of Fargo into his pickup.
+He backs into his garage, the door goes up, and there's every box from every Christmas he never took in, stacked to the goddamn ceiling.
