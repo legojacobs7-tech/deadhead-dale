@@ -286,3 +286,12 @@ Before that day, whoosh (128 uses) and ding (122) were in almost every shot. See
 | heartmonitor | hospital heart monitor beeping, speeding up, flatline, beeping again | 6 s used (14.5 s file) |
 | projector | old slide projector click to the next slide | 0.6 s |
 | slurpgag | long loud slurp of hot coffee, then gagging and coughing | 3.8 s |
+
+## Added 2026-12-20 (ep 58 The Doggy Bag)
+| name | sound | length |
+|------|-------|--------|
+| pianostop | saloon honky-tonk piano playing, then stopping dead (Western standoff) | 4.5 s |
+| breadroll | something diving into a wicker bread basket, rolls tumbling | 0.7 s |
+| dumpsterlid | heavy dumpster lid creaking open and clanging, flies buzzing | 3.2 s |
+| eatfrenzy | frantic messy eating: chomping, slurping, wrappers, gulping | 6 s used (9.1 s file) |
+| beltloosen | belt buckle unclasping, belt sliding loose, long relieved exhale | 3.5 s |

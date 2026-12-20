@@ -28,7 +28,7 @@ def _speech_level(v, w=int(0.4 * 44100)):
     c = np.sqrt(np.convolve(v ** 2, np.ones(w) / w, "valid")); return float(np.sqrt((c[c > c.max() * 0.3] ** 2).mean()))
 _lib = {}
 # Cues that need more than the default 2.2 s to land (a gag that plays out, not a hit).
-LONG = {"countcrickets": 3.7, "vacuum": 4.5, "trucknewyear": 5.0, "babygrumble": 2.9, "clubopen": 5.0, "tincarol": 6.0, "toastpop": 3.5, "kazoo": 7.0, "slowclap": 5.0, "trombone": 3.5, "catapult": 3.2, "icecrack": 3.5, "camera": 3.5,
+LONG = {"pianostop": 4.5, "dumpsterlid": 3.2, "eatfrenzy": 6.0, "beltloosen": 3.5, "countcrickets": 3.7, "vacuum": 4.5, "trucknewyear": 5.0, "babygrumble": 2.9, "clubopen": 5.0, "tincarol": 6.0, "toastpop": 3.5, "kazoo": 7.0, "slowclap": 5.0, "trombone": 3.5, "catapult": 3.2, "icecrack": 3.5, "camera": 3.5,
         "gurgle": 3.5, "snore": 2.8, "steps": 2.9, "applause": 2.6, "puck": 2.9, "organ": 3.1, "fencepull": 3.2, "dieselsnore": 3.5, "gavel": 2.6, "hooves": 3.0,
         "cartroll": 3.0, "bottlerain": 3.0, "dresserdrag": 3.0, "mintcrunch": 2.6, "staple": 2.3, "whispers": 3.5, "roller": 3.0, "gallery": 4.0,
         "singingfish": 4.0, "breathing": 4.0, "tackle": 3.0, "snowsteps": 3.0, "cheeseboom": 3.0,
@@ -58,7 +58,7 @@ def lib(name, maxdur=2.2):
             a = a[:L].copy(); fade = int(0.3 * SR); a[-fade:] *= np.linspace(1, 0, fade)
         _lib[name] = a
     return _lib[name]
-LIBNAMES = ["steamscream", "ostrichparty", "heartmonitor", "projector", "slurpgag", "brakefail", "gravelramp", "goatbleat", "canroll", "rewind", "countcrickets", "vacuum", "trucknewyear", "babygrumble", "doorbell", "clubopen", "toastpop", "tincarol", "honk", "flock", "crash", "cha", "ding", "buzz", "whoosh", "chomp", "ring", "burp", "horn", "siren", "party", "grind", "picfall", "sob", "sneeze", "beep",
+LIBNAMES = ["pianostop", "breadroll", "dumpsterlid", "eatfrenzy", "beltloosen", "steamscream", "ostrichparty", "heartmonitor", "projector", "slurpgag", "brakefail", "gravelramp", "goatbleat", "canroll", "rewind", "countcrickets", "vacuum", "trucknewyear", "babygrumble", "doorbell", "clubopen", "toastpop", "tincarol", "honk", "flock", "crash", "cha", "ding", "buzz", "whoosh", "chomp", "ring", "burp", "horn", "siren", "party", "grind", "picfall", "sob", "sneeze", "beep",
             "rimshot", "boing", "slide", "scratch", "applause", "slowclap", "gasp", "laugh", "splat", "punch", "glass", "thud", "knock", "slam", "steps", "baa", "moo", "alarm", "snore", "skates", "icecrack", "catapult", "kazoo", "gurgle", "shaker", "camera", "tada", "trombone", "bark", "squeak", "puck", "kiss", "splinter", "organ", "exitdoor", "fencepull", "nutshot", "dieselsnore", "gavel", "hooves",
             "cartroll", "bottlerain", "dresserdrag", "blanketrip", "mintcrunch", "staple", "whispers", "roller", "gallery",
             "singingfish", "breathing", "tackle", "snowsteps", "cheeseboom",
