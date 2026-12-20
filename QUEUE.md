@@ -1278,3 +1278,24 @@ They trade cups, real slow, like a hostage swap.
 The ostriches leave with her, and not one of those bitches says goodbye.
 Dale takes a sip. It's lavender oat milk, and it tastes like a candle's ass.
 So he gets back in line, and practices it under his breath: Dale. D, A, L, E.
+
+## 2026-12-18-A — The Doggy Bag
+status: scheduled 2026-12-22 18:00 CT (episode 58) (random pick, Bill didn't choose) — Buffer, TikTok only (YouTube 1/day cap: Denise has 12-22)
+caption share line: Tag the friend who asks for a to-go box for one bite.
+script:
+Dale's finishing dinner at a steakhouse in Valdosta, Georgia, and there's one bite of steak left, so he asks for a damn box.
+The waiter brings the box, and the bite of steak looks up and says, buddy, I am not getting in that fucking box.
+It's one inch of ribeye in a tiny leather jacket, and it's got a girlfriend, a baked potato two tables over, giving Dale a look like, try it, asshole.
+Gary says, just leave it, it's one bite, and Dale says, it's twelve dollars of bite, Gary, shut your cheap-ass mouth.
+Dale reaches with his fork, and the piano player stops dead, like it's a goddamn Western.
+The steak bolts across the tablecloth, dives into the bread basket, and hides under a roll, the slippery little shit.
+Dale chases it through the kitchen, out the back door, and into the dumpster, and in there is every leftover he ever took home and never ate.
+Half a burrito. Four cold fries. A whole birthday cake he left in a cab. And they're all pissed at him for shit he did years ago.
+The burrito says, you said tomorrow, Dale. You put me behind the mustard for three weeks. You know what that does to a burrito, you heartless bastard?
+Dale can't even look at the burrito. He feels like a real piece of shit.
+So he eats them. All of them. Right there in the dumpster, like a sad raccoon in a plaid shirt.
+The bite of steak watches from the lid with the potato and says, damn, man. That was beautiful.
+Dale walks back in covered in frosting, and Gary says, where the hell were you? The check came an hour ago.
+Gary paid with Dale's card. Gary ordered three desserts on it. Gary is a freeloading weasel.
+Dale's so full he can barely breathe, and he swears to God he's never leaving food on a plate again.
+So he loosens his belt, orders the biggest ribeye in Valdosta, and eats every goddamn bite but one.
