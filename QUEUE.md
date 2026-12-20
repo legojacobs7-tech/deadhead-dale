@@ -1299,3 +1299,25 @@ Dale walks back in covered in frosting, and Gary says, where the hell were you? 
 Gary paid with Dale's card. Gary ordered three desserts on it. Gary is a freeloading weasel.
 Dale's so full he can barely breathe, and he swears to God he's never leaving food on a plate again.
 So he loosens his belt, orders the biggest ribeye in Valdosta, and eats every goddamn bite but one.
+
+## 2026-12-17-B — Tarp It
+status: scheduled 2026-12-23 10:00 CT (episode 59) (random pick, Bill didn't choose) — Buffer, TikTok 10:00 + YouTube 14:00 only
+caption share line: Send this to the trucker who's lost a fight with a tarp.
+script:
+Dale's tarping a flatbed load at a truck stop outside Pueblo, Colorado, and the wind is blowing sixty goddamn miles an hour.
+He gets one corner strapped down, and the tarp says, don't you fucking dare.
+It's forty feet of black vinyl, it's got opinions, and it has never been folded right for shit.
+It rips out of his hands and slaps a parked cattle hauler so hard the cows inside say sorry, and they didn't do shit.
+Dale grabs it again, and now he's flying, ten feet up, hanging on like a big dumbass kite.
+A seagull flies alongside him and says, first time? Pueblo's a thousand miles from the ocean, and the seagull won't say why, the weird bastard.
+They sail over the fuel island. Every trucker down there looks up, and not one of them helps, the lazy pricks.
+Then the tarp takes him up into a cloud, and up there is a whole town of tarps that blew off trucks.
+The mayor is a blue tarp named Phyllis, who used to cover a swimming pool in Tucson. She says, we're free up here, Dale. Nobody ratchets our asses down.
+Dale says, lady, I got a load of drywall due in Cheyenne by noon, and I'm not getting fired over a goddamn shower curtain.
+That's when the tarps see the ratchet strap in his back pocket, and the whole cloud goes real fucking quiet.
+They drop him. He lands right back on his flatbed, flat on his ass, and the tarp comes down on top of him like a big sweaty blanket.
+And for the first time ever, it lets him fold it. Corners to the middle. A perfect little square. It even says, thanks, man.
+Dale's never been prouder in his damn life. He holds it up so the whole fuel island can see that shit.
+They start a slow clap. The seagull wipes its eye.
+Then the tarp whispers, you know you still have to put me on the load, right?
+Dale looks at the perfect little square, looks at the drywall, says, oh, for fuck's sake, and starts unfolding it.

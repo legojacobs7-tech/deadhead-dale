@@ -154,3 +154,7 @@ YouTube backlog (never posted there): Hibachi (38), Rental Counter (43), Level F
 | Ep | Title | Buffer video asset id | Status |
 |----|-------|-----------------------|--------|
 | 58 | The Doggy Bag | 6b279e477d05501a253c16dc | scheduled on Buffer 12-22 18:00 CT TikTok only (post 6b279e52ba690c34a134449f); **YouTube copy NOT scheduled** (Denise has 12-22 13:15); Instagram not linked |
+| 59 | Tarp It | 6b27a4c43bc763acbf481dad | scheduled on Buffer 12-23 10:00 CT TikTok (post 6b27a4cd544619e160fa79d7), **14:00 CT YouTube** (post 6b27a4ce544619e160fa79d8, 24 h 45 min after Denise's 13:15); Instagram not linked |
+
+Next free slot: 2026-12-23 18:00 CT (YouTube already used on 12-23 by Tarp It; next YouTube no earlier than 12-24 14:45 CT). Buffer queue at ~03:40 CT: TikTok 7, YouTube 4 scheduled (free plan max 10).
+YouTube backlog (never posted there): Hibachi (38), Rental Counter (43), Level Four (45), Eight Seconds (46), Rocky Road (48), You Are Here (50), Ice Fishing (52), The Doorbell Camera (54), Runaway Ramp (56), The Doggy Bag (58). ElevenLabs: this run used ~1.94k credits (two voices + 10 SFX).
