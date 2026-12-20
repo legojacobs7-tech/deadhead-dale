@@ -295,3 +295,12 @@ Before that day, whoosh (128 uses) and ding (122) were in almost every shot. See
 | dumpsterlid | heavy dumpster lid creaking open and clanging, flies buzzing | 3.2 s |
 | eatfrenzy | frantic messy eating: chomping, slurping, wrappers, gulping | 6 s used (9.1 s file) |
 | beltloosen | belt buckle unclasping, belt sliding loose, long relieved exhale | 3.5 s |
+
+## Added 2026-12-20 (ep 59 Tarp It)
+| name | sound | length |
+|------|-------|--------|
+| tarpflap | huge vinyl truck tarp flapping and cracking in a strong wind | 5 s used (6 s file) |
+| cowsorry | flat slap on a metal livestock trailer, then cows mooing softly, apologetically | 4 s |
+| seagull | one seagull squawking up close, wind rushing past | 2.5 s |
+| ratchet | ratchet strap cranked tight on a flatbed, sharp metallic clicks | 3 s used (4.2 s file) |
+| cloudtown | high in the clouds: airy wind, wind chimes, a crowd murmuring like rustling plastic | 6 s used (8 s file) |
