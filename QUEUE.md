@@ -1321,3 +1321,47 @@ Dale's never been prouder in his damn life. He holds it up so the whole fuel isl
 They start a slow clap. The seagull wipes its eye.
 Then the tarp whispers, you know you still have to put me on the load, right?
 Dale looks at the perfect little square, looks at the drywall, says, oh, for fuck's sake, and starts unfolding it.
+
+## 2026-12-17-E — The Bouquet
+status: approved (random pick, Bill didn't choose)
+caption share line: Send this to the friend who hides by the dessert table when the bouquet toss starts.
+script:
+Dale's at his cousin's wedding reception in Rapid City, and the bride is about to throw the goddamn bouquet.
+Dale is not in the crowd. Dale is at the chocolate fountain with a pretzel, minding his own fucking business.
+The bride throws it, and the bouquet sails past forty bridesmaids, turns left in midair, and smacks Dale in the back of the head.
+It's a bunch of lilies with a cigarette, and it says, you're next, big boy.
+Dale says, I'm not marrying anybody, you pushy-ass salad.
+Then the wedding cake rolls over on its little cart and gets down on one knee, which takes a while, because it's five tiers and has no fucking knees.
+Dale says no, and the cake cries buttercream all over the dance floor, and the bridesmaids look at Dale like he's a real piece of shit.
+Then a folding chair proposes. Then the DJ booth proposes, in the middle of a song, which is a shitty time to propose.
+Gary leans over and says, Dale, the DJ booth's got a steady job, and Dale tells him to shut his dumb mouth.
+The bouquet drags him out to the parking lot, and every single thing Dale ever said no to is waiting there in a line.
+A timeshare in Branson. A free kitten. The extended warranty. A guy from 2003 who wanted to show him a rash.
+The extended warranty says, we've been trying to reach you, Dale, and its voice cracks, and honestly, it's sad as hell.
+So Dale walks back inside, takes the chocolate fountain by the hand, and says, goddamn it, fine. I do.
+Gary's the best man. The cake sits in the back row with its arms crossed and won't clap for shit.
+The first dance is slow, and the fountain gets chocolate all over his good shirt, and it's the happiest Dale's been in his whole damn life.
+Then the DJ says, all the single ladies, get your asses out here, and somebody hands Dale the lilies.
+So Dale's the bride now. He turns his back on the whole room, cocks his arm, and the bouquet lights a fresh cigarette.
+
+## 2026-12-17-D — On Your Head
+status: approved (random pick, Bill didn't choose)
+caption share line: Tag the friend who looks for their sunglasses while wearing them.
+script:
+Dale can't find his reading glasses, and he's been looking for forty goddamn minutes.
+He just wants to read the back of the cereal box, and the cereal box is tapping its foot like an impatient bitch.
+The glasses are on his head. Everybody can see they're on his head.
+The couch cushion says, they're on your head, and Dale says, mind your own goddamn business, you lumpy asshole.
+The leftover meatloaf in the fridge says, Dale, buddy, look up, and Dale slams the door on that smug-ass meatloaf.
+The bathroom mirror shows him the glasses, right there, and does a whole thing with its eyebrows, and Dale says, quit making that face, you shiny prick.
+A goose walks in through the cat door with a clipboard. It's from the city. It's here to tell him they're on his head. Dale throws a slipper at the goddamn thing.
+So he calls in a search party. Two hundred volunteers walk his yard in a line, holding hands, every one of them staring straight at his head.
+A news helicopter circles the house, and the reporter says, Bob, I can see them from up here, and Bob says, holy shit.
+Meanwhile, up on top of his head, it's peaceful. The glasses have a little lawn chair and a cooler. They've been on vacation this whole fucking time.
+The left lens says, should we tell him? The right lens says, hell no, this is the best week of my life.
+Down in the kitchen, Dale's on his knees, crying into the junk drawer, and he finds an old pair of glasses in there under the dead batteries.
+He puts them on, and he can finally see, and in the toaster there's a reflection of a man in two pairs of glasses, one on his face and one on his head, like a goddamn idiot.
+Dale says, oh, for fuck's sake, and grabs the pair on his head, and the cooler goes flying, and there's tiny beer everywhere.
+He reads the cereal box. It says, PART OF A COMPLETE BREAKFAST. Well, shit. That's nice.
+The whole search party claps, and the goose signs off on the clipboard.
+Then his eyes get tired, so he pushes both pairs up on top of his head and goes to make coffee.

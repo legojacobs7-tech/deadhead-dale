@@ -304,3 +304,21 @@ Before that day, whoosh (128 uses) and ding (122) were in almost every shot. See
 | seagull | one seagull squawking up close, wind rushing past | 2.5 s |
 | ratchet | ratchet strap cranked tight on a flatbed, sharp metallic clicks | 3 s used (4.2 s file) |
 | cloudtown | high in the clouds: airy wind, wind chimes, a crowd murmuring like rustling plastic | 6 s used (8 s file) |
+
+## Added 2026-12-21 (ep 60 The Bouquet)
+| name | sound | length |
+|------|-------|--------|
+| bouquetsmack | flowers fluttering through the air, a swerve, a leafy smack (quiet file; layer `punch` for the hit) | 2.2 s used (3.5 s file) |
+| cakekneel | squeaky catering cart rolls up, a wobbly cake squishes down | 5 s used (6.9 s file) |
+| lighter | flip lighter clicks, flame, cigarette crackle, exhale | 4 s used (8.6 s file) |
+| kitten | tiny kitten meows twice | 2.2 s used |
+| chocofountain | chocolate fountain bubbling, motor hum | 4 s used (14 s file) |
+
+## Added 2026-12-21 (ep 61 On Your Head)
+| name | sound | length |
+|------|-------|--------|
+| foottap | impatient light foot tapping + annoyed huff | 3.2 s used |
+| newscopter | news helicopter hovering low | 5 s used (20 s file) |
+| tinybeach | tiny beach vacation: waves, ukulele strum, a can opening | 6 s used (13 s file) |
+| junkdrawer | rummaging in a junk drawer, batteries rolling | 5 s used (11 s file) |
+| tinybeers | tiny cooler flung open, tiny cans and ice scattering | 3.5 s |
