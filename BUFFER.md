@@ -158,3 +158,8 @@ YouTube backlog (never posted there): Hibachi (38), Rental Counter (43), Level F
 
 Next free slot: 2026-12-23 18:00 CT (YouTube already used on 12-23 by Tarp It; next YouTube no earlier than 12-24 14:45 CT). Buffer queue at ~03:40 CT: TikTok 7, YouTube 4 scheduled (free plan max 10).
 YouTube backlog (never posted there): Hibachi (38), Rental Counter (43), Level Four (45), Eight Seconds (46), Rocky Road (48), You Are Here (50), Ice Fishing (52), The Doorbell Camera (54), Runaway Ramp (56), The Doggy Bag (58). ElevenLabs: this run used ~1.94k credits (two voices + 10 SFX).
+
+## Scheduled 2026-12-21 (production run)
+| Ep | Title | Buffer video asset id | Status |
+|----|-------|-----------------------|--------|
+| 60 | The Bouquet | 6b28f1d1730e7a237eab06d2 | scheduled on Buffer 12-23 18:00 CT TikTok only (post 6b28f1d874b60a0da1ec2ca0); **YouTube copy NOT scheduled** (Tarp It has 12-23 14:00); Instagram not linked |

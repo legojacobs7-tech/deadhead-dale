@@ -1323,7 +1323,7 @@ Then the tarp whispers, you know you still have to put me on the load, right?
 Dale looks at the perfect little square, looks at the drywall, says, oh, for fuck's sake, and starts unfolding it.
 
 ## 2026-12-17-E — The Bouquet
-status: approved (random pick, Bill didn't choose)
+status: scheduled 2026-12-23 18:00 CT (episode 60) (random pick, Bill didn't choose) — Buffer, TikTok only (YouTube 1/day cap: Tarp It has 12-23)
 caption share line: Send this to the friend who hides by the dessert table when the bouquet toss starts.
 script:
 Dale's at his cousin's wedding reception in Rapid City, and the bride is about to throw the goddamn bouquet.
