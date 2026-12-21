@@ -3539,3 +3539,104 @@ The whole town shows up with shovels. Dale says it was the wind. The goose says 
 Meanwhile, the TV box folds itself flat and slides into the slot on its own while nobody's looking, polite as shit.
 The recycling guy says the peanuts aren't recyclable, buddy, take 'em home, so Dale shovels two feet of Fargo into his pickup.
 He backs into his garage, the door goes up, and there's every box from every Christmas he never took in, stacked to the goddamn ceiling.
+
+## Batch 2026-12-21
+
+Shaped by LEARNINGS.md: Ice Fishing became the biggest TikTok ever (4,060 views, 113 shares at ~31 h) by aiming at a crowd with its own culture, and the trucker outings keep getting passed around (Pre-Trip 11 shares, 59.6 s watched) — so A is Dale on the job (a ten-hour break in the sleeper, #truckerlife) and B and C aim at hobby crowds in season (snowmobilers, fantasy-football leagues in championship week), each with a share line naming the crowd; D (an errand with a dead-end gift card) and E (a shift at a normal job) are the non-crowd outings for experiment 8. C is the Trivia Night shape (smug champion, underdog win). No food outing this batch (experiment 6 is waiting on Doggy Bag). Line 1 names the place in plain words, the absurd image lands by line 2–3, the swerve comes ~40–50% in and returns. 16–17 short lines each, aiming under ~95 s. Freshness (Bill, 11-30): Gary only as a callback in D (his singing fish), one goose cameo (C), no horse, no cops/courts/lawyers/unions/rent, no "since 19xx"; new shapes (A: interruptions every hour on a countdown; B: thrown into a snow globe; C: Dale's drunk-drafted team is real people and things; D: trying to spend a dead-end balance; E: the thing Dale works for gets famous and leaves him); new towns (Joplin, Old Forge, Rockford, Mesa, Corpus Christi); varied insults. Endings lead into line 1, never repeat it. Italic line = suggested caption share line (not voiced).
+
+### 2026-12-21-A — Ten Hours (trucking, the ten-hour break in the sleeper at a truck stop)
+_Share line: Send this to the trucker who never gets one damn minute of sleep on his ten-hour break._
+Dale's parked at a truck stop outside Joplin, Missouri, with ten hours to sleep before his next goddamn load.
+He pulls the curtain on the sleeper, and the curtain says, oh, you think I keep the light out? That's cute, fatass.
+The reefer in the next spot kicks on, and it's not a motor, it's a badger in there playing the tuba, badly, on purpose, the noisy little shit.
+Nine hours fifty. Knock knock. It's a weasel in a trench coat selling steak knives out of a duffel bag at one in the damn morning.
+Nine hours forty. Knock knock. Same weasel, asking if Dale wants to see the knives again, slower this time, you persistent bastard.
+The ELD on the dash lights up and says, just so you know, buddy, I'm watching you sleep. Every goddamn second.
+Dale finally drifts off and dreams he's driving, and the ELD screams VIOLATION, because driving in your dreams counts, you lawless slob.
+A tiny inspector in a hard hat climbs out of Dale's ear with a clipboard and writes him up for dreaming eleven hours and fifteen minutes, the nitpicking prick.
+Dale wakes up, and there's a line outside his door: the weasel, the badger, a pigeon selling CB radios, and a moose who needs a jump start.
+He jumps the moose, the moose's antlers light up like a Christmas tree, and he gallops off down the interstate happy as hell.
+Dale rips the batteries out of the ELD, and it just keeps talking, the haunted little narc.
+Three hours left. The pigeon lands on his mirror and reads him a bedtime story, which is sweet as shit, until it turns out to be about a trucker who never sleeps.
+Big man, in a sleeper, at a truck stop, crying at a pigeon's story. Fuck.
+One hour left, he's finally out cold, snoring so hard the curtain blows open and the lot lights flicker for a mile.
+The ELD beeps: ten hours, done, get your ass on the road.
+He drives five hundred miles on zero sleep, swearing at every mile marker, till he can't see straight.
+At midnight he pulls into a truck stop outside Joplin, sets the brake, and the clock starts all over again.
+
+### 2026-12-21-B — Old Forge (hobby crowd in season, snowmobile trail ride)
+_Share line: Tag the sledder whose machine never starts on the first pull._
+Dale's at a snowmobile trailhead in Old Forge, New York, yanking the pull cord on his sled, and the goddamn thing won't start.
+Twelve guys in matching black snowsuits sit there idling, watching him, like a biker gang made of garbage bags.
+On pull forty, the sled coughs and says, it's eleven below, dumbass, I'm not getting up either.
+It finally fires, the whole crew takes off, and Dale's dead last, eating everybody's roost, a face full of snow straight up the mustache.
+First trail stop, the ride leader, a wolverine in a heated visor, says, keep up, Tubby, we're not stopping again for your slow ass.
+Then Dale takes a wrong turn at a sign that says SEASONAL TRAIL, and everything goes white. Not snow white. Goddamn nothing white.
+A giant eyeball shows up in the sky, the whole world flips upside down, and it starts to shake.
+Dale's inside a snow globe on a gas-station counter in Vermont, and some kid in a ski hat is shaking the holy hell out of him.
+There's a tiny church in there, and a tiny snowman mayor who bums a cigarette off Dale and says nobody's ever gotten out, so pull up a chair, sucker.
+The kid shakes it again, the sled smacks the glass, the glass cracks, and the clerk screams like a little bitch.
+Dale rides out of the globe, across the counter, out the door, straight through a car wash, and back onto the trail, clean as hell for the first time all year.
+The crew's at the trailhead bar, and the wolverine says, where the fuck you been, Tubby? We ordered you a burger. It got cold. We ate it.
+The trail groomer is parked out front, and the bear who drives it is at the bar, sobbing into a hot toddy, because he's supposed to be hibernating and nobody gives a shit.
+Dale buys the bear a round. The bear grooms Dale's mustache flat as a trail, which is a hell of a thank-you.
+Last call. Everybody walks out, and all twelve sleds start on the first pull, the show-off bastards.
+Dale climbs on his, wraps his mitten around the cord, and pulls.
+
+### 2026-12-21-C — Championship Week (hobby crowd in season, fantasy-football final at a sports bar, smug champion)
+_Share line: Tag the friend whose whole fantasy season comes down to the kicker._
+Dale's at a sports bar in Rockford, Illinois, for his fantasy football championship, and his whole goddamn season comes down to a kicker.
+He's playing Duane, a walrus in a headset who's won the league four years straight and won't shut his blubbery mouth about it.
+Duane's got a laptop, three phones and a spreadsheet so big it has its own weather, the nerdy tusked bastard.
+Dale drafted drunk at two in the morning, so his starting running back is a vending machine, and the vending machine is having one hell of a game.
+His tight end is a guy named Rick. Rick doesn't play football. Rick is just a guy, and Dale has no fucking idea how that happened.
+Rick gets two points for showing up to the bar, and Duane calls bullshit and files a complaint with the commissioner.
+The commissioner is a goldfish in a bowl on the bar, and he forgets every complaint by the time it's finished, thank God.
+Fourth quarter, Dale's down two, and his kicker hasn't kicked one damn ball all season.
+Dale goes to the bathroom to cry about it, and the kicker's in the last stall, eating a sandwich, the lazy son of a gun.
+The kicker says he quit football in October to open a sandwich shop, and the sandwich shop is behind the stall, and it's packed as shit.
+Dale drags him through a crowd eating subs, out the back door, and straight onto the actual field in Green Bay, in flip-flops, in the snow.
+The holder is Rick, for some goddamn reason, and the snap has mustard on it.
+The kick wobbles, bangs off the upright, hits a goose flying south, and drops through for three.
+Dale wins by one, and Duane flips the table and rolls out the door like a sore-loser beanbag full of clam juice.
+The trophy is a toilet seat with every champion's name on it, and the engraver spelled Dale's name Daddle, the illiterate prick.
+Then the goldfish forgets who won and hands the toilet seat back to Duane.
+So that night Dale drafts next year's team, half in the bag, and takes a kicker with his first fucking pick.
+
+### 2026-12-21-D — Thirty-Seven Cents (errand, a home store, a gift card with almost nothing on it, Gary's singing fish callback)
+_Share line: Tag the friend who still has a gift card with 37 cents on it._
+Dale's at a home store in Mesa, Arizona, with a gift card that's got exactly thirty-seven goddamn cents on it.
+The card is worn soft as an old sock, and it's got a tan line, because it's been in his wallet longer than his license.
+He asks the cashier, a sloth in a polo shirt, what costs thirty-seven cents, and it takes the sloth four full minutes to say, nothing, man.
+A candle in aisle three says it's three bucks, but for Dale, thirty-seven cents and a kiss, the horny little wax bastard.
+A wooden spoon says it'll go for free if Dale tells it it's pretty. He does. It wasn't worth the shit it did to his soul.
+The gift card starts sweating. It says, Dale, if you don't spend me, I expire, and if I expire, I go to the place.
+The place is the clearance aisle, and at the end of it there's a staircase going down that sure as hell wasn't there yesterday.
+Down there is every Christmas gift nobody wanted: foot spas still in the plastic, bread makers crying in a corner, ten thousand singing fish.
+One of the fish is Gary's, from the white elephant, and it starts singing Dale's name like it's been waiting all goddamn year.
+The fish says everything down here is thirty-seven cents, but nothing down here is allowed to leave, which is a hell of a business model.
+Dale grabs a foot spa and runs, and the bread makers chase him up the stairs, beeping like a fire drill from hell.
+He slams the clearance door, and the foot spa in his arms is shaking, because it has never seen a goddamn window.
+At the register, the sloth rings it up: thirty-seven cents, even. The card hits zero.
+The gift card lets out one long sigh, like a man getting into a hot tub, and dies happy, and the sloth sheds one slow-ass tear.
+Then the foot spa starts bawling for its friends down in the basement, loud as hell, right there in Dale's arms.
+So Dale carries it back to the register, returns it, and the sloth hands him his refund on a brand-new gift card.
+
+### 2026-12-21-E — We Buy Gold (a shift as a sign spinner on a street corner)
+_Share line: Tag the friend who'd spin that sign like it's the damn Olympics._
+Dale's working a shift on a street corner in Corpus Christi, Texas, spinning a big arrow sign that says WE BUY GOLD.
+First spin, the sign says, wrong goddamn way, genius, the gold's behind you.
+A seagull lands on the arrow and rides it like a carnival ride, yelling WOO every lap, the freeloading little shit.
+The store is a card table in a parking lot, run by a turtle in a gold chain who pays for gold in coupons, the shell-backed crook.
+Hour two, Dale's spinning so damn good traffic stops to watch, and somebody throws a dollar.
+Hour three, there's a crowd, and the sign is taking all the credit, waving at people like a smug cardboard bitch.
+A talent scout, a peacock in sunglasses, signs the sign to a three-picture deal. Not Dale. The sign.
+Next thing Dale knows, he's on a red carpet in Hollywood, carrying the sign's purse like a goddamn butler.
+The sign plays an arrow pointing at a bank robber, wins an award, and doesn't thank Dale once in its speech. Fuck that sign.
+It starts dating a billboard in Malibu, and the billboard is way too old for it, and everybody knows it.
+Paparazzi chase them down the freeway, and Dale's driving the getaway car, which is a city bus, cussing out every red light in California.
+The billboard dumps the sign over text, the cold-hearted son of a bitch, and the sign hitchhikes home on a flatbed.
+Dale finds it face-down in a gutter in Corpus Christi, soggy as hell, and it says, you were the only one who ever spun me right.
+He wipes the gutter juice off, and the seagull drops out of the sky and climbs right back on, because that bastard never left the corner.
+The turtle walks out and says, where the hell you been? Your break was fifteen minutes. It's been eight months.
+So Dale plants his boots, grabs the arrow, and gives it the first spin.
