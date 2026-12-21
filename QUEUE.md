@@ -1345,7 +1345,7 @@ Then the DJ says, all the single ladies, get your asses out here, and somebody h
 So Dale's the bride now. He turns his back on the whole room, cocks his arm, and the bouquet lights a fresh cigarette.
 
 ## 2026-12-17-D — On Your Head
-status: approved (random pick, Bill didn't choose)
+status: scheduled 2026-12-24 10:00 CT (episode 61) (random pick, Bill didn't choose) — Buffer, TikTok 10:00 + YouTube 14:45 only
 caption share line: Tag the friend who looks for their sunglasses while wearing them.
 script:
 Dale can't find his reading glasses, and he's been looking for forty goddamn minutes.

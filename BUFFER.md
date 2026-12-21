@@ -163,3 +163,7 @@ YouTube backlog (never posted there): Hibachi (38), Rental Counter (43), Level F
 | Ep | Title | Buffer video asset id | Status |
 |----|-------|-----------------------|--------|
 | 60 | The Bouquet | 6b28f1d1730e7a237eab06d2 | scheduled on Buffer 12-23 18:00 CT TikTok only (post 6b28f1d874b60a0da1ec2ca0); **YouTube copy NOT scheduled** (Tarp It has 12-23 14:00); Instagram not linked |
+| 61 | On Your Head | 6b28f7b87d70476569f2cd5a | scheduled on Buffer 12-24 10:00 CT TikTok (post 6b28f7c45a04c29f7db50778), **14:45 CT YouTube** (post 6b28f7c43d42667f066a4e03, 24 h 45 min after Tarp It's 14:00); Instagram not linked |
+
+Next free slot: 2026-12-24 18:00 CT (YouTube already used on 12-24 by On Your Head; next YouTube no earlier than 12-25 15:30 CT). Buffer queue at ~04:00 CT: TikTok 7, YouTube 4 scheduled (free plan max 10). No new Buffer errors since 12-16.
+YouTube backlog (never posted there): Hibachi (38), Rental Counter (43), Level Four (45), Eight Seconds (46), Rocky Road (48), You Are Here (50), Ice Fishing (52), The Doorbell Camera (54), Runaway Ramp (56), The Doggy Bag (58), The Bouquet (60). ElevenLabs: this run used ~2.08k credits (two voices + 10 SFX); ~11k left until the reset around 12-23.
