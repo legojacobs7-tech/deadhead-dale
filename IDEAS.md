@@ -3640,3 +3640,104 @@ Dale finds it face-down in a gutter in Corpus Christi, soggy as hell, and it say
 He wipes the gutter juice off, and the seagull drops out of the sky and climbs right back on, because that bastard never left the corner.
 The turtle walks out and says, where the hell you been? Your break was fifteen minutes. It's been eight months.
 So Dale plants his boots, grabs the arrow, and gives it the first spin.
+
+## Batch 2026-12-22
+
+Shaped by LEARNINGS.md: Ice Fishing is still the biggest TikTok ever (4,060 views, 113 shares at ~31 h) because it was aimed at a crowd with its own culture, and the trucker outings keep getting passed around (Pre-Trip 11 shares, Runaway Ramp the fastest trucker start) — so A is Dale on the job (the engine brake through a sleeping town, #truckerlife) and B is a hobby crowd in season (league night at a curling club), each with a share line naming the crowd (experiment 8). C (an auto-parts errand), D (a shift at a gym front desk in January) and E (the tree to the curb) are the non-crowd side of experiment 8. No food outing (experiment 6 waits on Doggy Bag). Line 1 names the place in plain words, the absurd image lands by line 2–3, the swerve comes ~40–50% in and comes back. 16–17 short lines each, aiming under ~95 s. Freshness (Bill, 11-30): Gary only in B, one goose cameo (C), no horse, no cops/courts/lawyers/unions/rent, no "since 19xx"; new shapes (A: a stealth mission that fails loud; B: an object teammate with nerves; C: a counter interrogation, then a quest; D: a time-skip through January; E: the curb as a bus stop); new towns (Chama, Hibbing, Lafayette, Spartanburg, Destin); varied insults. Endings lead into line 1, never repeat it. Italic line = suggested caption share line (not voiced).
+
+### 2026-12-22-A — Engine Brake (trucking, Jake brake through a sleeping town)
+_Share line: Send this to the trucker who's woken up a whole town with his Jake brake._
+Dale's coming down a hill into Chama, New Mexico, at two in the morning with forty thousand pounds of goddamn drywall.
+The sign at the town line says NO ENGINE BRAKES, and under it, in crayon: we are sleeping, don't you fucking dare.
+Dale's Jake brake is named Jake, and Jake lives under the hood with a bullhorn, and he's been waiting all damn night for this hill.
+Dale whispers, Jake, buddy, not here. Jake says, I've got one job, you plaid coward.
+Every house in town is dark except one, where an old lady in curlers sits on her porch with a slingshot and a bag of hard candy, waiting for some asshole to try it.
+Jake starts humming. Low. Brap. The old lady's porch light clicks on.
+Then Jake lets it rip, BRAAAAP, and the whole town of Chama sits straight up in bed at the same goddamn time.
+It bounces off the mountains so hard it wakes up a volcano that's been asleep for nine thousand years, and it is cranky as hell.
+The volcano wants to know who the fuck is making that racket, and every finger in town points at Dale.
+Dale says it was the truck behind him. There is no truck behind him. There's a llama on a moped, and the llama is pissed too.
+So Dale hikes up the volcano in cowboy boots with a thermos of coffee and a sleeve of Fig Newtons to say sorry, which is a long-ass walk.
+The volcano eats the Fig Newtons, burps a little lava, and says, eh, I was up anyway, and goes back to sleep for another nine thousand years.
+Back in town, the old lady makes the whole street pancakes on Dale's hood, because the engine's still hot as shit.
+Jake is signing autographs for kids in pajamas, like a smug little rock star who did fuck-all.
+At sunrise, Dale rolls out the far side of town quiet as a church mouse, and the old lady waves him off with the slingshot.
+Then dispatch calls with his next load: drywall, back the other way, over the hill, at two in the morning.
+
+### 2026-12-22-B — Hurry Hard (hobby crowd in season, league night at a curling club, Gary)
+_Share line: Tag the curler who yells HURRY HARD like his life depends on it._
+Dale's at the curling club in Hibbing, Minnesota, for league night, holding a broom like a goddamn janitor.
+Gary's the skip, which means he stands at the far end of the ice and screams at everybody like a drill sergeant at a bake sale.
+Dale throws the first stone, and the stone screams the whole way down the ice, because the stone is named Bev, and Bev is scared shitless of speed.
+Gary yells HURRY HARD. Dale sweeps so hard his broom catches fire, and Bev yells, slow down, you sweaty maniac.
+The other team is four penguins from the zoo in Saint Paul, and they're way too fucking good at this.
+They don't sweep. They just slide down the ice on their bellies and park every stone on the button, the tuxedoed little show-offs.
+So Dale tries sliding on his belly. He does not stop. Through the end boards, through the bar, and out the back door, still sweeping, the dumb bastard.
+He slides down Main Street through a hockey game, a funeral and a Dairy Queen, and the Dairy Queen gives him a free cone for effort.
+Bev has followed him the whole way, and she's crying, because she has never been this far from home.
+They catch a ride back on a snowplow driven by an otter who says curling is shuffleboard for people with frostbite, the ignorant little shit.
+Last end, they're down six. Dale throws Bev, and this time Bev isn't scared. Bev is pissed.
+She blasts three penguin stones off the sheet like a bowling ball through a china shop, and one penguin has to go lie down in the walk-in freezer.
+Bev stops dead on the button. Gary is screaming. Dale is screaming. Bev is screaming, but that's just how she talks.
+They still lose by four, because nobody on Dale's team knows how the fucking scoring works.
+Winners buy the losers a beer, so the penguins buy a round of beer and raw herring, and it's the worst goddamn thing Dale's ever put in his mouth.
+Next Tuesday, Dale shows up early, straps on his gripper shoe and grabs a broom.
+
+### 2026-12-22-C — Year, Make and Model (errand, the auto-parts counter, goose cameo)
+_Share line: Tag the friend who walks into the parts store with no idea what year his truck is._
+Dale walks into an auto parts store in Lafayette, Louisiana, for one goddamn windshield wiper.
+The guy behind the counter is a crawfish in a mechanic's shirt that says RANDY, and Randy doesn't even look up.
+Randy says, year, make and model, and Dale has no fucking idea.
+Dale says, it's red. Randy says, everything's red, dumbass. I'm red.
+The computer on the counter has a smoker's cough and wants the VIN, the nosy plastic prick.
+Dale goes out to read the VIN off the dash, and the truck covers it with its sun visor like it's hiding a bad tattoo.
+Back inside, a pine-tree air freshener on the rack begs Dale to take it home, because it's smelled like New Car for six years and has never once seen a goddamn new car.
+Randy says wipers are in aisle nine. Aisle nine isn't an aisle. It's a swamp.
+Dale wades in past a gator in a lawn chair selling motor oil out of a canoe, who says he can do you a real good deal, big boy, the slippery bastard.
+There's a goose back there stealing spark plugs and honking at anybody who looks at him, and Dale decides that's none of his damn business.
+At the very back of the swamp, one wiper hangs from a cypress tree, glowing, like the sword in the goddamn stone.
+Dale pulls it free, and every crawdad in the swamp stands up and claps.
+Back at the counter, Randy says, wrong size, chief, and Dale says some things to a crawfish he's not proud of.
+Randy reaches under the counter and pulls out the right one, which was sitting there the whole fucking time.
+Out in the lot, Dale can't get the old wiper off, so Randy walks out, pops it off in one second and walks back in without a word, which is so much worse.
+Dale drives home on brand-new wipers, and it's sunny for forty days straight, which is just his shit luck.
+On day forty-one, it pours, the new wipers snap clean off, and Dale turns the truck around.
+
+### 2026-12-22-D — New Year, New Me (a shift at a gym front desk in January)
+_Share line: Tag the friend who signed up for the gym on January 2nd and hasn't been back since._
+It's January second, and Dale's working the front desk at a gym in Spartanburg, South Carolina, in a polo shirt two sizes too goddamn small.
+The line goes out the door and around the block, and every single person in it says the words, new year, new me.
+First in line is a hippo in a sweatband who signs up for the three-year plan and asks where the snack bar is.
+The treadmill hasn't been touched since last February, and it's shaking and crying, I'm not ready, I'm not fucking ready.
+The squat rack's already covered in winter coats, same as every year, by the same bunch of dipshits.
+Dale's job is to scan the cards, and the scanner beeps a different swear word for every member, and honestly, some of these assholes earn it.
+By January eighth, the gym is so packed it has its own zip code, a mayor and a tiny parade.
+The mayor is a guy who's been on the elliptical for six days straight without getting off, and he's not even sweating, the freak of goddamn nature.
+Then on January fifteenth, they all leave. All at once. Like birds flying south. Not one damn word.
+The treadmill stands there in the dark like somebody stood it up at prom.
+The only one left is an old man in jean shorts who's come every morning since the place opened, and he finally gets his bench back, the legend.
+The hippo's card auto-renews every month, and every time it does, the owner rings a little bell in his office and does a happy dance, the greedy bastard.
+Dale feels so bad for the treadmill that he gets on it himself after his shift, for eleven whole minutes.
+The treadmill tells him he's doing great, which is a lie, but a sweet-ass lie.
+Eleven months go by. Nobody touches it again. Dale's polo is now three sizes too goddamn small.
+New Year's Eve, Dale's back behind the front desk, and out the window, the line starts to form.
+
+### 2026-12-22-E — Curbside (the tree goes out to the curb)
+_Share line: Tag the friend whose Christmas tree is still up in February._
+Dale drags his Christmas tree out to the curb, and it's dropping needles like a goddamn crime scene.
+The needles on the driveway spell out, you'll miss me, fatass.
+At the curb, every tree on the street is already waiting, standing around like a bus stop, smoking cigarettes.
+The tree from next door still has tinsel on and won't shut the hell up about how it got to hold the star this year.
+There's a fake tree out there too, and it says it's not even dead, it's just done with this family's bullshit.
+Inside, the cat sits where the tree used to be, staring at the wall like a widow, mad as hell.
+Then the garbage truck pulls up, and it's not a garbage truck. It's a big orange bus with a sign that says FLORIDA.
+Every tree on the street climbs aboard, all excited, and Dale's tree is halfway up the steps when it looks back at him.
+Dale runs out in his robe and slippers yelling, you're not going to Florida, you're getting chipped, you dumb shrub.
+The driver, a reindeer in a Hawaiian shirt, says, it's a real goddamn bus, buddy. Same one your childhood dog took to the farm.
+So Dale gets on too, because it's January and he's cold as shit.
+Forty Christmas trees spend the week on a beach in Destin, drinking out of coconuts and getting a tan, which for a Christmas tree is just turning brown.
+Dale's tree falls for a palm tree, a smooth-talking bastard in a gold chain who's only after her ornaments.
+One night the palm runs off with every ornament and the star, the coconut-headed crook.
+The tree rides the bus home on Dale's lap, three days, no bathroom, sobbing sap all over his robe.
+They walk in the door, the cat cusses them both out, and Dale stands the tree back up in the corner and plugs in the lights.
+Eleven months later, the tree is brown as a paper bag, and Dale finally grabs it by the trunk.
