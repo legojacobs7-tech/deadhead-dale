@@ -1387,3 +1387,25 @@ Dale's crying. The prairie dog's crying. The shed's leaking, but that's just the
 At the gate, the guard looks at the paperwork and says, your bill says 5317, genius. That's 5371.
 Dale's been chasing the wrong trailer for six hours, and 5371 knew it the whole damn time.
 So he unhooks it at the trailer park, hands it a hot dog, and drives back across town to the drop yard.
+
+## 2026-12-20-A — Chili Cook-Off
+status: scheduled 2026-12-25 10:00 CT (episode 63) (random pick, Bill didn't choose) — Buffer, TikTok 10:00 + YouTube 15:30 only
+caption share line: Tag the friend who swears their chili is the best in the county.
+script:
+Dale's at the fire hall in Roanoke, Virginia, for the chili cook-off, with one crockpot and a whole lot of goddamn confidence.
+The champ is a rattlesnake in a chef's hat, nine years running, and his chili is so hot the crockpot is screaming.
+He's got a banner, a trophy case and a fan club of moths, the smug scaly bastard.
+Dale's chili is mostly ketchup, and it knows it. It keeps whispering, Dale, I'm not ready, you dumbass.
+Round one. The head judge is a fire hydrant. He tastes the snake's chili and sprays water out of every hole he's got.
+He tastes Dale's and says, this is spaghetti sauce, you lying sack of shit.
+Round two is the spice round. The snake drops in one pepper, and the fire alarm goes off for real.
+The whole fire department suits up, hoses down the snake's pot, then sits down and eats it anyway, the hungry idiots.
+Dale panics and dumps in every spice on the table, and his crockpot blasts straight up through the roof like a goddamn rocket.
+It lands in a cow pasture two counties over, and forty cows take one sip and start line dancing, which cows should not fucking do.
+One cow carries the pot all the way back on her head and sets it on the judges' table, because she's a real one.
+Final round. The hydrant tastes Dale's chili. The hydrant goes quiet. The hydrant starts to cry.
+He says it tastes like his mother's kitchen. Dale says, hydrants don't have mothers. The hydrant says, shut the hell up and let me have this.
+Dale wins, and the snake throws his chef's hat on the floor and slithers out the back like a sore-loser little prick.
+The trophy is a golden ladle, and Dale's chili climbs out of the pot and holds it over its head like it did all the fucking work.
+That night, Dale eats three bowls of victory, and his stomach sounds like a fire truck backing up.
+Next fall, he dusts off the crockpot, buys one bottle of ketchup, and signs up to defend his title.

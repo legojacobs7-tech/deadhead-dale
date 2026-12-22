@@ -172,3 +172,7 @@ YouTube backlog (never posted there): Hibachi (38), Rental Counter (43), Level F
 | Ep | Title | Buffer video asset id | Status |
 |----|-------|-----------------------|--------|
 | 62 | Drop and Hook | 6b2a47b775fec7f5924c7415 | scheduled on Buffer 12-24 18:00 CT TikTok only (post 6b2a47bd7b2848b682e1e74b); **YouTube copy NOT scheduled** (On Your Head has 12-24 14:45); Instagram not linked |
+| 63 | Chili Cook-Off | 6b2a538573f41af2a045d9e9 | scheduled on Buffer 12-25 10:00 CT TikTok (post 6b2a53900a319e7d228762f8), **15:30 CT YouTube** (post 6b2a53910a319e7d228762fa, 24 h 45 min after On Your Head's 14:45); Instagram not linked |
+
+Next free slot: 2026-12-25 18:00 CT (YouTube already used on 12-25 by Chili Cook-Off; next YouTube no earlier than 12-26 16:15 CT). Buffer queue after this run: TikTok 7, YouTube 4 scheduled (free plan max 10). No new Buffer errors since 12-16. Metricool: nothing scheduled 12-22..12-25 (December limit used up).
+YouTube backlog (never posted there): Hibachi (38), Rental Counter (43), Level Four (45), Eight Seconds (46), Rocky Road (48), You Are Here (50), Ice Fishing (52), The Doorbell Camera (54), Runaway Ramp (56), The Doggy Bag (58), The Bouquet (60), Drop and Hook (62). ElevenLabs: this run used ~2.0k credits (two voices + 10 SFX); ~9k left until the reset around 12-23.
