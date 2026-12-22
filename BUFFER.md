@@ -167,3 +167,8 @@ YouTube backlog (never posted there): Hibachi (38), Rental Counter (43), Level F
 
 Next free slot: 2026-12-24 18:00 CT (YouTube already used on 12-24 by On Your Head; next YouTube no earlier than 12-25 15:30 CT). Buffer queue at ~04:00 CT: TikTok 7, YouTube 4 scheduled (free plan max 10). No new Buffer errors since 12-16.
 YouTube backlog (never posted there): Hibachi (38), Rental Counter (43), Level Four (45), Eight Seconds (46), Rocky Road (48), You Are Here (50), Ice Fishing (52), The Doorbell Camera (54), Runaway Ramp (56), The Doggy Bag (58), The Bouquet (60). ElevenLabs: this run used ~2.08k credits (two voices + 10 SFX); ~11k left until the reset around 12-23.
+
+## Scheduled 2026-12-22 (production run)
+| Ep | Title | Buffer video asset id | Status |
+|----|-------|-----------------------|--------|
+| 62 | Drop and Hook | 6b2a47b775fec7f5924c7415 | scheduled on Buffer 12-24 18:00 CT TikTok only (post 6b2a47bd7b2848b682e1e74b); **YouTube copy NOT scheduled** (On Your Head has 12-24 14:45); Instagram not linked |

@@ -1365,3 +1365,25 @@ Dale says, oh, for fuck's sake, and grabs the pair on his head, and the cooler g
 He reads the cereal box. It says, PART OF A COMPLETE BREAKFAST. Well, shit. That's nice.
 The whole search party claps, and the goose signs off on the clipboard.
 Then his eyes get tired, so he pushes both pairs up on top of his head and goes to make coffee.
+
+## 2026-12-20-B — Drop and Hook
+status: scheduled 2026-12-24 18:00 CT (episode 62) (random pick, Bill didn't choose) — Buffer, TikTok only (YouTube 1 per 24 h: On Your Head has 12-24)
+caption share line: Send this to the trucker who's spent an hour hunting for his trailer in the drop yard.
+script:
+Dale pulls into a drop yard outside Laredo, Texas, to hook trailer 5317, and there are four thousand trailers that all look exactly the goddamn same.
+He finds 5317 in row one, backs up to it, and it rolls away on its own, like a shy-ass dog at the pound.
+The yard jockey is a prairie dog in a hi-vis vest who pops out of a hole and says, oh, that one bites, buddy.
+Dale backs up again. 5317 scoots two rows over and hides behind a reefer, giggling, the sneaky tin bitch.
+Every trailer in the yard is talking. A tanker hasn't shut the hell up about its divorce since Dale got there.
+A dented dry van in row nine asks Dale if he's single, and it's been sitting in this yard way too damn long.
+Dale chases 5317 around the yard in his truck at four miles an hour, the slowest, saddest chase in fucking history.
+It busts out the back gate, and Dale follows it to a trailer park. An actual park. Retired fifty-three-footers in lawn chairs, grilling hot dogs.
+They've got a pool. They've got shuffleboard. One of them is wearing a goddamn visor.
+5317 says it's not going to Fresno. Fresno is where trailers go to get their hearts broken, you cold-blooded jackass.
+Dale says, it's paper towels, it's two days, you'll be home Friday, you overdramatic tin can.
+An old trailer up on cinderblocks rolls over and says, kid, go. I never went anywhere, and look at me. I'm a shed now. I hold a fucking lawnmower.
+5317 thinks about it for one second, then backs right up under Dale's fifth wheel. Click. Locked.
+Dale's crying. The prairie dog's crying. The shed's leaking, but that's just the shed.
+At the gate, the guard looks at the paperwork and says, your bill says 5317, genius. That's 5371.
+Dale's been chasing the wrong trailer for six hours, and 5371 knew it the whole damn time.
+So he unhooks it at the trailer park, hands it a hot dog, and drives back across town to the drop yard.
