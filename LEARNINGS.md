@@ -20,15 +20,15 @@ Compare episodes at the same age (e.g. 48 h after posting), not raw totals — o
 
 Ages as of the date in "Checked". IG = Instagram, TT = TikTok, YT = YouTube Shorts, FB = Facebook Reels.
 
-**Data freshness (12-21 07:45 CT): TikTok per-post numbers from Buffer for every post (read 12-21 00:49 CT). YouTube: Buffer read 12-20 12:04 CT. Metricool: YouTube subscribers dated 12-20 (**47, +2**), FB followers dated 12-20 (no change), TikTok followers still dated 12-18 (20) — so Ice Fishing's follower gains are not counted yet; Instagram reels still nothing past Mini Golf (12-06, 15th day). FB reels re-read from 12-04 on: no change.**
-Followers: TikTok **20** (dated 12-18), YT **47** (dated 12-20, +2), FB 2 (dated 12-20), IG 18 (dated 12-06). IG rows keep their 12-08 values.
+**Data freshness (12-22 07:45 CT): TikTok per-post numbers from Buffer for every post (read 12-22 06:51 CT). YouTube: Buffer read 12-21 15:36 CT. Metricool: YouTube subscribers dated 12-20 (47), FB followers dated 12-21 (2, no change), TikTok followers still dated 12-18 (20) — so Ice Fishing's follower gains are still not counted (4th day without a TikTok count); Instagram reels still nothing past Mini Golf (12-06, 16th day).**
+Followers: TikTok **20** (dated 12-18), YT **47** (dated 12-20), FB 2 (dated 12-21), IG 18 (dated 12-06). IG rows keep their 12-08 values.
 **Publishing check (per post, per network, last 3 days + older open items):**
-- **Last 3 days: everything that was scheduled went out, no new failures.** Confirmed with views — TikTok: Trivia Night, You Are Here, Pre-Trip, Ice Fishing, The Conveyor Belt (262), The Doorbell Camera (711); YouTube: **Pre-Trip (1,196 — was unconfirmed yesterday)**, Trivia Night (124), The Conveyor Belt (36 at 9 min).
+- **Last 3 days: everything that was scheduled went out, no new failures.** Confirmed with views — TikTok: Pre-Trip, Ice Fishing, Conveyor Belt, Doorbell Camera, **The Old Year Won't Leave (143)**, **Runaway Ramp (672)**; YouTube: Pre-Trip (1,201), **Conveyor Belt (1,359)**, **The Old Year Won't Leave (597 at ~3 h)**. Metricool has no posts scheduled (getScheduledPosts 12-19..12-25 empty). Denise (TT 10:00, YT 13:15) and Doggy Bag (TT 18:00) go out later today.
 - **STILL FAILED (not re-posted): The Hibachi (12-12), The Rental Counter (12-15), Level Four (12-16 10:00) and Eight Seconds (12-16 18:05) on YouTube** — Buffer "daily posting limit for this channel has been reached". All four TikTok copies are live.
-- **LIVE BUT STUCK on YouTube: Some Assembly Required (7 views), Make a Copy (50), No Receipt (16).** Trivia Night is crawling, not frozen (62 → 124 at ~49 h; a normal Short has 700+).
-- **Not scheduled on YouTube (1-per-24 h cap): Rocky Road, You Are Here, Ice Fishing (the breakout), Doorbell Camera, Runaway Ramp (12-21), Doggy Bag (12-22), The Bouquet (12-23).**
+- **LIVE BUT STUCK on YouTube: Some Assembly Required (7 views), Make a Copy (50), No Receipt (16), Trivia Night (140 at ~76 h).**
+- **Not scheduled on YouTube (1-per-24 h cap): Rocky Road, You Are Here, Ice Fishing (the breakout), Doorbell Camera, Runaway Ramp, Doggy Bag (12-22), The Bouquet (12-23), Drop and Hook (12-24).**
 - **Still UNCONFIRMED: Instagram** — Garbage Day, Backing In, Adult Skate, Counting Sheep and the Karaoke Night repost: "Published" in Metricool, no IG analytics row (IG sync frozen since 12-06).
-- **NOT POSTED to Instagram or Facebook since Counting Sheep (12-08 18:00) — 13 days, 21 episodes (34–54).** Buffer has only TikTok + YouTube linked. Metricool has no posts scheduled; its monthly limit resets 01-01.
+- **NOT POSTED to Instagram or Facebook since Counting Sheep (12-08 18:00) — 14 days, 23 episodes (34–56).** Buffer has only TikTok + YouTube linked. Metricool has no posts scheduled; its monthly limit resets 01-01.
 (Standing notes: IGRE27 retention comes back empty, so "Retention" = avg watch ÷ length. FB reels give no share/save counts; TikTok gives no watch time in Metricool — Buffer does, for every post since 12-15; YT shares and avg watch are the last Metricool values; FB "reach" reads 0 and is ignored.)
 
 | Ep | Title | Style | Length | Posted (CT) | Platform | Views | Reach | Likes | Comments | Shares | Saves | Avg watch | Retention | 3-s hold | Checked |
@@ -58,60 +58,60 @@ Followers: TikTok **20** (dated 12-18), YT **47** (dated 12-20, +2), FB 2 (dated
 | 27 | Let Me Talk to My Manager | very random, car dealership | 98 s | 12-05 18:06 | IG | 1,767 | 1,232 | 88 | 0 | 3 | 1 | 51.6 s | 53% | 73.3% | 12-08 (~61 h) |
 | 28 | The Pickle Jar | very random, kitchen struggle | 90 s | 12-06 10:10 | IG | 1,661 | 1,221 | 81 | 0 | 6 | 0 | 36.0 s | 40% | 81.3% | 12-08 (~45 h) |
 | 29 | Mini Golf | very random, mini golf, Gary | 76 s | 12-06 18:07 | IG | 1,485 | 1,078 | 46 | 0 | 2 | 2 | 31.8 s | 42% | 72.6% | 12-08 (~37 h) |
-| 3 | One Screw |  | 61 s | 11-26 14:04 | TT | 607 | 588 | 46 | 0 | 2 | — | 20.2 s | 33% | — | 12-21 (Buffer read 12-21 00:49, ~587 h) |
-| 5 | Unexpected Goose |  | 46 s | 11-27 14:05 | TT | 108 | 106 | 3 | 0 | 1 | — | 10.1 s | 22% | — | 12-21 (Buffer read 12-21 00:49, ~563 h) |
-| 6 | Haircut |  | 39 s | 11-28 14:03 | TT | 425 | 425 | 39 | 0 | 1 | — | 12.6 s | 32% | — | 12-21 (Buffer read 12-21 00:49, ~539 h) |
-| 7 | The Microwave |  | 38 s | 11-29 14:03 | TT | 94 | 94 | 4 | 0 | 0 | — | 9.2 s | 24% | — | 12-21 (Buffer read 12-21 00:49, ~515 h) |
-| 11 | Thanksgiving |  | 49 s | 11-26 10:10 | TT | 749 | 749 | 56 | 0 | 3 | — | 15.5 s | 32% | — | 12-21 (Buffer read 12-21 00:49, ~591 h) |
-| 14 | Parade Balloon |  | 56 s | 11-26 18:05 | TT | 715 | 699 | 74 | 0 | 3 | — | 16.9 s | 30% | — | 12-21 (Buffer read 12-21 00:49, ~583 h) |
-| 15 | The Stampede |  | 55 s | 11-27 10:08 | TT | 134 | 134 | 9 | 0 | 1 | — | 12.1 s | 22% | — | 12-21 (Buffer read 12-21 00:49, ~567 h) |
-| 16 | Register Four |  | 53 s | 11-27 18:03 | TT | 910 | 905 | 82 | 0 | 13 | — | 20.5 s | 39% | — | 12-21 (Buffer read 12-21 00:49, ~559 h) |
-| 12 | Memory Foam |  | 47 s | 11-28 10:05 | TT | 316 | 300 | 28 | 0 | 1 | — | 17.5 s | 37% | — | 12-21 (Buffer read 12-21 00:49, ~543 h) |
-| 13 | League Night |  | 48 s | 11-28 18:03 | TT | 259 | 250 | 10 | 1 | 2 | — | 15.9 s | 33% | — | 12-21 (Buffer read 12-21 00:49, ~535 h) |
-| 9 | Gas Station Sushi |  | 39 s | 11-29 10:03 | TT | 120 | 108 | 3 | 0 | 2 | — | 9.7 s | 25% | — | 12-21 (Buffer read 12-21 00:49, ~519 h) |
-| 10 | Weather Man |  | 43 s | 11-29 18:03 | TT | 105 | 101 | 5 | 0 | 0 | — | 13.6 s | 32% | — | 12-21 (Buffer read 12-21 00:49, ~511 h) |
-| 8 | Tuesday |  | 39 s | 11-30 10:07 | TT | 285 | 268 | 39 | 1 | 0 | — | 16.3 s | 42% | — | 12-21 (Buffer read 12-21 00:49, ~495 h) |
-| 17 | Christmas Lights |  | 63 s | 11-30 18:05 | TT | 303 | 298 | 19 | 0 | 2 | — | 21.6 s | 34% | — | 12-21 (Buffer read 12-21 00:49, ~487 h) |
-| 18 | On Hold |  | 68 s | 12-01 10:09 | TT | 279 | 259 | 26 | 0 | 2 | — | 23.8 s | 35% | — | 12-21 (Buffer read 12-21 00:49, ~471 h) |
-| 19 | The Bathroom Key |  | 68 s | 12-01 18:05 | TT | 378 | 371 | 51 | 0 | 1 | — | 25.5 s | 38% | — | 12-21 (Buffer read 12-21 00:49, ~463 h) |
-| 20 | Gift Wrap |  | 63 s | 12-02 10:08 | TT | 267 | 261 | 15 | 0 | 0 | — | 21.0 s | 33% | — | 12-21 (Buffer read 12-21 00:49, ~447 h) |
-| 21 | The Drive-Thru |  | 75 s | 12-02 18:04 | TT | 410 | 371 | 44 | 0 | 4 | — | 30.3 s | 40% | — | 12-21 (Buffer read 12-21 00:49, ~439 h) |
-| 22 | The Thermostat |  | 79 s | 12-03 10:08 | TT | 328 | 306 | 38 | 2 | 1 | — | 32.8 s | 41% | — | 12-21 (Buffer read 12-21 00:49, ~423 h) |
-| 24 | The Buffet |  | 86 s | 12-04 10:07 | TT | 271 | 256 | 26 | 0 | 2 | — | 23.4 s | 27% | — | 12-21 (Buffer read 12-21 00:49, ~399 h) |
-| 25 | The Laundromat |  | 111 s | 12-04 18:05 | TT | 296 | 293 | 21 | 0 | 0 | — | 31.0 s | 28% | — | 12-21 (Buffer read 12-21 00:49, ~391 h) |
-| 26 | The Middle Seat |  | 88 s | 12-05 10:04 | TT | 335 | 319 | 32 | 0 | 0 | — | 34.1 s | 39% | — | 12-21 (Buffer read 12-21 00:49, ~375 h) |
-| 27 | Let Me Talk to My Manager |  | 98 s | 12-05 18:04 | TT | 293 | 283 | 26 | 1 | 0 | — | 33.2 s | 34% | — | 12-21 (Buffer read 12-21 00:49, ~367 h) |
-| 28 | The Pickle Jar |  | 90 s | 12-06 10:07 | TT | 337 | 326 | 32 | 0 | 6 | — | 25.1 s | 28% | — | 12-21 (Buffer read 12-21 00:49, ~351 h) |
-| 29 | Mini Golf |  | 76 s | 12-06 18:04 | TT | 406 | 381 | 37 | 0 | 1 | — | 21.6 s | 28% | — | 12-21 (Buffer read 12-21 00:49, ~343 h) |
-| 23 | Karaoke Night |  | 94 s | 12-03 18:07 | TT | 292 | 280 | 25 | 0 | 0 | — | 28.8 s | 31% | — | 12-21 (Buffer read 12-21 00:49, ~415 h) |
-| 30 | Garbage Day |  | 82 s | 12-07 11:15 | TT | 376 | 353 | 42 | 0 | 1 | — | 22.3 s | 27% | — | 12-21 (Buffer read 12-21 00:49, ~326 h) |
-| 31 | Backing In |  | 83 s | 12-07 18:04 | TT | 477 | 445 | 40 | 1 | 3 | — | 36.3 s | 44% | — | 12-21 (Buffer read 12-21 00:49, ~319 h) |
-| 32 | Adult Skate |  | 83 s | 12-08 10:07 | TT | 350 | 327 | 31 | 0 | 0 | — | 25.9 s | 31% | — | 12-21 (Buffer read 12-21 00:49, ~303 h) |
-| 33 | Counting Sheep |  | 70 s | 12-08 18:05 | TT | 328 | 307 | 34 | 1 | 4 | — | 21.9 s | 31% | — | 12-21 (Buffer read 12-21 00:49, ~295 h) |
-| 3 | One Screw |  | 61 s | 11-26 14:04 | YT | 1,290 | — | 27 | 2 | 2 | — | 18 s | 30% | — | 12-21 (Buffer read 12-20 12:04, ~574 h) |
-| 5 | Unexpected Goose |  | 46 s | 11-27 14:05 | YT | 1,166 | — | 16 | 5 | 1 | — | 12 s | 26% | — | 12-21 (Buffer read 12-20 12:04, ~550 h) |
-| 6 | Haircut |  | 39 s | 11-28 14:04 | YT | 1,213 | — | 18 | 0 | 0 | — | 16 s | 41% | — | 12-21 (Buffer read 12-20 12:04, ~526 h) |
-| 7 | The Microwave |  | 38 s | 11-29 14:03 | YT | 1,202 | — | 8 | 1 | 0 | — | 15 s | 39% | — | 12-21 (Buffer read 12-20 12:04, ~502 h) |
-| 11 | Thanksgiving |  | 49 s | 11-26 10:10 | YT | 1,013 | — | 10 | 0 | 1 | — | 18 s | 37% | — | 12-21 (Buffer read 12-20 12:04, ~578 h) |
-| 14 | Parade Balloon |  | 56 s | 11-26 18:05 | YT | 1,170 | — | 26 | 2 | 3 | — | 21 s | 38% | — | 12-21 (Buffer read 12-20 12:04, ~570 h) |
-| 15 | The Stampede |  | 55 s | 11-27 10:09 | YT | 1,221 | — | 24 | 5 | 2 | — | 20 s | 36% | — | 12-21 (Buffer read 12-20 12:04, ~554 h) |
-| 16 | Register Four |  | 53 s | 11-27 18:04 | YT | 1,246 | — | 24 | 0 | 0 | — | 17 s | 32% | — | 12-21 (Buffer read 12-20 12:04, ~546 h) |
-| 12 | Memory Foam |  | 47 s | 11-28 10:05 | YT | 1,212 | — | 7 | 0 | 1 | — | 19 s | 40% | — | 12-21 (Buffer read 12-20 12:04, ~530 h) |
-| 13 | League Night |  | 48 s | 11-28 18:04 | YT | 1,139 | — | 12 | 0 | 1 | — | 32 s | 67% | — | 12-21 (Buffer read 12-20 12:04, ~522 h) |
-| 9 | Gas Station Sushi |  | 39 s | 11-29 10:03 | YT | 1,333 | — | 31 | 0 | 1 | — | 16 s | 41% | — | 12-21 (Buffer read 12-20 12:04, ~506 h) |
-| 10 | Weather Man |  | 43 s | 11-29 18:04 | YT | 1,024 | — | 15 | 1 | 0 | — | 17 s | 40% | — | 12-21 (Buffer read 12-20 12:04, ~498 h) |
-| 8 | Tuesday |  | 39 s | 11-30 10:08 | YT | 1,039 | — | 17 | 0 | 2 | — | 14 s | 36% | — | 12-21 (Buffer read 12-20 12:04, ~482 h) |
-| 17 | Christmas Lights |  | 63 s | 11-30 18:05 | YT | 1,048 | — | 32 | 0 | 2 | — | 21 s | 33% | — | 12-21 (Buffer read 12-20 12:04, ~474 h) |
-| 18 | On Hold |  | 68 s | 12-01 10:10 | YT | 1,069 | — | 15 | 0 | 2 | — | 21 s | 31% | — | 12-21 (Buffer read 12-20 12:04, ~458 h) |
-| 19 | The Bathroom Key |  | 68 s | 12-01 18:07 | YT | 983 | — | 13 | 2 | 0 | — | 23 s | 34% | — | 12-21 (Buffer read 12-20 12:04, ~450 h) |
-| 20 | Gift Wrap |  | 63 s | 12-02 10:09 | YT | 1,065 | — | 12 | 0 | 0 | — | 38 s | 60% | — | 12-21 (Buffer read 12-20 12:04, ~434 h) |
-| 21 | The Drive-Thru |  | 75 s | 12-02 18:04 | YT | 1,018 | — | 30 | 1 | 2 | — | 24 s | 32% | — | 12-21 (Buffer read 12-20 12:04, ~426 h) |
-| 22 | The Thermostat |  | 79 s | 12-03 10:09 | YT | 1,050 | — | 16 | 1 | 2 | — | 26 s | 33% | — | 12-21 (Buffer read 12-20 12:04, ~410 h) |
-| 24 | The Buffet |  | 86 s | 12-04 10:08 | YT | 1,003 | — | 25 | 0 | 0 | — | 23 s | 27% | — | 12-21 (Buffer read 12-20 12:04, ~386 h) |
-| 25 | The Laundromat |  | 111 s | 12-04 18:06 | YT | 1,004 | — | 18 | 0 | 1 | — | 33 s | 30% | — | 12-21 (Buffer read 12-20 12:04, ~378 h) |
-| 26 | The Middle Seat |  | 88 s | 12-05 10:05 | YT | 1,163 | — | 23 | 1 | 1 | — | 25 s | 28% | — | 12-21 (Buffer read 12-20 12:04, ~362 h) |
-| 27 | Let Me Talk to My Manager |  | 98 s | 12-05 18:06 | YT | 1,063 | — | 19 | 1 | 0 | — | 30 s | 31% | — | 12-21 (Buffer read 12-20 12:04, ~354 h) |
-| 23 | Karaoke Night |  | 94 s | 12-03 18:08 | YT | 966 | — | 18 | 0 | 0 | — | 36 s | 38% | — | 12-21 (Buffer read 12-20 12:04, ~402 h) |
+| 3 | One Screw |  | 61 s | 11-26 14:04 | TT | 607 | 588 | 46 | 0 | 2 | — | 20.2 s | 33% | — | 12-22 (Buffer read 12-22 06:51, ~609 h) |
+| 5 | Unexpected Goose |  | 46 s | 11-27 14:05 | TT | 109 | 106 | 3 | 0 | 1 | — | 10.1 s | 22% | — | 12-22 (Buffer read 12-22 06:51, ~585 h) |
+| 6 | Haircut |  | 39 s | 11-28 14:03 | TT | 425 | 425 | 39 | 0 | 1 | — | 12.6 s | 32% | — | 12-22 (Buffer read 12-22 06:51, ~561 h) |
+| 7 | The Microwave |  | 38 s | 11-29 14:03 | TT | 94 | 94 | 4 | 0 | 0 | — | 9.2 s | 24% | — | 12-22 (Buffer read 12-22 06:51, ~537 h) |
+| 11 | Thanksgiving |  | 49 s | 11-26 10:10 | TT | 749 | 749 | 56 | 0 | 3 | — | 15.5 s | 32% | — | 12-22 (Buffer read 12-22 06:51, ~613 h) |
+| 14 | Parade Balloon |  | 56 s | 11-26 18:05 | TT | 715 | 699 | 74 | 0 | 3 | — | 16.9 s | 30% | — | 12-22 (Buffer read 12-22 06:51, ~605 h) |
+| 15 | The Stampede |  | 55 s | 11-27 10:08 | TT | 134 | 134 | 9 | 0 | 1 | — | 12.1 s | 22% | — | 12-22 (Buffer read 12-22 06:51, ~589 h) |
+| 16 | Register Four |  | 53 s | 11-27 18:03 | TT | 910 | 905 | 82 | 0 | 13 | — | 20.5 s | 39% | — | 12-22 (Buffer read 12-22 06:51, ~581 h) |
+| 12 | Memory Foam |  | 47 s | 11-28 10:05 | TT | 316 | 300 | 28 | 0 | 1 | — | 17.5 s | 37% | — | 12-22 (Buffer read 12-22 06:51, ~565 h) |
+| 13 | League Night |  | 48 s | 11-28 18:03 | TT | 259 | 250 | 10 | 1 | 2 | — | 15.9 s | 33% | — | 12-22 (Buffer read 12-22 06:51, ~557 h) |
+| 9 | Gas Station Sushi |  | 39 s | 11-29 10:03 | TT | 120 | 108 | 3 | 0 | 2 | — | 9.7 s | 25% | — | 12-22 (Buffer read 12-22 06:51, ~541 h) |
+| 10 | Weather Man |  | 43 s | 11-29 18:03 | TT | 105 | 102 | 5 | 0 | 0 | — | 13.4 s | 31% | — | 12-22 (Buffer read 12-22 06:51, ~533 h) |
+| 8 | Tuesday |  | 39 s | 11-30 10:07 | TT | 285 | 268 | 39 | 1 | 0 | — | 16.2 s | 42% | — | 12-22 (Buffer read 12-22 06:51, ~517 h) |
+| 17 | Christmas Lights |  | 63 s | 11-30 18:05 | TT | 303 | 298 | 19 | 0 | 2 | — | 21.6 s | 34% | — | 12-22 (Buffer read 12-22 06:51, ~516 h) |
+| 18 | On Hold |  | 68 s | 12-01 10:09 | TT | 279 | 259 | 26 | 0 | 2 | — | 23.8 s | 35% | — | 12-22 (Buffer read 12-22 06:51, ~500 h) |
+| 19 | The Bathroom Key |  | 68 s | 12-01 18:05 | TT | 378 | 371 | 51 | 0 | 1 | — | 25.5 s | 38% | — | 12-22 (Buffer read 12-22 06:51, ~492 h) |
+| 20 | Gift Wrap |  | 63 s | 12-02 10:08 | TT | 267 | 261 | 15 | 0 | 0 | — | 21.0 s | 33% | — | 12-22 (Buffer read 12-22 06:51, ~476 h) |
+| 21 | The Drive-Thru |  | 75 s | 12-02 18:04 | TT | 411 | 371 | 44 | 0 | 4 | — | 30.3 s | 40% | — | 12-22 (Buffer read 12-22 06:51, ~468 h) |
+| 22 | The Thermostat |  | 79 s | 12-03 10:08 | TT | 328 | 306 | 38 | 2 | 1 | — | 32.8 s | 41% | — | 12-22 (Buffer read 12-22 06:51, ~452 h) |
+| 24 | The Buffet |  | 86 s | 12-04 10:07 | TT | 271 | 256 | 26 | 0 | 2 | — | 23.4 s | 27% | — | 12-22 (Buffer read 12-22 06:51, ~428 h) |
+| 25 | The Laundromat |  | 111 s | 12-04 18:05 | TT | 296 | 293 | 21 | 0 | 0 | — | 31.0 s | 28% | — | 12-22 (Buffer read 12-22 06:51, ~420 h) |
+| 26 | The Middle Seat |  | 88 s | 12-05 10:04 | TT | 336 | 319 | 32 | 0 | 0 | — | 34.1 s | 39% | — | 12-22 (Buffer read 12-22 06:51, ~404 h) |
+| 27 | Let Me Talk to My Manager |  | 98 s | 12-05 18:04 | TT | 293 | 283 | 26 | 1 | 0 | — | 33.2 s | 34% | — | 12-22 (Buffer read 12-22 06:51, ~396 h) |
+| 28 | The Pickle Jar |  | 90 s | 12-06 10:07 | TT | 338 | 326 | 32 | 0 | 6 | — | 25.1 s | 28% | — | 12-22 (Buffer read 12-22 06:51, ~380 h) |
+| 29 | Mini Golf |  | 76 s | 12-06 18:04 | TT | 406 | 381 | 37 | 0 | 1 | — | 21.6 s | 28% | — | 12-22 (Buffer read 12-22 06:51, ~372 h) |
+| 23 | Karaoke Night |  | 94 s | 12-03 18:07 | TT | 292 | 280 | 25 | 0 | 0 | — | 28.8 s | 31% | — | 12-22 (Buffer read 12-22 06:51, ~444 h) |
+| 30 | Garbage Day |  | 82 s | 12-07 11:15 | TT | 377 | 353 | 42 | 0 | 1 | — | 22.3 s | 27% | — | 12-22 (Buffer read 12-22 06:51, ~355 h) |
+| 31 | Backing In |  | 83 s | 12-07 18:04 | TT | 480 | 449 | 40 | 1 | 3 | — | 36.2 s | 44% | — | 12-22 (Buffer read 12-22 06:51, ~348 h) |
+| 32 | Adult Skate |  | 83 s | 12-08 10:07 | TT | 350 | 327 | 31 | 0 | 0 | — | 25.9 s | 31% | — | 12-22 (Buffer read 12-22 06:51, ~332 h) |
+| 33 | Counting Sheep |  | 70 s | 12-08 18:05 | TT | 328 | 307 | 34 | 1 | 4 | — | 21.9 s | 31% | — | 12-22 (Buffer read 12-22 06:51, ~324 h) |
+| 3 | One Screw |  | 61 s | 11-26 14:04 | YT | 1,290 | — | 27 | 2 | 2 | — | 18 s | 30% | — | 12-22 (Buffer read 12-21 15:36, ~601 h) |
+| 5 | Unexpected Goose |  | 46 s | 11-27 14:05 | YT | 1,166 | — | 16 | 5 | 1 | — | 12 s | 26% | — | 12-22 (Buffer read 12-21 15:36, ~577 h) |
+| 6 | Haircut |  | 39 s | 11-28 14:04 | YT | 1,213 | — | 18 | 0 | 0 | — | 16 s | 41% | — | 12-22 (Buffer read 12-21 15:36, ~553 h) |
+| 7 | The Microwave |  | 38 s | 11-29 14:03 | YT | 1,202 | — | 8 | 1 | 0 | — | 15 s | 39% | — | 12-22 (Buffer read 12-21 15:36, ~529 h) |
+| 11 | Thanksgiving |  | 49 s | 11-26 10:10 | YT | 1,013 | — | 10 | 0 | 1 | — | 18 s | 37% | — | 12-22 (Buffer read 12-21 15:36, ~605 h) |
+| 14 | Parade Balloon |  | 56 s | 11-26 18:05 | YT | 1,170 | — | 26 | 2 | 3 | — | 21 s | 38% | — | 12-22 (Buffer read 12-21 15:36, ~597 h) |
+| 15 | The Stampede |  | 55 s | 11-27 10:09 | YT | 1,221 | — | 24 | 5 | 2 | — | 20 s | 36% | — | 12-22 (Buffer read 12-21 15:36, ~581 h) |
+| 16 | Register Four |  | 53 s | 11-27 18:04 | YT | 1,246 | — | 24 | 0 | 0 | — | 17 s | 32% | — | 12-22 (Buffer read 12-21 15:36, ~573 h) |
+| 12 | Memory Foam |  | 47 s | 11-28 10:05 | YT | 1,212 | — | 7 | 0 | 1 | — | 19 s | 40% | — | 12-22 (Buffer read 12-21 15:36, ~557 h) |
+| 13 | League Night |  | 48 s | 11-28 18:04 | YT | 1,139 | — | 12 | 0 | 1 | — | 32 s | 67% | — | 12-22 (Buffer read 12-21 15:36, ~549 h) |
+| 9 | Gas Station Sushi |  | 39 s | 11-29 10:03 | YT | 1,333 | — | 31 | 0 | 1 | — | 16 s | 41% | — | 12-22 (Buffer read 12-21 15:36, ~533 h) |
+| 10 | Weather Man |  | 43 s | 11-29 18:04 | YT | 1,024 | — | 15 | 1 | 0 | — | 17 s | 40% | — | 12-22 (Buffer read 12-21 15:36, ~525 h) |
+| 8 | Tuesday |  | 39 s | 11-30 10:08 | YT | 1,039 | — | 17 | 0 | 2 | — | 14 s | 36% | — | 12-22 (Buffer read 12-21 15:36, ~509 h) |
+| 17 | Christmas Lights |  | 63 s | 11-30 18:05 | YT | 1,048 | — | 32 | 0 | 2 | — | 21 s | 33% | — | 12-22 (Buffer read 12-21 15:36, ~501 h) |
+| 18 | On Hold |  | 68 s | 12-01 10:10 | YT | 1,070 | — | 15 | 0 | 2 | — | 21 s | 31% | — | 12-22 (Buffer read 12-21 15:36, ~485 h) |
+| 19 | The Bathroom Key |  | 68 s | 12-01 18:07 | YT | 983 | — | 13 | 2 | 0 | — | 23 s | 34% | — | 12-22 (Buffer read 12-21 15:36, ~477 h) |
+| 20 | Gift Wrap |  | 63 s | 12-02 10:09 | YT | 1,065 | — | 12 | 0 | 0 | — | 38 s | 60% | — | 12-22 (Buffer read 12-21 15:36, ~461 h) |
+| 21 | The Drive-Thru |  | 75 s | 12-02 18:04 | YT | 1,018 | — | 30 | 1 | 2 | — | 24 s | 32% | — | 12-22 (Buffer read 12-21 15:36, ~453 h) |
+| 22 | The Thermostat |  | 79 s | 12-03 10:09 | YT | 1,050 | — | 16 | 1 | 2 | — | 26 s | 33% | — | 12-22 (Buffer read 12-21 15:36, ~437 h) |
+| 24 | The Buffet |  | 86 s | 12-04 10:08 | YT | 1,003 | — | 25 | 0 | 0 | — | 23 s | 27% | — | 12-22 (Buffer read 12-21 15:36, ~413 h) |
+| 25 | The Laundromat |  | 111 s | 12-04 18:06 | YT | 1,004 | — | 18 | 0 | 1 | — | 33 s | 30% | — | 12-22 (Buffer read 12-21 15:36, ~405 h) |
+| 26 | The Middle Seat |  | 88 s | 12-05 10:05 | YT | 1,163 | — | 23 | 1 | 1 | — | 25 s | 28% | — | 12-22 (Buffer read 12-21 15:36, ~389 h) |
+| 27 | Let Me Talk to My Manager |  | 98 s | 12-05 18:06 | YT | 1,063 | — | 19 | 1 | 0 | — | 30 s | 31% | — | 12-22 (Buffer read 12-21 15:36, ~381 h) |
+| 23 | Karaoke Night |  | 94 s | 12-03 18:08 | YT | 966 | — | 18 | 0 | 0 | — | 36 s | 38% | — | 12-22 (Buffer read 12-21 15:36, ~429 h) |
 | 3 | One Screw |  | 61 s | 11-26 14:03 | FB | 302 | — | 2 | 0 | — | — | 9 s | 15% | — | 12-11 (~353 h) |
 | 5 | Unexpected Goose |  | 46 s | 11-27 14:04 | FB | 215 | — | 5 | 0 | — | — | 8 s | 17% | — | 12-11 (~329 h) |
 | 6 | Haircut |  | 39 s | 11-28 14:02 | FB | 185 | — | 0 | 0 | — | — | 3 s | 8% | — | 12-11 (~305 h) |
@@ -143,62 +143,66 @@ Followers: TikTok **20** (dated 12-18), YT **47** (dated 12-20, +2), FB 2 (dated
 | 32 | Adult Skate |  | 83 s | 12-08 10:06 | FB | 6 (stuck) | — | 0 | 0 | — | — | 1 s | 1% | — | 12-17 (~214 h) |
 | 33 | Counting Sheep |  | 70 s | 12-08 18:03 | FB | 232 | — | 0 | 0 | — | — | 11 s | 16% | — | 12-17 (~206 h) |
 | 23 | Karaoke Night (IG repost) | | 94 s | 12-07 14:00 | IG | **UNCONFIRMED** — "Published", no IG row at ~186 h (IG synced only through 12-06) | | | | | | | | | 12-15 |
-| 28 | The Pickle Jar |  | 90 s | 12-06 10:08 | YT | 1,067 | — | 24 | 1 | — | — | — | — | — | 12-21 (Buffer read 12-20 12:04, ~338 h) |
-| 29 | Mini Golf |  | 76 s | 12-06 18:05 | YT | 1,100 | — | 21 | 0 | — | — | — | — | — | 12-21 (Buffer read 12-20 12:04, ~330 h) |
-| 30 | Garbage Day |  | 82 s | 12-07 11:17 | YT | 688 | — | 20 | 1 | — | — | — | — | — | 12-21 (Buffer read 12-20 12:04, ~313 h) |
-| 31 | Backing In |  | 83 s | 12-07 18:05 | YT | 1,048 | — | 28 | 0 | — | — | — | — | — | 12-21 (Buffer read 12-20 12:04, ~306 h) |
-| 32 | Adult Skate |  | 83 s | 12-08 10:07 | YT | 944 | — | 17 | 1 | — | — | — | — | — | 12-21 (Buffer read 12-20 12:04, ~290 h) |
-| 33 | Counting Sheep |  | 70 s | 12-08 18:05 | YT | 1,025 | — | 18 | 2 | — | — | — | — | — | 12-21 (Buffer read 12-20 12:04, ~282 h) |
+| 28 | The Pickle Jar |  | 90 s | 12-06 10:08 | YT | 1,067 | — | 24 | 1 | — | — | — | — | — | 12-22 (Buffer read 12-21 15:36, ~365 h) |
+| 29 | Mini Golf |  | 76 s | 12-06 18:05 | YT | 1,100 | — | 21 | 0 | — | — | — | — | — | 12-22 (Buffer read 12-21 15:36, ~357 h) |
+| 30 | Garbage Day |  | 82 s | 12-07 11:17 | YT | 688 | — | 20 | 1 | — | — | — | — | — | 12-22 (Buffer read 12-21 15:36, ~340 h) |
+| 31 | Backing In |  | 83 s | 12-07 18:05 | YT | 1,048 | — | 28 | 0 | — | — | — | — | — | 12-22 (Buffer read 12-21 15:36, ~333 h) |
+| 32 | Adult Skate |  | 83 s | 12-08 10:07 | YT | 944 | — | 17 | 1 | — | — | — | — | — | 12-22 (Buffer read 12-21 15:36, ~317 h) |
+| 33 | Counting Sheep |  | 70 s | 12-08 18:05 | YT | 1,025 | — | 18 | 2 | — | — | — | — | — | 12-22 (Buffer read 12-21 15:36, ~309 h) |
 | 30–33 | Garbage Day, Backing In, Adult Skate, Counting Sheep | | 70–83 s | 12-07, 12-08 | IG | **UNCONFIRMED on IG** — "Published" with links, no IG row (IG reels not synced past 12-06); live on TT, YT and FB (rows above) | | | | | | | | | 12-15 |
-| 34 | Late Checkout | very random, motel checkout (Reno) | 93 s | 12-10 18:01 (Buffer) | TT | 288 | 277 | 26 | 0 | 1 | — | 29.9 s | 32% | — | 12-21 (Buffer read 12-21 00:49, ~247 h) |
-| 34 | Late Checkout |  | 93 s | 12-10 18:00 (Buffer) | YT | 1,016 | — | 41 | 0 | — | — | — | — | — | 12-21 (Buffer read 12-20 12:04, ~234 h) |
-| 35 | The Paint Counter | very random, home store paint counter | 86 s | 12-11 10:05 (Buffer) | TT | 255 | 243 | 12 | 0 | 0 | — | 26.0 s | 30% | — | 12-21 (Buffer read 12-21 00:49, ~231 h) |
-| 35 | The Paint Counter |  | 86 s | 12-11 10:03 (Buffer) | YT | 346 | — | 8 | 0 | — | — | — | — | — | 12-21 (Buffer read 12-20 12:04, ~218 h) |
-| 36 | White Elephant | trucking-company party, Gary | 90 s | 12-11 18:03 (Buffer) | TT | 276 | 261 | 23 | 0 | 0 | — | 25.0 s | 28% | — | 12-21 (Buffer read 12-21 00:49, ~223 h) |
-| 36 | White Elephant |  | 90 s | 12-11 18:02 (Buffer) | YT | 604 | — | 11 | 0 | — | — | — | — | — | 12-21 (Buffer read 12-20 12:04, ~210 h) |
-| 37 | Bingo Night | VFW bingo night (Dubuque) | 97 s | 12-12 10:05 (Buffer) | TT | 317 | 292 | 32 | 0 | 0 | — | 27.9 s | 29% | — | 12-21 (Buffer read 12-21 00:49, ~207 h) |
-| 37 | Bingo Night |  | 97 s | 12-12 10:03 (Buffer) | YT | 832 | — | 21 | 0 | — | — | — | — | — | 12-21 (Buffer read 12-20 12:04, ~194 h) |
-| 38 | The Hibachi | birthday dinner out, food outing | 106 s | 12-12 18:03 (Buffer) | TT | 312 | 290 | 29 | 0 | 2 | — | 21.5 s | 20% | — | 12-21 (Buffer read 12-21 00:49, ~199 h) |
+| 34 | Late Checkout | very random, motel checkout (Reno) | 93 s | 12-10 18:01 (Buffer) | TT | 293 | 277 | 26 | 0 | 1 | — | 29.8 s | 32% | — | 12-22 (Buffer read 12-22 06:51, ~276 h) |
+| 34 | Late Checkout |  | 93 s | 12-10 18:00 (Buffer) | YT | 1,016 | — | 41 | 0 | — | — | — | — | — | 12-22 (Buffer read 12-21 15:36, ~261 h) |
+| 35 | The Paint Counter | very random, home store paint counter | 86 s | 12-11 10:05 (Buffer) | TT | 255 | 243 | 12 | 0 | 0 | — | 26.0 s | 30% | — | 12-22 (Buffer read 12-22 06:51, ~260 h) |
+| 35 | The Paint Counter |  | 86 s | 12-11 10:03 (Buffer) | YT | 346 | — | 8 | 0 | — | — | — | — | — | 12-22 (Buffer read 12-21 15:36, ~245 h) |
+| 36 | White Elephant | trucking-company party, Gary | 90 s | 12-11 18:03 (Buffer) | TT | 277 | 262 | 23 | 0 | 0 | — | 24.9 s | 28% | — | 12-22 (Buffer read 12-22 06:51, ~252 h) |
+| 36 | White Elephant |  | 90 s | 12-11 18:02 (Buffer) | YT | 604 | — | 11 | 0 | — | — | — | — | — | 12-22 (Buffer read 12-21 15:36, ~237 h) |
+| 37 | Bingo Night | VFW bingo night (Dubuque) | 97 s | 12-12 10:05 (Buffer) | TT | 317 | 292 | 32 | 0 | 0 | — | 26.9 s | 28% | — | 12-22 (Buffer read 12-22 06:51, ~236 h) |
+| 37 | Bingo Night |  | 97 s | 12-12 10:03 (Buffer) | YT | 833 | — | 21 | 0 | — | — | — | — | — | 12-22 (Buffer read 12-21 15:36, ~221 h) |
+| 38 | The Hibachi | birthday dinner out, food outing | 106 s | 12-12 18:03 (Buffer) | TT | 312 | 290 | 29 | 0 | 2 | — | 20.6 s | 19% | — | 12-22 (Buffer read 12-22 06:51, ~228 h) |
 | 38 | The Hibachi | | 106 s | 12-12 18:00 (Buffer) | YT | **FAILED** — Buffer "daily posting limit for this channel has been reached"; still not on YouTube (not re-posted yet) | | | | | | | | | 12-15 |
-| 39 | Some Assembly Required | flat-pack furniture at home | 99 s | 12-13 10:06 (Buffer) | TT | 291 | 281 | 18 | 0 | 1 | — | 22.7 s | 23% | — | 12-21 (Buffer read 12-21 00:49, ~183 h) |
-| 39 | Some Assembly Required |  | 99 s | 12-13 10:03 (Buffer) | YT | 7 (stuck) | — | 1 | 0 | — | — | — | — | — | 12-21 (Buffer read 12-20 12:04, ~170 h) |
-| 40 | The Mall Santa | mall Santa line, holiday outing | 113 s | 12-13 18:03 (Buffer) | TT | 336 | 305 | 28 | 1 | 2 | — | 25.8 s | 23% | — | 12-21 (Buffer read 12-21 00:49, ~175 h) |
-| 40 | The Mall Santa |  | 113 s | 12-13 18:02 (Buffer) | YT | 986 | — | 19 | 2 | — | — | — | — | — | 12-21 (Buffer read 12-20 12:04, ~162 h) |
-| 41 | The Christmas Card |  | 112 s | 12-14 10:06 (Buffer) | TT | 276 | 255 | 23 | 0 | 0 | — | 24.2 s | 22% | — | 12-21 (Buffer read 12-21 00:49, ~159 h) |
-| 41 | The Christmas Card |  | 112 s | 12-14 10:05 (Buffer) | YT | 702 | — | 13 | 1 | — | — | — | — | — | 12-21 (Buffer read 12-20 12:04, ~146 h) |
-| 42 | The Ladder |  | 102 s | 12-14 18:04 (Buffer) | TT | 265 | 258 | 24 | 0 | 2 | — | 34.8 s | 34% | — | 12-21 (Buffer read 12-21 00:49, ~151 h) |
-| 42 | The Ladder |  | 102 s | 12-14 18:02 (Buffer) | YT | 1,046 | — | 16 | 0 | — | — | — | — | — | 12-21 (Buffer read 12-20 12:04, ~138 h) |
-| 43 | The Rental Counter | very random, airport rental counter | 126 s | 12-15 10:08 (Buffer) | TT | 285 | 270 | 23 | 0 | 1 | — | 38.4 s | 30% | — | 12-21 (Buffer read 12-21 00:49, ~135 h) |
+| 39 | Some Assembly Required | flat-pack furniture at home | 99 s | 12-13 10:06 (Buffer) | TT | 291 | 281 | 18 | 0 | 1 | — | 22.7 s | 23% | — | 12-22 (Buffer read 12-22 06:51, ~212 h) |
+| 39 | Some Assembly Required |  | 99 s | 12-13 10:03 (Buffer) | YT | 7 | — | 1 | 0 | — | — | — | — | — | 12-22 (Buffer read 12-21 15:36, ~197 h) |
+| 40 | The Mall Santa | mall Santa line, holiday outing | 113 s | 12-13 18:03 (Buffer) | TT | 337 | 305 | 29 | 1 | 2 | — | 25.8 s | 23% | — | 12-22 (Buffer read 12-22 06:51, ~204 h) |
+| 40 | The Mall Santa |  | 113 s | 12-13 18:02 (Buffer) | YT | 986 | — | 19 | 2 | — | — | — | — | — | 12-22 (Buffer read 12-21 15:36, ~189 h) |
+| 41 | The Christmas Card |  | 112 s | 12-14 10:06 (Buffer) | TT | 277 | 256 | 23 | 0 | 0 | — | 24.2 s | 22% | — | 12-22 (Buffer read 12-22 06:51, ~188 h) |
+| 41 | The Christmas Card |  | 112 s | 12-14 10:05 (Buffer) | YT | 702 | — | 13 | 1 | — | — | — | — | — | 12-22 (Buffer read 12-21 15:36, ~173 h) |
+| 42 | The Ladder |  | 102 s | 12-14 18:04 (Buffer) | TT | 266 | 259 | 24 | 0 | 2 | — | 34.8 s | 34% | — | 12-22 (Buffer read 12-22 06:51, ~180 h) |
+| 42 | The Ladder |  | 102 s | 12-14 18:02 (Buffer) | YT | 1,047 | — | 16 | 0 | — | — | — | — | — | 12-22 (Buffer read 12-21 15:36, ~165 h) |
+| 43 | The Rental Counter | very random, airport rental counter | 126 s | 12-15 10:08 (Buffer) | TT | 286 | 271 | 23 | 0 | 1 | — | 38.7 s | 31% | — | 12-22 (Buffer read 12-22 06:51, ~164 h) |
 | 43 | The Rental Counter | | 126 s | 12-15 10:00 (Buffer) | YT | **FAILED** — Buffer "daily posting limit for this channel has been reached"; not on YouTube, not re-posted | | | | | | | | | 12-16 |
-| 44 | Make a Copy | very random, key counter at the hardware store | 111 s | 12-15 18:04 (Buffer) | TT | 322 | 306 | 42 | 0 | 0 | — | 32.9 s | 30% | — | 12-21 (Buffer read 12-21 00:49, ~127 h) |
-| 44 | Make a Copy |  | 111 s | 12-15 18:05 (Buffer) | YT | 50 (stuck) | — | 1 | 0 | — | — | — | — | — | 12-21 (Buffer read 12-20 12:04, ~114 h) |
-| 45 | Level Four | very random, lost in the mall parking garage (Knoxville) | 90 s | 12-16 10:08 (Buffer) | TT | 468 | 426 | 51 | 0 | 10 | — | 31.6 s | 35% | — | 12-21 (Buffer read 12-21 00:49, ~111 h) |
+| 44 | Make a Copy | very random, key counter at the hardware store | 111 s | 12-15 18:04 (Buffer) | TT | 324 | 307 | 42 | 0 | 0 | — | 34.6 s | 31% | — | 12-22 (Buffer read 12-22 06:51, ~156 h) |
+| 44 | Make a Copy |  | 111 s | 12-15 18:05 (Buffer) | YT | 50 | — | 1 | 0 | — | — | — | — | — | 12-22 (Buffer read 12-21 15:36, ~141 h) |
+| 45 | Level Four | very random, lost in the mall parking garage (Knoxville) | 90 s | 12-16 10:08 (Buffer) | TT | 471 | 427 | 51 | 0 | 10 | — | 31.8 s | 35% | — | 12-22 (Buffer read 12-22 06:51, ~140 h) |
 | 45 | Level Four | | 90 s | 12-16 10:00 (Buffer) | YT | **FAILED** — Buffer "daily posting limit for this channel has been reached"; not on YouTube, not re-posted | | | | | | | | | 12-17 |
-| 46 | Eight Seconds | very random, honky-tonk mechanical bull, Gary | 107 s | 12-16 18:05 (Buffer) | TT | 431 | 398 | 51 | 0 | 2 | — | 45.2 s | 42% | — | 12-21 (Buffer read 12-21 00:49, ~103 h) |
+| 46 | Eight Seconds | very random, honky-tonk mechanical bull, Gary | 107 s | 12-16 18:05 (Buffer) | TT | 433 | 404 | 51 | 0 | 2 | — | 45.1 s | 42% | — | 12-22 (Buffer read 12-22 06:51, ~132 h) |
 | 46 | Eight Seconds | | 107 s | 12-16 18:05 (Buffer) | YT | **FAILED** — Buffer "daily posting limit for this channel has been reached"; not on YouTube, not re-posted | | | | | | | | | 12-17 |
-| 47 | No Receipt | very random, store returns desk (Kalamazoo) | 109 s | 12-17 10:08 (Buffer) | TT | 240 | 229 | 18 | 0 | 0 | — | 34.7 s | 32% | — | 12-21 (Buffer read 12-21 00:49, ~87 h) |
-| 47 | No Receipt |  | 109 s | 12-17 10:11 (Buffer) | YT | 16 (stuck) | — | 2 | 0 | — | — | — | — | — | 12-21 (Buffer read 12-20 12:04, ~74 h) |
-| 48 | Rocky Road | trucking on the road, reefer breakdown (Yuma) — experiment 7 | 100 s | 12-17 18:04 (Buffer) | TT | 444 | 420 | 27 | 0 | 6 | — | 24.2 s | 24% | — | 12-21 (Buffer read 12-21 00:49, ~79 h) |
+| 47 | No Receipt | very random, store returns desk (Kalamazoo) | 109 s | 12-17 10:08 (Buffer) | TT | 240 | 230 | 18 | 0 | 0 | — | 34.7 s | 32% | — | 12-22 (Buffer read 12-22 06:51, ~116 h) |
+| 47 | No Receipt |  | 109 s | 12-17 10:11 (Buffer) | YT | 16 | — | 2 | 0 | — | — | — | — | — | 12-22 (Buffer read 12-21 15:36, ~101 h) |
+| 48 | Rocky Road | trucking on the road, reefer breakdown (Yuma) — experiment 7 | 100 s | 12-17 18:04 (Buffer) | TT | 444 | 424 | 27 | 0 | 6 | — | 24.2 s | 24% | — | 12-22 (Buffer read 12-22 06:51, ~108 h) |
 | 48 | Rocky Road | | 100 s | — | YT | not scheduled (1 Short per 24 h) | | | | | | | | | 12-18 |
-| 49 | Trivia Night | very random, bar trivia night out vs raccoon champs (Missoula), Gary | 108 s | 12-18 10:08 (Buffer) | TT | 762 | 697 | 77 | 0 | 3 | — | 35.6 s | 33% | — | 12-21 (Buffer read 12-21 00:49, ~63 h) |
-| 49 | Trivia Night |  | 108 s | 12-18 10:45 (Buffer) | YT | 124 (low) | — | 2 | 0 | — | — | — | — | — | 12-21 (Buffer read 12-20 12:04, ~49 h) |
-| 50 | You Are Here | trucking, rest-area map at 4 AM (Elko) — experiment 7 | 116 s | 12-18 18:04 (Buffer) | TT | 335 | 271 | 33 | 0 | 4 | — | 43.6 s | 38% | — | 12-21 (Buffer read 12-21 00:49, ~55 h) |
+| 49 | Trivia Night | very random, bar trivia night out vs raccoon champs (Missoula), Gary | 108 s | 12-18 10:08 (Buffer) | TT | 762 | 704 | 77 | 0 | 3 | — | 35.6 s | 33% | — | 12-22 (Buffer read 12-22 06:51, ~92 h) |
+| 49 | Trivia Night |  | 108 s | 12-18 10:45 (Buffer) | YT | 140 | — | 2 | 0 | — | — | — | — | — | 12-22 (Buffer read 12-21 15:36, ~76 h) |
+| 50 | You Are Here | trucking, rest-area map at 4 AM (Elko) — experiment 7 | 116 s | 12-18 18:04 (Buffer) | TT | 338 | 311 | 33 | 0 | 4 | — | 43.4 s | 37% | — | 12-22 (Buffer read 12-22 06:51, ~84 h) |
 | 50 | You Are Here | | 116 s | — | YT | not scheduled (1 Short per 24 h) | | | | | | | | | 12-19 |
-| 51 | Pre-Trip | trucking, pre-trip walkaround (Lubbock) — experiment 7 | 112 s | 12-19 10:06 (Buffer) | TT | 439 | 271 | 45 | 1 | 11 | — | 59.6 s | 53% | — | 12-21 (Buffer read 12-21 00:49, ~39 h) |
-| 51 | Pre-Trip |  | 112 s | 12-19 11:20 (Buffer) | YT | **1,196** | — | 33 | 0 | — | — | — | — | — | 12-21 (Buffer read 12-20 12:04, ~25 h) |
-| 52 | Ice Fishing | outing, ice-fishing shack on Mille Lacs, whole lake parties in the shack, Gary | 104 s | 12-19 18:03 (Buffer) | TT | **4,060** | — | 323 | 4 | **113** | — | 34.8 s | 33% | — | 12-21 (Buffer read 12-21 00:49, ~31 h) |
+| 51 | Pre-Trip | trucking, pre-trip walkaround (Lubbock) — experiment 7 | 112 s | 12-19 10:06 (Buffer) | TT | 450 | 399 | 47 | 1 | 11 | — | 59.0 s | 53% | — | 12-22 (Buffer read 12-22 06:51, ~68 h) |
+| 51 | Pre-Trip |  | 112 s | 12-19 11:20 (Buffer) | YT | 1,201 | — | 34 | 0 | — | — | — | — | — | 12-22 (Buffer read 12-21 15:36, ~52 h) |
+| 52 | Ice Fishing | outing, ice-fishing shack on Mille Lacs, whole lake parties in the shack, Gary | 104 s | 12-19 18:03 (Buffer) | TT | 4,294 | 3,496 | 341 | 4 | 118 | — | 34.4 s | 33% | — | 12-22 (Buffer read 12-22 06:51, ~60 h) |
 | 52 | Ice Fishing | | 104 s | — | YT | not scheduled (1 Short per 24 h) | | | | | | | | | 12-20 |
-| 53 | The Conveyor Belt | food outing, conveyor-belt sushi (Des Moines) — experiment 6 | 108 s | 12-20 10:06 (Buffer) | TT | 262 | — | 23 | 0 | 0 | — | 29.1 s | 27% | — | 12-21 (Buffer read 12-21 00:49, ~15 h — too early) |
-| 53 | The Conveyor Belt |  | 108 s | 12-20 11:55 (Buffer) | YT | 36 | — | 0 | 0 | — | — | — | — | — | 12-21 (Buffer read 12-20 12:04, 9 min after posting — live, too early) |
-| 54 | The Doorbell Camera | very random, at home at midnight, porch turns into a nightclub, goose cameo | 99 s | 12-20 18:03 (Buffer) | TT | **711** | — | 57 | 0 | 5 | — | 23.9 s | 24% | — | 12-21 (Buffer read 12-21 00:49, ~7 h — too early; 2nd-fastest TikTok start) |
+| 53 | The Conveyor Belt | food outing, conveyor-belt sushi (Des Moines) — experiment 6 | 108 s | 12-20 10:06 (Buffer) | TT | 263 | 246 | 23 | 0 | 0 | — | 29.0 s | 27% | — | 12-22 (Buffer read 12-22 06:51, ~44 h) |
+| 53 | The Conveyor Belt |  | 108 s | 12-20 11:55 (Buffer) | YT | 1,359 | — | 32 | 1 | — | — | — | — | — | 12-22 (Buffer read 12-21 15:36, ~27 h) |
+| 54 | The Doorbell Camera | very random, at home at midnight, porch turns into a nightclub, goose cameo | 99 s | 12-20 18:03 (Buffer) | TT | 748 | — | 58 | 0 | 5 | — | 23.5 s | 24% | — | 12-22 (Buffer read 12-22 06:51, ~36 h) |
 | 54 | The Doorbell Camera | | 99 s | — | YT | not scheduled (1 Short per 24 h) | | | | | | | | | 12-21 |
-| 55–61 | The Old Year Won't Leave → On Your Head | | — | 12-21 10:00 → 12-24 10:00 (Buffer) | TT, YT | scheduled (TT + YT: Old Year 10:00 + 12:30 today, Denise 12-22 + 13:15, Tarp It 12-23 + 14:00, On Your Head 12-24 + 14:45; TT only: Runaway Ramp 18:00 today, Doggy Bag 12-22, The Bouquet 12-23) | | | | | | | | | 12-21 |
+| 55 | The Old Year Won't Leave | night out, New Year's party (Yakima), one setting, Gary | 96 s | 12-21 10:08 (Buffer) | TT | 143 | — | 6 | 0 | 0 | — | 22.4 s | 23% | — | 12-22 (Buffer read 12-22 06:51, ~21 h — too early, but the weakest TikTok start since 12-10) |
+| 55 | The Old Year Won't Leave |  | 96 s | 12-21 12:32 (Buffer) | YT | **597** | — | 15 | 0 | — | — | — | — | — | 12-22 (Buffer read 12-21 15:36, ~3 h — too early; fastest Short start measured) |
+| 56 | Runaway Ramp | trucking + very random, runaway truck ramp (Grand Junction) | 87 s | 12-21 18:04 (Buffer) | TT | **672** | — | 95 | 0 | 2 | — | 31.7 s | 36% | — | 12-22 (Buffer read 12-22 06:51, ~13 h — too early; 3rd-fastest TikTok start) |
+| 56 | Runaway Ramp | | 87 s | — | YT | not scheduled (1 Short per 24 h) | | | | | | | | | 12-22 |
+| 57–63 | Denise → Chili Cook-Off | | — | 12-22 10:00 → 12-25 10:00 (Buffer) | TT, YT | scheduled (TT + YT: Denise 10:00 today + 13:15, Tarp It 12-23 + 14:00, On Your Head 12-24 + 14:45, Chili Cook-Off 12-25 + 15:30; TT only: Doggy Bag 18:00 today, The Bouquet 12-23, Drop and Hook 12-24) | | | | | | | | | 12-22 |
 
-**All-platform views (platforms with data, 12-21):** Register Four 4,421 · **Ice Fishing 4,060 (TT, ~31 h)** · One Screw 3,884 · Parade Balloon 3,555 · The Bathroom Key 3,555 · The Thermostat 3,432 · The Middle Seat 3,397 · Let Me Talk to My Manager 3,336 · Thanksgiving 3,312 · The Pickle Jar 3,276 · The Drive-Thru 3,242 · Mini Golf 3,240 · Haircut 3,206 · The Laundromat 3,173 · League Night 3,158 · Memory Foam 3,154 · Gas Station Sushi 3,119 · The Buffet 3,050 · Gift Wrap 3,041 · Unexpected Goose 2,958 · Tuesday 2,943 · The Microwave 2,908 · On Hold 2,892 · The Stampede 2,858 · Christmas Lights 2,716 · Weather Man 2,678 · Backing In 1,737 (TT+YT+FB) · Pre-Trip 1,635 (TT+YT) · Counting Sheep 1,585 (TT+YT+FB) · Karaoke Night 1,457 (TT+YT+FB) · The Mall Santa 1,322 (TT+YT) · The Ladder 1,311 (TT+YT) · Late Checkout 1,304 (TT+YT) · Adult Skate 1,300 (TT+YT+FB) · Garbage Day 1,280 (TT+YT+FB) · Bingo Night 1,149 (TT+YT) · The Christmas Card 978 (TT+YT) · Trivia Night 886 (TT+YT) · White Elephant 880 (TT+YT) · The Doorbell Camera 711 (TT, ~7 h) · The Paint Counter 601 (TT+YT) · Level Four 468 (TT) · Rocky Road 444 (TT) · Eight Seconds 431 (TT) · Make a Copy 372 (TT+YT) · You Are Here 335 (TT) · The Hibachi 312 (TT) · Some Assembly Required 298 (TT+YT) · The Conveyor Belt 298 (TT+YT, ~15 h) · The Rental Counter 285 (TT) · No Receipt 256 (TT+YT).
+**All-platform views (platforms with data, 12-22):** Register Four 4,421 · **Ice Fishing 4,294 (TT, ~60 h)** · One Screw 3,884 · Parade Balloon 3,555 · The Bathroom Key 3,555 · The Thermostat 3,432 · The Middle Seat 3,398 · Let Me Talk to My Manager 3,336 · Thanksgiving 3,312 · The Pickle Jar 3,277 · The Drive-Thru 3,243 · Mini Golf 3,240 · Haircut 3,206 · The Laundromat 3,173 · League Night 3,158 · Memory Foam 3,154 · Gas Station Sushi 3,119 · The Buffet 3,050 · Gift Wrap 3,041 · Unexpected Goose 2,959 · Tuesday 2,943 · The Microwave 2,908 · On Hold 2,893 · The Stampede 2,858 · Christmas Lights 2,716 · Weather Man 2,678 · Backing In 1,740 (TT+YT+FB) · Pre-Trip 1,651 (TT+YT) · The Conveyor Belt 1,622 (TT+YT) · Counting Sheep 1,585 (TT+YT+FB) · Karaoke Night 1,457 (TT+YT+FB) · The Mall Santa 1,323 (TT+YT) · The Ladder 1,313 (TT+YT) · Late Checkout 1,309 (TT+YT) · Adult Skate 1,300 (TT+YT+FB) · Garbage Day 1,281 (TT+YT+FB) · Bingo Night 1,150 (TT+YT) · The Christmas Card 979 (TT+YT) · Trivia Night 902 (TT+YT) · White Elephant 881 (TT+YT) · The Doorbell Camera 748 (TT) · The Old Year Won't Leave 740 (TT+YT, ~21 h) · Runaway Ramp 672 (TT, ~13 h) · The Paint Counter 601 (TT+YT) · Level Four 471 (TT) · Rocky Road 444 (TT) · Eight Seconds 433 (TT) · Make a Copy 374 (TT+YT) · You Are Here 338 (TT) · The Hibachi 312 (TT) · Some Assembly Required 298 (TT+YT) · The Rental Counter 286 (TT) · No Receipt 256 (TT+YT).
 
-**Shares (IG + TT + YT; no IG after Mini Golf, and Buffer gives no YT shares; 12-21):** **Ice Fishing 113 (TikTok alone, ~31 h — 4x any other episode on all platforms together)** · Register Four 29 · The Buffet 28 · Parade Balloon 26 · League Night 22 · One Screw 19 · Gas Station Sushi 16 · The Drive-Thru 14 · The Middle Seat 13 · Memory Foam 12 · The Pickle Jar 12 · Pre-Trip 11 · Christmas Lights 10 · The Bathroom Key 10 · Level Four 10 · Tuesday 9 · The Microwave 7 · Thanksgiving 6 · Rocky Road 6 · The Laundromat 5 · The Doorbell Camera 5 · On Hold 4 · Counting Sheep 4 · You Are Here 4 · Unexpected Goose 3 · Haircut 3 · The Stampede 3 · The Thermostat 3 · Let Me Talk to My Manager 3 · Mini Golf 3 · Backing In 3 · Trivia Night 3 · Weather Man 2 · Gift Wrap 2 · The Hibachi 2 · The Mall Santa 2 · The Ladder 2 · Eight Seconds 2 · Garbage Day 1 · Late Checkout 1 · Some Assembly Required 1 · The Rental Counter 1 · Karaoke Night 0 · Adult Skate 0 · The Paint Counter 0 · White Elephant 0 · Bingo Night 0 · The Christmas Card 0 · Make a Copy 0 · No Receipt 0 · The Conveyor Belt 0.
+**Shares (IG + TT + YT; no IG after Mini Golf, and Buffer gives no YT shares; 12-22):** **Ice Fishing 118 (TikTok alone, ~60 h — 4x any other episode on all platforms together)** · Register Four 29 · The Buffet 28 · Parade Balloon 26 · League Night 22 · One Screw 19 · Gas Station Sushi 16 · The Drive-Thru 14 · The Middle Seat 13 · Memory Foam 12 · The Pickle Jar 12 · Pre-Trip 11 · Christmas Lights 10 · The Bathroom Key 10 · Level Four 10 · Tuesday 9 · The Microwave 7 · Thanksgiving 6 · Rocky Road 6 · The Laundromat 5 · The Doorbell Camera 5 · On Hold 4 · Counting Sheep 4 · You Are Here 4 · Unexpected Goose 3 · Haircut 3 · The Stampede 3 · The Thermostat 3 · Let Me Talk to My Manager 3 · Mini Golf 3 · Backing In 3 · Trivia Night 3 · Weather Man 2 · Gift Wrap 2 · The Hibachi 2 · The Mall Santa 2 · The Ladder 2 · Eight Seconds 2 · Runaway Ramp 2 · Garbage Day 1 · Late Checkout 1 · Some Assembly Required 1 · The Rental Counter 1 · Karaoke Night 0 · Adult Skate 0 · The Paint Counter 0 · White Elephant 0 · Bingo Night 0 · The Christmas Card 0 · Make a Copy 0 · No Receipt 0 · The Conveyor Belt 0 · The Old Year Won't Leave 0.
 
-**Platform totals so far:** IG 39,091 (25) · YT 39,533 (43, read 12-20 12:04) · TT 21,928 (51) · FB 5,647 (30).
+**Platform totals so far:** YT 41,477 (44, read 12-21 15:36) · IG 39,091 (25) · TT 23,054 (53) · FB 5,647 (30).
 
 ### Followers
 
@@ -231,8 +235,9 @@ Followers: TikTok **20** (dated 12-18), YT **47** (dated 12-20, +2), FB 2 (dated
 | 12-19 | 18 (no newer count; 0/0 on 12-19) | 14 (no newer count) | 45 (dated 12-18, no change) | 2 (dated 12-18, 0/0) | no change anywhere |
 | 12-20 | 18 (no newer count; 0/0 on 12-20) | **20** (+6, dated 12-18) | 45 (dated 12-19, no change) | 2 (dated 12-19, 0/0) | **TikTok's biggest jump yet (+6), the days of Trivia Night / Rocky Road / You Are Here**; Ice Fishing's gains not counted yet |
 | 12-21 | 18 (no newer count; 0/0 on 12-21) | 20 (no newer count, dated 12-18) | **47** (+2, dated 12-20) | 2 (dated 12-20, 0/0) | YouTube +2 around Pre-Trip's Short (1,196 views); TikTok's count is still from before Ice Fishing |
+| 12-22 | 18 (no newer count; 0/0 on 12-22) | 20 (no newer count, dated 12-18; 0/0 on 12-22) | 47 (no newer count, dated 12-20) | 2 (dated 12-21, 0/0) | no change anywhere; TikTok count 4 days stale, so Ice Fishing's follower effect is still unknown |
 
-## Lessons (re-checked 2026-12-21 — TT from Buffer (read 12-21 00:49); YT read 12-20 12:04; IG still at 12-08 values)
+## Lessons (re-checked 2026-12-22 — TT from Buffer (read 12-22 06:51); YT read 12-21 15:36; IG still at 12-08 values)
 
 1. **Shares come from an outing the viewer has done themselves — a shift at work, an errand, a night out, a meal out — with an absurd image early.**
    Top sharers (IG + TT + YT): Register Four 29 (retail shift), **The Buffet 28 (26 on IG — the most IG shares any reel has had)**, Parade Balloon
@@ -269,7 +274,8 @@ Followers: TikTok **20** (dated 12-18), YT **47** (dated 12-20, +2), FB 2 (dated
    43 posts), seconds alone less so (0.18). Most shares since Register Four: Level Four 10, Pickle Jar 6, Rocky Road 5 (in 14 h), Counting Sheep and Drive-Thru 4.
    **12-20: Ice Fishing (12-19 6 PM) has 1,234 views, 129 likes and 33 shares in ~8 h — the biggest TikTok ever, 4x the floor.** Trivia Night has leveled off at 755 (~39 h). Followers 3 → 14 → **20 (dated 12-18)**. **12-21: Ice Fishing is at 4,060 views / 323 likes / 113 shares at ~31 h (still climbing at the last read), 12x the
    usual ~330. The Doorbell Camera has 711 at ~7 h — the 2nd-fastest start, already 6th all-time — while The Conveyor Belt, posted between them, sits at 262, so Ice Fishing isn't lifting every new post.**
-   Breakouts so far: Register Four, Trivia Night, Ice Fishing and (early) Doorbell. A crowd or party alone isn't the recipe: White Elephant, Karaoke, Bingo and Adult Skate were
+   **12-22: Ice Fishing has leveled off — 4,294 views / 118 shares at ~60 h (+234 views since the ~31 h read), so it stops around 4.3k. Doorbell Camera 748 at ~36 h (slowed after its fast start). New: Runaway Ramp (trucker, 6 PM) 672 views / 95 likes in ~13 h — 3rd-fastest start; The Old Year Won't Leave (New Year's party, 10 AM) only 143 at ~21 h, the weakest start since 12-10, a week before New Year's.**
+   Breakouts so far: Register Four, Trivia Night, Ice Fishing and (early) Doorbell; Runaway Ramp is on pace to join them. A crowd or party alone isn't the recipe: White Elephant, Karaoke, Bingo and Adult Skate were
    crowd nights too and got 276–350 with 0 shares. *Confidence: medium.*
 12. **On TikTok, the trucker-on-the-road episodes top the floor — and people watch them longer.** Of the 30 TikToks since Christmas Lights, Backing
    In (truck stop) is #1 in views (469) and in share of the video watched (44%; 36.1 s); Drive-Thru (408 views, 41%) and Bathroom Key (377, 38%) are also near
@@ -277,11 +283,11 @@ Followers: TikTok **20** (dated 12-18), YT **47** (dated 12-20, +2), FB 2 (dated
    outside Yuma): 435 views and 6 shares at ~33 h — top of the floor**, though only 24% of its 100 s watched. **Second test, You Are Here (rest-area map):
    309 views, 4 shares, 44 s watched at ~31 h. Third, Pre-Trip (walkaround): 372 views, 8 shares and 56 s watched (50%, the best ever) at ~16 h.** All three trucker tests
    beat the floor on shares (6, 4, 8 vs ~1 for the other TikToks since 12-10) and two of three on watch time. Views stay near the floor (309–439), so trucking is
-   "reliably shared", not "the breakout recipe" (the breakouts were Trivia Night and Ice Fishing). **12-21: Pre-Trip up to 439 views, 11 shares, 59.6 s watched at ~39 h, and its YouTube Short is the best since the move to Buffer (1,196 at ~25 h).** *Confidence: medium.* Experiment 7 closed 12-20.
+   "reliably shared", not "the breakout recipe" (the breakouts were Trivia Night and Ice Fishing). **12-21: Pre-Trip up to 439 views, 11 shares, 59.6 s watched at ~39 h, and its YouTube Short is the best since the move to Buffer (1,196 at ~25 h).** **12-22: Runaway Ramp (runaway truck ramp outside Grand Junction) is the fastest trucker start yet — 672 views and 95 likes in ~13 h, 36% of 87 s watched, though only 2 shares so far.** Four trucker episodes in a row now sit at or above the top of the floor. *Confidence: medium.* Experiment 7 closed 12-20.
 8. **The 3-second hook doesn't predict views or shares — but hooks have improved.** The nine newest IG reels hold 73–82% past 3 s (Thermostat 81.8%,
    Pickle Jar 81.3%) vs 66–74% for the first ten, since line 1 started naming the place/errand. Views and shares still follow the premise.
    *Confidence: medium.*
-9. **12-21: Pre-Trip's Short got 1,196 views in ~25 h, the most of any Short published through Buffer, and subscribers went 45 → 47.** It is 112 s long and was sent through Buffer 24 h 35 min after the previous Short, so neither length nor Buffer explains the weak ones; Trivia Night had the same spacing and sits at 124. Cause still open. Older text: **YouTube Shorts is the steady second platform and the main follower source — but Shorts have been weaker since 12-10.** 39 Shorts, 38,145 views
+9. **12-22: YouTube Shorts look healthy again — the last three all started strong: Pre-Trip 1,201 (~52 h), The Conveyor Belt 1,359 at ~27 h (best Short since the move to Buffer, though its TikTok got 263 and 0 shares), The Old Year Won't Leave 597 in ~3 h (fastest Short start measured, while its TikTok sat at 143).** All three went out 24 h 35–45 min after the previous Short; Trivia Night (140) is the one exception. YouTube and TikTok disagree episode by episode, so a weak TikTok doesn't predict a weak Short. 12-21: Pre-Trip's Short got 1,196 views in ~25 h, the most of any Short published through Buffer, and subscribers went 45 → 47.** It is 112 s long and was sent through Buffer 24 h 35 min after the previous Short, so neither length nor Buffer explains the weak ones; Trivia Night had the same spacing and sits at 124. Cause still open. Older text: **YouTube Shorts is the steady second platform and the main follower source — but Shorts have been weaker since 12-10.** 39 Shorts, 38,145 views
    (IG 39,091 from 25 reels). **45 subscribers (12-16; was 32 on 12-07, 25 on 12-01) — more than IG (18), TikTok (14) and FB (2) together.**
    Of the 30 Shorts up to Counting Sheep (12-08), all but one (Garbage Day 688) reached 940+. Of the 9 published through Buffer since, three did
    (Late Checkout 1,016, Mall Santa 984, The Ladder 1,042); the rest: Bingo 831, Christmas Card 701, White Elephant 604, Paint Counter 346, **Make a
@@ -290,7 +296,7 @@ Followers: TikTok **20** (dated 12-18), YT **47** (dated 12-20, +2), FB 2 (dated
    Seconds failed with only one other Short in the previous 24 h, so the cap now looks like **1 post per rolling 24 h** (2 got through in 24 h until
    12-14). Four Shorts lost so far, three more stuck. *Confidence: medium-high (follower source); low (why newer Shorts are weaker); medium (1 per 24 h).*
 10. **Posting slot: 6 PM may be a little better than 10 AM on TikTok.** Since 11-30: 20 posts at 6 PM have a median of 332 views / 2 shares, 19 at 10–11 AM have 291 / 1. A shuffle test says a gap this
-   size could still be luck (about 9% for views, 15% for shares), and Ice Fishing and Doorbell were both 6 PM. No slot effect seen on IG or YouTube. *Confidence: low.* → experiment 9; no schedule change.
+   size could still be luck (about 9% for views, 15% for shares), and Ice Fishing and Doorbell were both 6 PM. No slot effect seen on IG or YouTube. **12-22 (38 TikToks since Christmas Lights): 6 PM median 333 views / 2 shares vs 10–11 AM 304 / 1; the newest pair fits (Runaway Ramp 6 PM 672 in ~13 h vs Old Year 10 AM 143 in ~21 h).** *Confidence: low.* → experiment 9; no schedule change.
 11. Swear count shows no link to views, shares or watch time either way. Bill's swear rule stands as his call.
 13. **New (12-20): episodes aimed at a crowd with its own hobby or work culture get shared inside that crowd.** Ice Fishing (#icefishing #walleye,
    Mille Lacs, in season) 113 shares in ~31 h; the trucker episodes (#truckerlife — Pre-Trip 8, Rocky Road 6, You Are Here 4, Level Four's mall-garage
@@ -331,10 +337,10 @@ Followers: TikTok **20** (dated 12-18), YT **47** (dated 12-20, +2), FB 2 (dated
 | 3 | 11-27 | Habit-style captions vs role/event captions | Shares at 48 h on IG | **closed 11-29**: no clear effect. |
 | 4 | 11-29 | Job/road opening vs at-home/annoyance opening | 3-s hold + shares at 48 h, IG | **closed 12-04**: at-home openings hook 3–6 pts better (On Hold 78.1%) but don't win views or shares; outings (Bathroom Key, Register Four) do. → lesson 8. |
 | 5 | 12-02 | Long cuts (63–111 s: Christmas Lights → Laundromat, already made) vs the 39–56 s episodes | IG + YT views at 48 h, avg watch, shares | **resumed 12-04** (IG back): 63–68 s so far fine on IG (Bathroom Key 1,966, 34 s watched); YT long Shorts ~15% lower but younger. Gift Wrap/Drive-Thru/Thermostat/Karaoke reach IG only as 2 PM reposts (12-04..07, noisier); the Buffet (86 s, 12-04) is the first 80+ s cut on all four. **12-06 TikTok read:** 86–111 s cuts get 270–293, same as 63–79 s (255–398), but 2 shares in 5 posts; FB avg watch 2–7 s. **closed 12-08**: IG synced — 75–111 s cuts get 1,485–1,767 IG views at 1.5–4 days (on par or better than short ones) and 32–56 s watched (vs 14–31 s); TT same; YT ≈10% fewer views but more seconds; FB poor. Length isn't hurting → lesson 3. |
-| 6 | 12-08 | Food / eating outings (buffet, drive-thru, gas-station sushi) vs other outings — Buffet got 26 IG shares, Sushi 13 | IG shares at 48 h; ideas runs include at most 1 food outing per batch so there's a comparison | open — **12-21: judged on TikTok from now on, since IG is dark: food outings have 0–4 TikTok shares each (Conveyor Belt 0 at ~15 h), no food edge so far; close after Conveyor Belt and Doggy Bag (12-22) reach 48 h** (Hibachi has no IG post yet; TikTok 310 views, 2 shares, only 20% watched; next food outing is Conveyor Belt, 12-20; Rocky Road is food but a trucking load, counted under exp 7) |
+| 6 | 12-08 | Food / eating outings (buffet, drive-thru, gas-station sushi) vs other outings — Buffet got 26 IG shares, Sushi 13 | IG shares at 48 h; ideas runs include at most 1 food outing per batch so there's a comparison | open — **12-22: Conveyor Belt TikTok 263 / 0 shares at ~44 h (no food edge on TikTok), but its YouTube Short 1,359 at ~27 h is the best since the move to Buffer. Close after Doggy Bag (tonight 18:00) reaches 48 h (read on 12-25).** Earlier: judged on TikTok since IG is dark; food outings have 0–4 TikTok shares each (Hibachi has no IG post yet; TikTok 310 views, 2 shares, only 20% watched; next food outing is Conveyor Belt, 12-20; Rocky Road is food but a trucking load, counted under exp 7) |
 | 7 | 12-11 | Trucker-on-the-road outings (truck stop, weigh station, loading dock, CB, rest area) vs non-trucking outings, on TikTok — lesson 12 | TikTok views + shares at 48–72 h; ideas runs include 1 trucker-on-the-road outing per batch (inside Bill's freshness rules) | **closed 12-20**: Rocky Road 439 / 6 shares (~55 h), You Are Here 309 / 4 (~31 h), Pre-Trip 372 / 8 and 56 s watched (~16 h) — all three beat the ~1-share floor; views stay near it. Rule kept (lesson 12, medium). Runaway Ramp (12-21) and Tarp It (12-23) still get logged. |
 | 8 | 12-20 | Hobby/trade-crowd settings with a caption aimed at that crowd (ice fishing, deer camp, bowling league...) vs other outings — lesson 13 | TikTok shares + views at 48 h; ideas runs include 1 such idea per batch | open — first data point Ice Fishing (1,234 / 33 shares at ~8 h; **4,060 / 113 at ~31 h**). Nothing else hobby-aimed is in the queue through 12-24; Runaway Ramp and Tarp It are trucker ones |
-| 9 | 12-21 | 6 PM vs 10 AM on TikTok, using the schedule as it is — lesson 10 | Median TikTok views + shares at 48 h over the next 20 posts (10 per slot), without the breakouts driving it | open |
+| 9 | 12-21 | 6 PM vs 10 AM on TikTok, using the schedule as it is — lesson 10 | Median TikTok views + shares at 48 h over the next 20 posts (10 per slot), without the breakouts driving it | open — 2 of 20 in: Old Year (10 AM) 143 at ~21 h, Runaway Ramp (6 PM) 672 at ~13 h |
 
 ## Change log
 
@@ -368,3 +374,4 @@ Followers: TikTok **20** (dated 12-18), YT **47** (dated 12-20, +2), FB 2 (dated
 - 2026-12-19: **Trivia Night (bar trivia vs four raccoon champs, Gary): 746 TikTok views and 75 likes in ~17 h — 2.4x the usual, 2nd-biggest TikTok ever; breakout push sent.** Rocky Road 435 / 6 shares at ~33 h, Level Four 465 / 10, You Are Here 254 in ~9 h with 42 s watched. No follower changes (TT 14, YT 45, FB 2, IG 18). Buffer's YouTube numbers stale since 12-18 05:31; IG reels frozen 13th day. **Publishing: Hibachi, Rental Counter, Level Four, Eight Seconds still FAILED on YouTube; Assembly, Make a Copy, No Receipt stuck on YouTube; Trivia Night YouTube unconfirmed (no metrics yet); IG/FB dark since 12-08 (11 days, 17 episodes); five IG posts still unconfirmed.** Lessons 1, 3, 7, 9, 12 refreshed; rules unchanged except a line on the Trivia Night shape (one place, a smug rival, Dale wins). Experiment 7 updated. Radio tower: no messages.
 - 2026-12-20: **Ice Fishing (Gary's recliner in an ice shack on Mille Lacs, the whole lake parties): 1,234 TikTok views, 129 likes and 33 shares in ~8 h — biggest TikTok ever and the most shares any episode has had anywhere; breakout push sent.** Pre-Trip 372 / 8 shares and 56 s watched (50%, most ever) at ~16 h. TikTok followers 14 → 20 (dated 12-18); YT 45, FB 2, IG 18 unchanged. **Publishing: Hibachi, Rental Counter, Level Four, Eight Seconds still FAILED on YouTube; Assembly, Make a Copy, No Receipt and now Trivia Night (62 at ~22 h) stuck on YouTube; Pre-Trip YouTube unconfirmed (no fresh read); IG/FB dark since 12-08 (12 days, 19 episodes); five IG posts still unconfirmed.** Experiment 7 closed (trucker outings reliably shared, lesson 12 → medium); new lesson 13 + experiment 8 (hobby/trade-crowd settings) and a rule for one such idea per batch; lesson 3's long-cut share penalty weakened. Tracker updated (ep 58–59 added). Radio tower: no messages.
 - 2026-12-21: **Ice Fishing 1,234 → 4,060 TikTok views and 33 → 113 shares (~31 h), 12x a usual TikTok; The Doorbell Camera 711 views in ~7 h, the 2nd-fastest start; push sent.** Pre-Trip's YouTube Short confirmed live with 1,196 views (best Short since the move to Buffer) and its TikTok at 11 shares / 59.6 s watched. YouTube 45 → 47; TikTok's follower count still dated 12-18. **Publishing: no new failures; Hibachi, Rental Counter, Level Four, Eight Seconds still FAILED on YouTube; Assembly, Make a Copy, No Receipt stuck there; five IG posts still unconfirmed; IG/FB dark since 12-08 (13 days, 21 episodes).** Lesson 3's long-cut share penalty dropped, lesson 13 → medium on shares, lesson 10 notes a possible 6 PM edge on TikTok (low, experiment 9), lesson 9 notes length/Buffer don't explain the weak Shorts. Rules: Trivia Night shape folded into the crowd rule. Radio tower: no messages.
+- 2026-12-22: **Runaway Ramp (trucker, 6 PM): 672 TikTok views and 95 likes in ~13 h — 3rd-fastest TikTok start. The Old Year Won't Leave: TikTok 143 at ~21 h (weakest start since 12-10) but its Short 597 in ~3 h (fastest Short start); Conveyor Belt's Short 1,359 at ~27 h (best since the move to Buffer).** Ice Fishing leveled off at 4,294 / 118 shares (~60 h). No follower changes (TT 20 dated 12-18, YT 47, FB 2, IG 18). **Publishing: no new failures; Hibachi, Rental Counter, Level Four, Eight Seconds still FAILED on YouTube; Assembly, Make a Copy, No Receipt, Trivia Night stuck there; five IG posts still unconfirmed; IG/FB dark since 12-08 (14 days, 23 episodes).** Lessons 7, 9 (Shorts healthy again), 10, 12 refreshed; rules unchanged; experiment 6 to close 12-25, experiment 9 has its first pair. Radio tower: no messages.
