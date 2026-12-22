@@ -2,7 +2,8 @@
 align.py guesses sentence starts from pauses and can drift 1-2 s; this gives real word times. plan.py uses it when available."""
 import re, subprocess
 SUB = {"midair": "mid air", "buttercream": "butter cream", "bridesmaids": "brides maids", "timeshare": "time share", "goddamn": "god damn", "dj": "d. j.", "meatloaf": "meat loaf",
-       "clipboard": "clip board", "2003": "two thousand three"}
+       "clipboard": "clip board", "2003": "two thousand three",
+       "5317": "five three one seven", "5371": "five three seven one", "shuffleboard": "shuffle board", "cinderblocks": "cinder blocks", "lawnmower": "lawn mower", "crockpot": "crock pot", "cook-off": "cook off"}
 
 def words_of(sentence):
     """Same tokens as align.chunks."""

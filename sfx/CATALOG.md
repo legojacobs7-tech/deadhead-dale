@@ -322,3 +322,21 @@ Before that day, whoosh (128 uses) and ding (122) were in almost every shot. See
 | tinybeach | tiny beach vacation: waves, ukulele strum, a can opening | 6 s used (13 s file) |
 | junkdrawer | rummaging in a junk drawer, batteries rolling | 5 s used (11 s file) |
 | tinybeers | tiny cooler flung open, tiny cans and ice scattering | 3.5 s |
+
+## Added 2026-12-22 (ep 62 Drop and Hook)
+| name | sound | length |
+|------|-------|--------|
+| trailerroll | empty semi trailer rolling off on gravel, squeaky wheels, creaking metal | 2 s |
+| prairiechirp | prairie dog alarm chirps, three squeaky yips | 2 s |
+| fifthwheel | fifth wheel coupling: heavy clunk, mechanical click-lock, air hiss | 3.1 s |
+| shuffleboard | shuffleboard puck sliding and clacking another, a soft old "oh!" | 1.2 s |
+| lawnmower | old lawnmower pull-cord yanked twice, sputters and dies | 2.3 s |
+
+## Added 2026-12-22 (ep 63 Chili Cook-Off)
+| name | sound | length |
+|------|-------|--------|
+| potscream | bubbling crockpot screaming in a high cartoon voice | 1.6 s |
+| hydrantspray | fire hydrant bursting, water gushing and spraying everywhere | 2 s |
+| rocketroof | rocket blast-off crashing up through a wooden roof, debris | 2.6 s |
+| linedance | country fiddle line-dance tune, hoof stomps, happy moos | 4 s |
+| firetruckbelly | huge stomach rumble, then a fire-truck backup beeper | 2.3 s |
