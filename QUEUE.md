@@ -1409,3 +1409,48 @@ Dale wins, and the snake throws his chef's hat on the floor and slithers out the
 The trophy is a golden ladle, and Dale's chili climbs out of the pot and holds it over its head like it did all the fucking work.
 That night, Dale eats three bowls of victory, and his stomach sounds like a fire truck backing up.
 Next fall, he dusts off the crockpot, buys one bottle of ketchup, and signs up to defend his title.
+
+## 2026-12-22-B — Hurry Hard
+status: approved (random pick, Bill didn't choose)
+caption share line: Tag the curler who yells HURRY HARD like his life depends on it.
+script:
+Dale's at the curling club in Hibbing, Minnesota, for league night, holding a broom like a goddamn janitor.
+Gary's the skip, which means he stands at the far end of the ice and screams at everybody like a drill sergeant at a bake sale.
+Dale throws the first stone, and the stone screams the whole way down the ice, because the stone is named Bev, and Bev is scared shitless of speed.
+Gary yells HURRY HARD. Dale sweeps so hard his broom catches fire, and Bev yells, slow down, you sweaty maniac.
+The other team is four penguins from the zoo in Saint Paul, and they're way too fucking good at this.
+They don't sweep. They just slide down the ice on their bellies and park every stone on the button, the tuxedoed little show-offs.
+So Dale tries sliding on his belly. He does not stop. Through the end boards, through the bar, and out the back door, still sweeping, the dumb bastard.
+He slides down Main Street through a hockey game, a funeral and a Dairy Queen, and the Dairy Queen gives him a free cone for effort.
+Bev has followed him the whole way, and she's crying, because she has never been this far from home.
+They catch a ride back on a snowplow driven by an otter who says curling is shuffleboard for people with frostbite, the ignorant little shit.
+Last end, they're down six. Dale throws Bev, and this time Bev isn't scared. Bev is pissed.
+She blasts three penguin stones off the sheet like a bowling ball through a china shop, and one penguin has to go lie down in the walk-in freezer.
+Bev stops dead on the button. Gary is screaming. Dale is screaming. Bev is screaming, but that's just how she talks.
+They still lose by four, because nobody on Dale's team knows how the fucking scoring works.
+Winners buy the losers a beer, so the penguins buy a round of beer and raw herring, and it's the worst goddamn thing Dale's ever put in his mouth.
+Next Tuesday, Dale shows up early, straps on his gripper shoe and grabs a broom.
+
+## 2026-12-16-B — Stop, Slow
+status: approved (random pick, Bill didn't choose)
+caption share line: Send this to the trucker who's been staring at the same STOP sign since lunch.
+script:
+Dale's sitting in his truck at a one-lane construction zone outside Chadron, Nebraska, and the flagger will not flip the goddamn sign.
+The flagger's a stork in a hard hat, standing on one leg, and the sign says STOP.
+Dale's coffee goes cold. Then it gets hot again. Now he doesn't trust that shit at all.
+Finally, the stork flips the sign. It says, SIT UP STRAIGHT.
+Dale sits up straight, and he doesn't know why the hell he did that.
+Flip. CALL YOUR SISTER. Forty trucks go quiet, and forty truckers call their goddamn sisters.
+Flip. TRADE PANTS WITH THE GUY BEHIND YOU. The guy behind him is a figure skater named Walt.
+Now Dale's in sequins, and it kills him to say it, but his ass looks fantastic.
+Flip. SLOW. Everybody starts their engines. Flip. DANCE. Oh, for fuck's sake.
+So forty truckers slow dance down the centerline, and a cement mixer cries on Dale's shoulder, because nobody's ever asked her before.
+Dale walks up there and says, who the hell is writing this shit?
+The stork says, I just hold it, man, and he turns it around to look. It says, TELL HIM, KEVIN.
+Kevin falls apart. He says, there's no construction. There was never any fucking construction.
+He put out one cone in April, because he was lonely, and people stopped.
+Well, goddamn. Nobody knows what to say, so Walt lights a grill.
+They stay all weekend. Somebody builds a gazebo. It's the nicest damn road in Nebraska.
+Then a real road crew pulls up, says, who the fuck put a gazebo in the road, and sets out four hundred cones.
+They hire Kevin on the spot, and they give him a brand-new sign, and it only says the two damn things.
+Dale climbs back up in his truck, still in the sequins, and Kevin looks him dead in the eye and turns it to STOP.
