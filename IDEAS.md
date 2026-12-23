@@ -3741,3 +3741,105 @@ One night the palm runs off with every ornament and the star, the coconut-headed
 The tree rides the bus home on Dale's lap, three days, no bathroom, sobbing sap all over his robe.
 They walk in the door, the cat cusses them both out, and Dale stands the tree back up in the corner and plugs in the lights.
 Eleven months later, the tree is brown as a paper bag, and Dale finally grabs it by the trunk.
+
+## Batch 2026-12-23
+
+Shaped by LEARNINGS.md: shares, not fast starts, are what keep a video going after day one (Ice Fishing still climbing at 4,402 with 118 shares while Runaway Ramp and Doorbell Camera stalled without them), and crowd-aimed settings are what get shared. So A is Dale on the job as a trucker (deadheading empty across South Dakota, #truckerlife) and B is a hobby crowd in season (a church-basement euchre tournament), each with a share line naming the crowd (experiment 8). C (a gas-station scratch-off line), D (a pizza-delivery shift) and E (a New Year's Day polar plunge) are the non-crowd outings. No food outing (experiment 6 closes on Conveyor Belt). Line 1 names the place in plain words, the absurd image lands by line 2–3, the swerve comes ~40–50% in and comes back. 16–18 short lines each, aiming under ~95 s. Freshness (Bill, 11-30): Gary only in B, no geese, no horse, no cops/courts/lawyers/unions/rent, no "since 19xx"; new shapes (A: a mouthy empty trailer you try to fill; B: an underdog card game with a hero card; C: a line that won't move, then a trip inside the ticket; D: a delivery route, each stop weirder; E: an endurance stunt where Dale becomes a party decoration); new towns (Chamberlain/Mitchell SD, Fort Wayne, Bakersfield, Bangor, Sheboygan); varied insults. Endings lead into line 1, never repeat it. Italic line = suggested caption share line (not voiced).
+
+### 2026-12-23-A — Deadhead (trucking, running empty across South Dakota at midnight)
+_Share line: Send this to the trucker who's run four hundred miles empty for nothing._
+Dale's running empty across South Dakota at midnight, four hundred miles for zero goddamn dollars.
+Truckers call that deadheading, and the trailer back there is so empty it echoes.
+Dale coughs, and the trailer coughs back, then says, nice lungs, Marlboro Man.
+Dale says, who the hell said that? The trailer says, who the hell said that, in a much sexier voice.
+It's fifty-three feet of nothing, and the nothing is a smart-ass.
+The nothing sings Dale's ex-wife's favorite song all the way past Chamberlain, off key, on purpose, the spiteful prick.
+At a rest area, a pheasant in a reflective vest says empty trailers get lonely out here, and lonely trailers get mean as shit.
+So Dale buys one bag of ice to fill it, and the nothing laughs so hard the doors rattle.
+In Mitchell, Dale backs up to the Corn Palace and asks it real nice.
+The Corn Palace is a whole building made of corn, it has never once seen the ocean, and it says, fuck it, let's go.
+It climbs in, onion domes and all, and the nothing finally shuts the hell up.
+Then every crow in South Dakota follows the truck down I-90 like a biker gang, eating the walls, the greedy feathered bastards.
+By Rapid City the Corn Palace is down to the studs and sobbing, and the nothing says, you used to be fun, Dale, you corn-hauling sellout.
+At the Wyoming line, the last ear of corn hops out and walks off across the prairie to find the ocean, the brave little son of a gun.
+Dale shuts the doors on fifty-three feet of nothing again, and the nothing whispers, missed you, dumbass.
+Then dispatch calls: the load in Wyoming fell through, so turn around and come back empty.
+
+### 2026-12-23-B — Stick the Dealer (hobby crowd in season, church-basement euchre tournament, Gary)
+_Share line: Tag the euchre player who slams the table every time he takes a trick._
+Dale and Gary are at a euchre tournament in a church basement in Fort Wayne, Indiana, with eighty old ladies who'd cut your goddamn throat for one trick.
+The jack in Dale's hand is the right bower, and he will not shut up about it, the cocky little bastard.
+Across the table are Doris and Fern, and Fern's hearing aid picks up every card in the room, the sneaky old shark.
+Gary orders it up, and Dale's got a farmer's hand, all nines and tens, the worst damn hand in the game.
+The nine of clubs says, don't look at me, pal, I'm just here for the coffee and the ham buns.
+Doris goes alone and slams every trick down so hard the church bell rings upstairs, the show-off.
+Dale and Gary get euchred four hands in a row, and Fern draws a tally mark on Dale's forehead in Sharpie each damn time.
+Then the left bower jumps out of Dale's hand and runs up the stairs into the Christmas pageant, the yellow-bellied deserter.
+Dale chases it through the pageant, knocks over two shepherds and a camel, and finds it hiding in the donkey costume eating a ham bun.
+The donkey is a real donkey, and he wants in on the next game, and the donkey is way too fucking good.
+Back downstairs, Gary's reneged, which in a church basement is worse than murder, and the ladies are taking off their earrings.
+They're down nine to nothing, and if they get skunked, they fold every goddamn chair in the building.
+Stick the dealer: Dale's dealing, everybody passes, and he's stuck calling trump with a hand full of garbage.
+The nine of clubs takes a deep breath and says, call clubs, Dale, I've waited my whole shitty life for this.
+Dale goes alone with nines and tens and takes all five tricks, and nobody in the basement can explain how the hell it happened.
+Fern checks every card with a magnifying glass, and the donkey just nods, like he knew it all along, the smug ass.
+They still lose eleven to four, and Gary folds two hundred chairs while the church ladies eat his ham buns, the cold-blooded sharks.
+Next Friday, a flyer goes up on the bulletin board, euchre tournament, eight bucks, bring a partner, and Gary picks up the phone.
+
+### 2026-12-23-C — Two Dollar Ticket (errand, a gas-station counter, scratch-offs)
+_Share line: Tag the friend who scratches all their lottery tickets right at the counter while the line waits._
+Dale's in line at a gas station in Bakersfield behind a guy scratching forty goddamn lottery tickets at the counter.
+The guy's a turtle in a tank top, and he scratches every ticket with one long toenail, slow as shit.
+Each ticket yells YOU LOSE in a little casino voice, and the turtle says, thank you, sweetheart, every damn time.
+Behind Dale, the line's out the door: a trucker, a bride in full gown, and a hot dog that got sick of the roller grill and wants to buy its own damn ticket.
+The turtle wins two dollars and cashes it in for two more tickets, the shell-backed degenerate.
+The cashier is a teenager who's grown a full beard waiting, and he's too damn tired to care.
+Dale buys one ticket just to keep the line moving, Desert Millionaire, with a little cowboy on the front who winks.
+Dale scratches it, and he's sucked straight into the ticket, standing in a desert of silver scratch-off dust, and the little cowboy hands him a shovel.
+The cowboy says every ticket's a gold mine, but all the money got dug out years ago by some asshole with a nickel.
+Dale digs for three days with a shovel and a Slim Jim, and finds one bottle cap and a dead man's sunglasses, which is just his shit luck.
+Then a giant toenail comes over the dunes, scraping the whole sky silver, and it's the goddamn turtle, scratching.
+The toenail scrapes Dale right out of the ticket and back onto the counter, covered in silver dust, holding a Slim Jim.
+Back in line, the hot dog won a hundred bucks, bought a tiny sports car and ran over the bride's foot, the greasy little showoff.
+The turtle's still scratching. The sun goes down. The cashier's beard reaches the floor.
+Dale finally looks at his ticket, and it says WINNER, five thousand bucks.
+But the little cowboy on the front is gone, and so is the money, the lying little shit.
+So Dale gets back in line to complain, behind the turtle, who just bought forty more tickets.
+
+### 2026-12-23-D — Thirty Minutes or Less (a shift delivering pizza)
+_Share line: Tag the friend who tips the pizza guy in loose change._
+Dale's delivering pizzas in Bangor, Maine, with a light-up sign on his truck roof that just says PIZZA, nothing else, goddamn it.
+The large pepperoni in the warmer bag screams the whole way that it's getting cold, the drama queen.
+The clock on the dash counts down from thirty minutes, sweating and cussing under its breath, because if it hits zero, the boss eats the clock.
+First house, a moose answers the door in a towel and tips sixty-two cents and a breath mint, the cheap-ass bastard.
+Second house is haunted, and the ghost ordered a pizza with no cheese, no sauce and no crust, which is an empty box, and the son of a gun still says it's wrong.
+Third house, nobody's home, but the dog signs for it with his paw and eats the receipt, the slobbery little crook.
+The last order is for the lighthouse, and the lighthouse is out in the goddamn ocean.
+Dale drives the truck straight into the Atlantic, and the truck says, oh hell no, but floats, kind of, like a fat duck.
+A lobster in a captain's hat tows him the last mile and wants three slices for his trouble, the pinchy extortionist.
+The lighthouse ordered the pizza just to have somebody to talk to, and it talks for two hours about every boat that ever ignored it, the self-centered tall bastard.
+The pizza's ice cold by now, so the lighthouse shines on it till it's piping hot, which is honestly a damn nice trick.
+The tip is a message in a bottle, and the message is a coupon, ten percent off, expired, the stingy old tower.
+Dale gets back to the shop at thirty minutes and one second, and the boss eats the clock in one bite, crunchy as shit.
+The boss says Dale's late and the pizza's free, and takes it out of his pay, the penny-pinching jackass.
+Dale sits in the truck in the parking lot, damp, broke, smelling like lobster, with the PIZZA sign blinking over his head.
+Then the phone inside rings: large pepperoni, Bangor, thirty minutes or it's free, and the new clock on the dash starts sweating.
+
+### 2026-12-23-E — The Plunge (outing, a New Year's Day polar plunge)
+_Share line: Tag the friend who's signed up for the polar plunge and is going to regret it._
+It's New Year's Day, and Dale's on the beach in Sheboygan, Wisconsin, in swim trunks and a Santa hat for the polar plunge, freezing his goddamn nuts off.
+Lake Michigan is thirty-four degrees, and it's got a face, and it's grinning at him like a hungry son of a bitch.
+Three hundred people in costumes: a guy dressed as a burrito, a grandma in a bikini, and a walrus who's just a walrus, showing off, the smug blubber bag.
+The air horn blows, everybody runs, and Dale's nipples get so hard they scratch the paint off a parked Buick.
+The water hits his ankles, and his whole body calls him a dumbass in three languages.
+He goes under and comes up singing soprano, like a goddamn choirboy.
+Then Dale freezes solid, standing up, like a big plaid popsicle, and the crowd carries him off as a decoration.
+By noon he's an ice sculpture at a wedding in Milwaukee, next to the shrimp, and the bride says he's the ugliest damn swan she's ever seen.
+The best man licks him on a dare and gets his tongue stuck, the dumb bastard.
+The DJ plays the Electric Slide, the dance floor gets hot as hell, and Dale thaws and slides right out the door and down the river.
+He floats up the shore all the way back to Sheboygan, mad as a wet cat, with the best man still stuck to him.
+Back on the beach, everybody's in a hot tub drinking cocoa, and the walrus is wearing Dale's towel, the blubbery thief.
+Dale gets his certificate: I SURVIVED THE PLUNGE, which is a damn lie, since technically he was a swan.
+The lake is still grinning. The lake says, see you next year, Santa.
+Dale says, not a fucking chance.
+Three hundred sixty-four days later, he's digging his swim trunks and his Santa hat out of the closet.
