@@ -3843,3 +3843,108 @@ Dale gets his certificate: I SURVIVED THE PLUNGE, which is a damn lie, since tec
 The lake is still grinning. The lake says, see you next year, Santa.
 Dale says, not a fucking chance.
 Three hundred sixty-four days later, he's digging his swim trunks and his Santa hat out of the closet.
+
+## Batch 2026-12-24
+
+Shaped by LEARNINGS.md: shares are the growth signal, and crowd-aimed settings are what get shared — Ice Fishing (hobby crowd) is at 4,498 TikTok views / 119 shares, and the last five trucker-on-the-road episodes each got 3–11 TikTok shares vs a 0–1 floor for everything else. So A is Dale on the job as a trucker (a lowball freight broker, #truckerlife) and B is a hobby crowd in season (the Christmas bird count, birders) — experiment 8 — each with a share line naming the crowd. C (the grocery-store coin machine) and D (a shift running a chairlift at a tiny ski hill) are the other outings; E (Gary's snow globe) is the at-home wildcard. Line 1 names the place in plain words, the absurd image by line 2–3, the swerve ~40% in and back. 16–18 short lines each, aiming under ~95 s. Freshness (Bill, 11-30): Gary only in E, no geese, no horse, no cops/courts/lawyers/unions/rent, no "since 19xx"; new shapes (A: a negotiation that keeps getting worse, then Dale walks into the other side's den; B: a count where the counted fight back, then the birds count the people; C: Dale gets fed into the machine and comes out as a voucher; D: a lift line, each rider weirder, then stuck on the chair; E: god of a tiny world who turns out to be in one too); new towns (Joplin, Socorro NM, Pocatello, Peoria); varied insults. Endings lead into line 1, never repeat it. Italic line = suggested caption share line (not voiced).
+
+### 2026-12-24-A — Dollar Ten a Mile (trucking, a lowball freight broker)
+_Share line: Send this to the trucker who just got offered a dollar ten a mile by a broker._
+Dale's parked empty at a truck stop in Joplin, Missouri, and a freight broker is calling him for the ninth goddamn time.
+The broker is a weasel in a headset, which, honestly, every trucker in America already knew.
+He's got a hot load to Phoenix, a thousand miles, for a dollar ten a mile, the cheap little prick.
+Dale says no, and the weasel says hold on, let me talk to my shipper, and the hold music is just a grown man crying.
+He comes back with ninety cents a mile and a coupon for a free shower that expired in March, the slimy bastard.
+Dale hangs up, and the phone rings again, and it's the weasel, from inside Dale's sleeper, eating his goddamn beef jerky.
+New offer: seventy cents a mile and a hug, and the weasel's arms are already open, the creepy little shit.
+Dale throws him out the window, and he lands on the load board, which out here is a real board, nailed to a fence, covered in ten thousand sad paper loads.
+Every paper load screams at once: pick me, Dale, I'm only going to Fargo for shit money.
+Dale follows the weasel home to the brokerage, a hollow log behind a waffle joint, with four hundred weasels in headsets all saying "it's a real light load" into the phone, the lying sacks of shit.
+On the wall is a chart of what the weasels pay themselves, and it's just a crayon drawing of a yacht.
+Then every phone in the log rings at once, and it's the shippers, because their freight is rotting on the dock and not one trucker will touch a dollar ten, the stubborn beautiful assholes.
+The head weasel crawls out on his belly and offers Dale three-fifty a mile, plus detention, plus the yacht.
+Dale takes the yacht and tows it to Phoenix on a rope, and it is a damn smooth ride.
+In Phoenix the receiver says he's twelve minutes late and refuses the load, the clipboard-sucking jackass.
+The yacht sinks right there in the parking lot, which takes some real fucking talent.
+Dale takes a cheap load back east just to get home, and somewhere outside Joplin, his phone starts ringing again.
+
+### 2026-12-24-B — The Bird Count (hobby crowd in season, the Christmas bird count, birders)
+_Share line: Send this to the birder who'll slam on the brakes on the interstate for a hawk._
+Dale's at the Christmas bird count at a wildlife refuge outside Socorro, New Mexico, at five in the goddamn morning, with a clipboard and borrowed binoculars.
+The team leader is Bev, who has four-thousand-dollar binoculars and a life list longer than the damn phone book.
+Fifty thousand sandhill cranes lift off the pond at once, and every one of them looks Dale dead in the eye and says, don't you fucking dare count me, fatso.
+Dale counts them anyway, one at a time, and at crane four thousand and six, one of them swaps hats with another one, the cheating little shit.
+Then Bev hears a rustle in the bushes, whispers "lifer," and nearly passes out from pure goddamn joy.
+It's a tiny yellow bird nobody's seen in New Mexico in a hundred years, and it's wearing sunglasses, like it's too damn cool to be counted.
+The bird says, you saw nothing, pal, and tucks a twenty in Dale's pocket, the bribing little bastard.
+A rival team from Albuquerque rolls up in matching vests with a spotting scope the size of a cannon, the smug khaki pricks.
+Bev cracks her knuckles and says this bird is ours, and the Albuquerque guy says over my dead body, and Bev says, fine.
+Then the cranes grab Dale by the plaid and haul him two hundred miles south, honking like assholes the whole way.
+They drop him in a field in Mexico where the birds are doing their own count, and the birds are counting people.
+A heron with a clipboard writes it down: one large trucker, red cap, mustache, dumb as shit, first one ever seen here.
+Every bird in the field loses its damn mind, and a roadrunner takes forty pictures of Dale's belly.
+The yellow bird in sunglasses flies down and carries Dale home by the cap, because the son of a gun owes him for that twenty.
+Back at the refuge, the final tally goes in: fifty thousand cranes, one yellow bird in sunglasses, and Bev with a black eye and a smile.
+The bird-count committee rejects the yellow bird because nobody got a photo, the paperwork-loving bastards.
+Bev cries into her binoculars, and fifty thousand cranes laugh at her like a stadium of dickheads.
+Next December, Bev calls at 4:30 AM and says, grab the clipboard, Dale, the cranes are back on the pond.
+
+### 2026-12-24-C — Small Change (errand, the coin machine at a grocery store)
+_Share line: Tag the friend with a coffee can of pennies they swear is worth a fortune._
+Dale's at a grocery store in Pocatello, Idaho, pouring fifteen years of loose change into the coin machine, and there's a goddamn line behind him.
+The coin machine has teeth, and it chews every penny like the penny owes it money.
+The screen says it keeps eleven point nine percent, and then it smiles, the greedy metal bitch.
+A quarter jumps out of the tray and begs: I've been in a coffee can in your closet for fifteen years, Dale, I've never even seen a damn parking meter.
+Half the can isn't even money: two buttons, a bolt, an arcade token, somebody's tooth, and a wheat penny who thinks he's still worth something, the stuck-up old fart.
+The machine spits the arcade token right back into Dale's eye, hard as shit.
+Behind him is a lady with a wheelbarrow of nickels, and a kid with one sticky dime who's been waiting his whole damn life.
+The wheat penny won't go in, so Dale shoves him in with his thumb, and the machine grabs the thumb, and then the arm, and then the whole fucking Dale.
+Inside the machine, Dale slides down a chute with ten thousand quarters, and they sort him as a half dollar, which is the nicest thing anyone's called him all year.
+Down there it's a little casino run by a nickel in a bow tie, and every coin in Pocatello is gambling, the degenerate bastards.
+The wheat penny is at the craps table, and he's up three hundred dollars, the lucky old prick.
+Dale bets his own cap on red, and loses it to a Sacagawea dollar who nobody even knew was still in circulation.
+Then the machine burps, and Dale shoots out the bottom as a little paper voucher: one Dale, four dollars and twelve cents, minus eleven point nine percent.
+The cashier won't take him, says he's crumpled, the snotty little punk.
+The kid with the sticky dime finally gets his turn, and the machine pays him nine hundred dollars and a hug, the rigged son of a bitch.
+Dale unfolds himself in the parking lot, capless, smelling like pennies, and drives home pissed.
+At home, he opens the closet, and there's another coffee can, full to the brim, whispering his name.
+
+### 2026-12-24-D — Keep Your Tips Up (a shift running the chairlift at a tiny ski hill)
+_Share line: Tag the friend who falls getting off the ski lift every single time._
+Dale's running the chairlift at a ski hill outside Peoria, Illinois, which is a landfill with snow on it and two hundred feet of goddamn ambition.
+His whole job is one sentence, keep your tips up, and it's printed on his jacket, because nobody fucking listens.
+First chair: a snowman, riding up to see if it's colder at the top, the dumb slush ball.
+Second chair: a bobcat on a snowboard who says "dude" forty times in four seconds, the shredding little dipshit.
+Third chair: a grandma in a fur coat with no skis and a cigarette, riding up just for the view of the interstate.
+Every single one of them falls off at the top, and the pile up there keeps growing, like a big pissed-off snowman made of people.
+Then the lift stops dead, and Dale rides up to fix it, and it stops again, with Dale dangling forty feet over the bunny hill, swinging like a dumbass.
+A crow lands on the chair and sells him hot cocoa for nine dollars a cup, the feathered loan shark.
+Night falls, and the snowman rides past going down, which is not even possible on this lift, the show-off.
+The snow guns kick on and bury the lodge, the parking lot and the ski patrol, who's a sixteen-year-old named Tyler and useless as shit anyway.
+Dale jumps, hits the bunny hill on his belly and slides down at sixty miles an hour, screaming like a goddamn teakettle.
+He blows past the magic carpet, the only lift that's ever been nice to him, and it waves.
+He shoots through the lodge window, through a vat of chili, and stops at the lift shack with beans in his mustache.
+Up top, the pile of people breaks loose and rolls down as one giant snowball, with the grandma still smoking in the middle, the tough old broad.
+The boss says Dale's on the clock till close, and close is in eleven minutes, the clock-watching prick.
+The lift starts back up all by itself, and the snowman is on chair one, asking if it's colder at the top yet.
+Dale wipes the chili off, zips his jacket, and grabs the next chair as it swings around.
+
+### 2026-12-24-E — Shake It (at home, Gary's snow globe)
+_Share line: Send this to the friend who shakes every snow globe in the store._
+Gary got Dale a snow globe for Christmas, and Dale gives it one good goddamn shake.
+Inside is a tiny town with a church, a bakery and two hundred tiny people who just got blizzarded for no damn reason.
+The tiny mayor climbs on the bakery roof with a megaphone and calls Dale a fat sky bastard.
+Dale says sorry, but they can't hear him through the glass, so he writes SORRY on a sticky note, backwards, like a dumbass.
+They think it's a prophecy, and by dinner they've built a church to it, with a steeple shaped like his fucking mustache.
+Dale sets the globe on the windowsill so they get some sun, and they get a ten-year drought, the poor little bastards.
+He gives it a tiny shake to fix it, and the bakery ends up on top of the church, and the mayor ends up on top of the baker's wife, which is nobody's damn business.
+Then Dale's whole house shakes, and his recliner, his TV and his belly all hit the ceiling at once.
+When it settles, the sky outside is curved glass, and a giant eyeball is pressed against it, and the eyeball is Gary.
+Giant Gary is in a gift shop, shaking every globe on the shelf like a toddler on a sugar high, the big dumb bastard.
+So Dale and the tiny mayor both hold up sticky notes: STOP SHAKING, ASSHOLE.
+Giant Gary reads it, thinks it's adorable, and buys it.
+He wraps it in paper, and Dale's whole world goes dark and smells like tape for three goddamn weeks.
+On Christmas morning, the paper rips, and the sky is a giant Dale in a red cap, looking down with a mustache the size of Texas.
+Giant Dale says, aw hell, Gary, you shouldn't have.
+The tiny mayor looks up at Dale, and Dale looks up at giant Dale, and they both whisper, oh shit.
+Giant Dale grins and gets a real good grip on the globe.
