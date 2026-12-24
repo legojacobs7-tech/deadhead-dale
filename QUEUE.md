@@ -1281,6 +1281,7 @@ So he gets back in line, and practices it under his breath: Dale. D, A, L, E.
 
 ## 2026-12-18-A — The Doggy Bag
 status: scheduled 2026-12-22 18:00 CT (episode 58) (random pick, Bill didn't choose) — Buffer, TikTok only (YouTube 1/day cap: Denise has 12-22)
+  FAILED on TikTok 12-22 (Buffer media processing error, never went out). Re-posted 2026-12-24: scheduled 2026-12-25 18:00 CT TikTok + 2026-12-26 16:20 CT YouTube (fresh asset 6b2cdc856d3bd61a11270b2a).
 caption share line: Tag the friend who asks for a to-go box for one bite.
 script:
 Dale's finishing dinner at a steakhouse in Valdosta, Georgia, and there's one bite of steak left, so he asks for a damn box.

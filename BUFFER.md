@@ -178,3 +178,9 @@ Next free slot: 2026-12-25 18:00 CT (YouTube already used on 12-25 by Chili Cook
 YouTube backlog (never posted there): Hibachi (38), Rental Counter (43), Level Four (45), Eight Seconds (46), Rocky Road (48), You Are Here (50), Ice Fishing (52), The Doorbell Camera (54), Runaway Ramp (56), The Doggy Bag (58), The Bouquet (60), Drop and Hook (62). ElevenLabs: this run used ~2.0k credits (two voices + 10 SFX); ~9k left until the reset around 12-23.
 
 Stats run 2026-12-23: **The Doggy Bag (ep 58) FAILED on TikTok** — Buffer post 6b279e52ba690c34a134449f (due 12-22 18:00 CT) status error: "The media for this post hit some delays while processing. Please retry the post." It never went out on any network. Re-post it on TikTok in the next free slot (asset from the 12-20 run; re-upload videos/ep058_the_doggy_bag.mp4 if the asset is the problem). Also: nothing is scheduled after Chili Cook-Off (12-25 10:00 TT / 15:30 YT).
+
+## Production run 2026-12-24 — BLOCKED again (ElevenLabs)
+ElevenLabs voice for Hurry Hard refused: "Your subscription has a failed or incomplete payment. Complete the latest invoice to continue usage." (account status past_due, ~9k credits left but unusable). Hurry Hard and Stop, Slow stay `approved` in QUEUE.md, not made.
+Doggy Bag (ep 58) re-posted from a fresh upload (asset 6b2cdc856d3bd61a11270b2a): TikTok 12-25 18:00 CT (post 6b2cdc8d2880381f1945a456), YouTube 12-26 16:20 CT (post 6b2cdc94fbf01ead73ff4dbe, 24 h 50 min after Chili Cook-Off's 15:30). Old errored post 6b279e52ba690c34a134449f left in place.
+Next free slot: 2026-12-26 10:00 CT (YouTube on 12-26 used by Doggy Bag; next YouTube no earlier than 12-27 17:10 CT). Buffer queue: TikTok 4, YouTube 3 scheduled.
+YouTube backlog (never posted there): Hibachi (38), Rental Counter (43), Level Four (45), Eight Seconds (46), Rocky Road (48), You Are Here (50), Ice Fishing (52), The Doorbell Camera (54), Runaway Ramp (56), The Bouquet (60), Drop and Hook (62).
