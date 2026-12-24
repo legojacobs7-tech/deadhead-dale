@@ -184,3 +184,8 @@ ElevenLabs voice for Hurry Hard refused: "Your subscription has a failed or inco
 Doggy Bag (ep 58) re-posted from a fresh upload (asset 6b2cdc856d3bd61a11270b2a): TikTok 12-25 18:00 CT (post 6b2cdc8d2880381f1945a456), YouTube 12-26 16:20 CT (post 6b2cdc94fbf01ead73ff4dbe, 24 h 50 min after Chili Cook-Off's 15:30). Old errored post 6b279e52ba690c34a134449f left in place.
 Next free slot: 2026-12-26 10:00 CT (YouTube on 12-26 used by Doggy Bag; next YouTube no earlier than 12-27 17:10 CT). Buffer queue: TikTok 4, YouTube 3 scheduled.
 YouTube backlog (never posted there): Hibachi (38), Rental Counter (43), Level Four (45), Eight Seconds (46), Rocky Road (48), You Are Here (50), Ice Fishing (52), The Doorbell Camera (54), Runaway Ramp (56), The Bouquet (60), Drop and Hook (62).
+
+## Stats run 2026-12-24 — Doggy Bag duplicate warning
+The Doggy Bag's original TikTok post (Buffer 6b279e52ba690c34a134449f, 12-22 18:00) shows "error" in Buffer, but the video **is live on TikTok** (Metricool has it from 12-22 18:02 CT, same caption, 211 views at ~37 h).
+So the TikTok re-post **6b2cdc8d2880381f1945a456 (12-25 18:00 CT) would post the same video twice** — asked Bill whether to delete it or keep it. Don't treat a Buffer TikTok "media processing" error as proof it never went out: check Metricool's TikTok posts (TKPO02/TKPO05) for the caption first.
+The YouTube re-post 6b2cdc94fbf01ead73ff4dbe (12-26 16:20 CT) is Doggy Bag's first YouTube copy and is fine.
