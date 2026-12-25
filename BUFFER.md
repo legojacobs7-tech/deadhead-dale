@@ -189,3 +189,9 @@ YouTube backlog (never posted there): Hibachi (38), Rental Counter (43), Level F
 The Doggy Bag's original TikTok post (Buffer 6b279e52ba690c34a134449f, 12-22 18:00) shows "error" in Buffer, but the video **is live on TikTok** (Metricool has it from 12-22 18:02 CT, same caption, 211 views at ~37 h).
 So the TikTok re-post **6b2cdc8d2880381f1945a456 (12-25 18:00 CT) would post the same video twice** — asked Bill whether to delete it or keep it. Don't treat a Buffer TikTok "media processing" error as proof it never went out: check Metricool's TikTok posts (TKPO02/TKPO05) for the caption first.
 The YouTube re-post 6b2cdc94fbf01ead73ff4dbe (12-26 16:20 CT) is Doggy Bag's first YouTube copy and is fine.
+
+## Production run 2026-12-25 — BLOCKED again (ElevenLabs)
+Voice for Hurry Hard refused again (1 attempt, no charge): "Your subscription has a failed or incomplete payment. Complete the latest invoice to continue usage." Account status still past_due (~9k credits left, unusable).
+Hurry Hard and Stop, Slow stay `approved` in QUEUE.md, not made. Nothing new scheduled.
+Buffer at ~02:50 CT: Chili Cook-Off TikTok 12-25 10:00 + YouTube 15:30; Doggy Bag TikTok re-post 12-25 18:00 (duplicate question still open with Bill) + YouTube 12-26 16:20. Drop and Hook went out 12-24.
+Next free slots: 2026-12-26 10:00 and 18:00 CT (YouTube on 12-26 used by Doggy Bag; next YouTube no earlier than 12-27 17:10 CT). A retry check-in is set for 12-25 ~13:00 CT.
