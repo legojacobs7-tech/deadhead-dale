@@ -200,3 +200,7 @@ Next free slots: 2026-12-26 10:00 and 18:00 CT (YouTube on 12-26 used by Doggy B
 | Ep | Title | Buffer video asset id | Status |
 |----|-------|-----------------------|--------|
 | 64 | Hurry Hard | 6b2ec6687a06cb8c39806574 | scheduled on Buffer 12-26 10:00 CT TikTok (post 6b2ec6746a8dfd2bf7e83071), **12-27 17:10 CT YouTube** (post 6b2ec6753b7750b7eaae215d, 24 h 50 min after Doggy Bag's 12-26 16:20); Instagram not linked |
+| 65 | Stop, Slow | 6b2ecca710d868e3ebd499b4 | scheduled on Buffer 12-26 18:00 CT TikTok only (post 6b2eccae1190b2fe84ba27ad); **YouTube copy NOT scheduled** (Doggy Bag has 12-26, Hurry Hard 12-27 17:10); Instagram not linked |
+
+Next free slot: 2026-12-27 10:00 CT (YouTube on 12-27 used by Hurry Hard; next YouTube no earlier than 12-28 17:45 CT). Buffer queue after this run: TikTok 5 (Chili Cook-Off and Doggy Bag repost due today), YouTube 3. ElevenLabs: account active again (Bill paid ~12-25 midday), this run used ~1.9k credits (two voices + 10 SFX).
+YouTube backlog (never posted there): Hibachi (38), Rental Counter (43), Level Four (45), Eight Seconds (46), Rocky Road (48), You Are Here (50), Ice Fishing (52), The Doorbell Camera (54), Runaway Ramp (56), The Bouquet (60), Drop and Hook (62), Stop, Slow (65).

@@ -1433,7 +1433,7 @@ Winners buy the losers a beer, so the penguins buy a round of beer and raw herri
 Next Tuesday, Dale shows up early, straps on his gripper shoe and grabs a broom.
 
 ## 2026-12-16-B — Stop, Slow
-status: approved (random pick, Bill didn't choose)
+status: scheduled 2026-12-26 18:00 CT (episode 65) (random pick, Bill didn't choose) — Buffer, TikTok only (YouTube 1 per 24 h: Doggy Bag 12-26, Hurry Hard 12-27)
 caption share line: Send this to the trucker who's been staring at the same STOP sign since lunch.
 script:
 Dale's sitting in his truck at a one-lane construction zone outside Chadron, Nebraska, and the flagger will not flip the goddamn sign.
