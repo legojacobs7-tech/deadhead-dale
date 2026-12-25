@@ -1412,7 +1412,7 @@ That night, Dale eats three bowls of victory, and his stomach sounds like a fire
 Next fall, he dusts off the crockpot, buys one bottle of ketchup, and signs up to defend his title.
 
 ## 2026-12-22-B — Hurry Hard
-status: approved (random pick, Bill didn't choose)
+status: scheduled 2026-12-26 10:00 CT (episode 64) (random pick, Bill didn't choose) — Buffer, TikTok 10:00 + YouTube 12-27 17:10 only
 caption share line: Tag the curler who yells HURRY HARD like his life depends on it.
 script:
 Dale's at the curling club in Hibbing, Minnesota, for league night, holding a broom like a goddamn janitor.

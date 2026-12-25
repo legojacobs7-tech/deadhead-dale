@@ -195,3 +195,8 @@ Voice for Hurry Hard refused again (1 attempt, no charge): "Your subscription ha
 Hurry Hard and Stop, Slow stay `approved` in QUEUE.md, not made. Nothing new scheduled.
 Buffer at ~02:50 CT: Chili Cook-Off TikTok 12-25 10:00 + YouTube 15:30; Doggy Bag TikTok re-post 12-25 18:00 (duplicate question still open with Bill) + YouTube 12-26 16:20. Drop and Hook went out 12-24.
 Next free slots: 2026-12-26 10:00 and 18:00 CT (YouTube on 12-26 used by Doggy Bag; next YouTube no earlier than 12-27 17:10 CT). A retry check-in is set for 12-25 ~13:00 CT.
+
+## Retry 2026-12-25 13:00 CT — ElevenLabs paid, production resumed
+| Ep | Title | Buffer video asset id | Status |
+|----|-------|-----------------------|--------|
+| 64 | Hurry Hard | 6b2ec6687a06cb8c39806574 | scheduled on Buffer 12-26 10:00 CT TikTok (post 6b2ec6746a8dfd2bf7e83071), **12-27 17:10 CT YouTube** (post 6b2ec6753b7750b7eaae215d, 24 h 50 min after Doggy Bag's 12-26 16:20); Instagram not linked |
