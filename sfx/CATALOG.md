@@ -340,3 +340,21 @@ Before that day, whoosh (128 uses) and ding (122) were in almost every shot. See
 | rocketroof | rocket blast-off crashing up through a wooden roof, debris | 2.6 s |
 | linedance | country fiddle line-dance tune, hoof stomps, happy moos | 4 s |
 | firetruckbelly | huge stomach rumble, then a fire-truck backup beeper | 2.3 s |
+
+## Added 2026-12-25 (ep 64 Hurry Hard)
+| name | sound | length |
+|------|-------|--------|
+| stonerumble | granite curling stone sliding down the ice, deep rumble fading away | 3 s (of 7.5) |
+| broomfire | frantic curling-broom sweeping, then a fire whoosh igniting | 3 s (of 5.2) |
+| stonetakeout | curling takeout: stone smashes three others, hard clacks, scattering | 2.8 s |
+| penguins | small group of penguins squawking smugly | 3 s (of 8.7) |
+| bellyslide | belly-slide squeak across ice, then smashing through boards and a bar of glasses | 4.5 s (of 6.7) |
+
+## Added 2026-12-25 (ep 65 Stop, Slow)
+| name | sound | length |
+|------|-------|--------|
+| storkclack | stork beak clattering, fast wooden clacks | 2.5 s |
+| signflip | metal STOP/SLOW sign twisted on its pole: rattle and clank | 1.2 s |
+| truckstart | line of semis starting diesel engines one after another | 4 s (of 23) |
+| slowsax | cheesy romantic slow-dance saxophone | 5 s (of 15) |
+| conedrop | hundreds of plastic traffic cones dropped on asphalt, hollow thunks | 3.5 s (of 4.7) |
