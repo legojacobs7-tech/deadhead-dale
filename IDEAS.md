@@ -3948,3 +3948,105 @@ On Christmas morning, the paper rips, and the sky is a giant Dale in a red cap, 
 Giant Dale says, aw hell, Gary, you shouldn't have.
 The tiny mayor looks up at Dale, and Dale looks up at giant Dale, and they both whisper, oh shit.
 Giant Dale grins and gets a real good grip on the globe.
+
+## Batch 2026-12-25
+
+Shaped by LEARNINGS.md: crowd-aimed settings are what get shared — Ice Fishing (hobby crowd) is at 4,498 TikTok views / 119 shares, and the trucker-on-the-road episodes top the TikTok floor with 3–11 shares each. So A is Dale on the job as a trucker (a cash-only lumper crew at a grocery warehouse, #truckerlife) and B is a hobby crowd in season (a late-season duck blind in Stuttgart, Arkansas, duck hunters) — experiment 8 — each with a share line naming the crowd. C (the hardware-store paint counter) and D (an overnight stocking shift at a grocery store, aimed at night-shift workers) are the other outings; E (Christmas-morning batteries) is the at-home wildcard. Line 1 names the place in plain words, the absurd image by line 2–3, the swerve ~40–50% in and back. 16–17 short lines each, aiming under ~95 s. Freshness (Bill, 11-30): Gary only in B, no geese, no horse, no cops/courts/lawyers/unions/rent, no "since 19xx"; new shapes (A: an elopement detour off the dock; B: calling lessons that summon the wrong bird; C: chasing a color across two states; D: finding the boss nobody's seen; E: a scavenger hunt that robs the house, then a runaway toy); new towns (Allentown, Atlantic City, Stuttgart, Duluth, Fargo, Lubbock); varied insults. Endings lead into line 1, never repeat it. Italic line = suggested caption share line (not voiced).
+
+### 2026-12-25-A — The Lumper (trucking, a cash-only lumper crew at a grocery warehouse)
+_Share line: Send this to the trucker who's paid a lumper four hundred bucks cash to unload his own truck._
+Dale backs into door fourteen at a grocery warehouse in Allentown, Pennsylvania, with twenty-six pallets of canned cranberry sauce and a goddamn headache.
+The sign says NO DRIVERS ON THE DOCK, and the lumper crew is three possums on one hand truck.
+The head possum wants four hundred and eighty dollars cash to unload, and he counts it with his tail, the greedy little bastard.
+Dale says he's got a Comchek, and all three possums drop dead on the spot, tongues out, and one of them whispers, cash only, fatass.
+So Dale unloads it himself with a pallet jack that only turns left and squeals like a pig in a blender, the useless piece of shit.
+Every can of cranberry sauce shakes, because cranberry sauce is scared shitless of being opened.
+Halfway down the trailer, the pallet jack falls in love with a forklift named Linda, and she is way out of his goddamn league.
+They elope that night to Atlantic City, and Dale has to drive them, because the pallet jack can't turn right onto the turnpike for shit.
+Dale is the best man, the possums play dead in the front row, and an Elvis on a Segway marries them, slurring like a drunk asshole.
+Linda throws the bouquet, which is a pallet of toilet paper, and it knocks Dale flat on his ass.
+Back in Allentown at sunrise, the receiver is a clipboard with a mustache, and he's madder than hell that Dale's eleven hours late for his own appointment.
+He counts every can, and every can screams, and he writes down one case short, the nitpicking prick.
+The missing case is in Dale's sleeper, where the possums are eating cranberry sauce with their fingers and watching his TV, the freeloading bastards.
+Dale pays them the four hundred and eighty bucks just to get the hell out of his bunk.
+They take the cash, the cranberry sauce and his pillow, and walk off across the lot holding hands.
+Then dispatch calls with his next load: Allentown, door fourteen, six AM, the same damn cranberry sauce, and Dale puts it in reverse.
+
+### 2026-12-25-B — Cupped and Committed (hobby crowd in season, a late-season duck blind in Stuttgart, Gary)
+_Share line: Send this to the duck hunter who blows his call at every bird in the sky, even the crows._
+It's thirty minutes to shooting light in a flooded duck blind outside Stuttgart, Arkansas, and Dale's waders are already full of goddamn ice water.
+Gary set out four hundred decoys in the dark, and every one of them is turned around staring at the blind, like a choir of plastic assholes.
+Gary's Lab, Duke, hasn't retrieved a duck in nine years, the lazy son of a bitch; he just brings back whatever the hell he feels like.
+The first flight comes in, Dale hits his duck call, and it sounds like a kazoo with emphysema.
+Every mallard in the sky flares, and one of them yells, learn to call, you fat amateur, the feathered prick.
+Gary calls, and he sounds so damn good a hen lands in the blind and asks for his number.
+Duke swims out and comes back with a 1979 Pontiac, still running, the slobbery show-off.
+So Duke drives them into town for calling lessons, and the dog drives like a drunk asshole.
+Stuttgart is the duck-calling capital of the world, and on Main Street a hundred grown men in camo are quacking at each other like it's a goddamn church service.
+The champ is a ninety-year-old lady with one tooth who can call a duck straight out of a can of soup, which is some witchcraft shit.
+She hands Dale her call, he blows it as hard as he can, and it echoes back sixty-five million fucking years.
+Back in the blind at shooting light, a pterodactyl comes over the timber, cupped and committed, the size of a bass boat.
+It lands in the decoys and tries to look like a mallard, which is a dogshit disguise.
+Gary says that's no greenhead, and the pterodactyl says, who the fuck are you calling green.
+Duke swims out and retrieves it, the whole thing, by the foot, the first damn bird he's brought back in nine years.
+It eats Dale's sausage biscuit, the thermos and Gary's hat, and flies off honking like a car alarm, the prehistoric freeloader.
+Gary says same time tomorrow, and Dale hangs his waders by the door, still dripping, with the alarm set for three-thirty.
+
+### 2026-12-25-C — Color Match (errand, the hardware-store paint counter)
+_Share line: Tag the friend who's touched up the same spot on the wall four times and it still doesn't match._
+Dale walks into a hardware store in Duluth, Minnesota, carrying a chunk of his own living-room wall, because the goddamn paint won't match.
+Behind the paint counter is a mole in an apron, blind as hell, and he sniffs the wall and says, beige, like he's a fucking genius.
+The color scanner beeps, thinks about it, and prints a little receipt that says: no, dumbass.
+Every paint chip in the rack starts begging to be picked like puppies at the pound: Eggshell Whisper, Morning Oatmeal, Divorce Beige, and a sad gray named Kevin.
+Kevin says he'll match anything, he's just happy to be on a wall, the desperate little bastard.
+The mole mixes a quart, and it comes out bright green and screaming, and the next one comes out the color of a Tuesday, and the mole says take it or leave it, asshole.
+Dale holds the wall chunk up to the window, and the mole says, oh shit, that's the sunset over Lake Superior, August of '88.
+So they lock up the store, jump in the mole's El Camino and chase the sunset west across Minnesota with an empty paint can, the mole driving by smell, which is fucking terrifying.
+Outside Fargo they catch the last orange sliver of it in the can and slam the lid, and the sun goes out over all of North Dakota.
+North Dakota is pitch black at four in the afternoon, and nobody there notices, because it's December, so who gives a shit.
+Back at the counter, the mole mixes the sunset with a splash of Kevin, and it's a perfect goddamn match.
+Dale rolls it on the wall at home, and it's beautiful, and the whole living room smells like August.
+Then it dries three shades darker, the two-faced bucket of crap.
+Kevin calls from the hardware store to say, told you, buddy, I would've matched, the needy little prick.
+Dale stares at the wall for an hour without blinking.
+Then he gets his hammer and a chisel and cuts out a brand-new chunk, a little bigger this time.
+
+### 2026-12-25-D — Night Crew (a shift stocking shelves overnight at a grocery store)
+_Share line: Tag the friend who works overnights and hasn't seen the sun since Thanksgiving._
+Dale's working overnights stocking shelves at a grocery store in Lubbock, Texas, ten PM to six AM, when the whole place gets weird as shit.
+The second the doors lock, the frozen turkeys climb out of the case and jog laps around the store to stay warm, the naked little bastards.
+Dale's boss is Ron, who nobody has ever seen, and who only talks through the intercom, like a goddamn burning bush.
+Ron says aisle seven, and the soup won't stack, because the chicken noodle and the cream of mushroom hate each other, the salty canned assholes.
+The floor-scrubber guy is a hermit crab in a hard hat doing two miles an hour, and he's still the fastest damn thing on the night crew.
+At three AM, a lady in a bathrobe bangs on the locked door for one lime, then just stares at Dale through the glass, the stubborn old bat.
+Dale gets sick of the intercom, climbs the shelves in the cereal aisle and goes up into the ceiling to find Ron, the faceless jerk.
+He crawls across the whole damn store in the drop ceiling, past three Frisbees and a family of bats watching the security cameras like it's reality TV.
+Over the deli is a little room with a microphone, and Ron is a parrot in a manager's tie who has never once seen the sun, the pale feathered son of a bitch.
+Ron says he's worked overnights so long, he thinks daylight is a rumor corporate made up.
+So at a quarter to six, Dale takes Ron, the turkeys, the soup and the hermit crab up the roof ladder to watch the sun come up over Lubbock.
+The sun comes up, and every one of them screams and covers their eyes like goddamn vampires.
+Ron says it's overrated and goes right back down the hatch, and the turkeys start thawing and panic like hell.
+Down below, the day shift unlocks the doors, and the lady in the bathrobe buys her one lime with a hundred-dollar bill, the cold-blooded menace.
+Aisle seven is a war zone of soup, and the day manager writes Dale up, the chipper little prick.
+Dale drives home at seven with the sun in his eyes, pulls the blackout curtains and sleeps like a rock in a coffin.
+At nine-thirty PM his alarm goes off, and Ron's voice crackles out of it: aisle seven, Dale.
+
+### 2026-12-25-E — Batteries Not Included (at home, Christmas morning)
+_Share line: Tag the friend who steals the batteries out of the TV remote and never puts them back._
+Christmas morning, Dale unwraps a remote-control monster truck, and on the bottom of the box, in tiny goddamn letters: batteries not included.
+It needs four double-A's, and it's staring at him with its little headlights like a starving puppy, the guilt-tripping little shit.
+The junk drawer has thirty-one batteries in it, and every one of them swears to God it's got one more good day left, the lying little bastards.
+Dale licks one to test it, and it tastes like a nickel that gave up on life, which is some sad-ass shit.
+So he steals two out of the TV remote, and the TV gets stuck on one goddamn channel: a man in Norway, slowly knitting a canoe.
+He steals one out of the smoke detector, and now it chirps every forty seconds, and the chirp follows him room to room like a pissed-off cricket.
+He steals the last one out of the wall clock, and time stops at 9:14, and the whole neighborhood freezes mid-shovel, except Dale and the chirp, the relentless asshole.
+The monster truck roars to life, blasts out the dog door, down the frozen street and onto the interstate, with Dale chasing it in his bathrobe and nothing else, God help the neighbors.
+It passes a real eighteen-wheeler on I-35, and the trucker honks and salutes it like a fellow damn professional.
+It jumps the median, lands on a frozen lake and does donuts while two ice fishermen bet beer on it, the degenerate bastards.
+Dale chases it across the ice in slippers and falls on his ass eleven times, and every fall puts a new crack in the lake.
+Then the batteries die, all four at once, a hundred yards out, and the truck just sits there with its dead headlights, the smug little shitbox.
+Dale crawls out on his belly, and the ice says, one more inch, big boy, I dare you.
+He grabs the truck, and back home the clock starts ticking again by itself, out of pure spite, and the neighbors finish shoveling like nothing happened, the clueless pricks.
+The TV's still on the Norwegian canoe man, and he's nearly done, and honestly, it's a damn fine canoe.
+The smoke detector is still chirping, every forty goddamn seconds.
+And under the tree there's one more present for Dale, from his mother, the exact same shape and size as the first one.
