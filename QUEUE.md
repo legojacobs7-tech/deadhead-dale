@@ -1478,7 +1478,7 @@ Then the foot spa starts bawling for its friends down in the basement, loud as h
 So Dale carries it back to the register, returns it, and the sloth hands him his refund on a brand-new gift card.
 
 ## 2026-12-19-A — The Food Truck
-status: approved (random pick, Bill didn't choose)
+status: scheduled 2026-12-27 18:00 CT (episode 67) (random pick, Bill didn't choose) — Buffer, TikTok only (YouTube 1 per 24 h: Hurry Hard 12-27 17:10, Thirty-Seven Cents 12-28 18:00)
 caption share line: Tag the friend who'll wait forty minutes in line for one taco.
 script:
 Dale's in line at a food truck in Ocala, Florida, for one goddamn taco.

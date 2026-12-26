@@ -204,3 +204,13 @@ Next free slots: 2026-12-26 10:00 and 18:00 CT (YouTube on 12-26 used by Doggy B
 
 Next free slot: 2026-12-27 10:00 CT (YouTube on 12-27 used by Hurry Hard; next YouTube no earlier than 12-28 17:45 CT). Buffer queue after this run: TikTok 5 (Chili Cook-Off and Doggy Bag repost due today), YouTube 3. ElevenLabs: account active again (Bill paid ~12-25 midday), this run used ~1.9k credits (two voices + 10 SFX).
 YouTube backlog (never posted there): Hibachi (38), Rental Counter (43), Level Four (45), Eight Seconds (46), Rocky Road (48), You Are Here (50), Ice Fishing (52), The Doorbell Camera (54), Runaway Ramp (56), The Bouquet (60), Drop and Hook (62), Stop, Slow (65).
+
+## Production run 2026-12-26
+| Ep | Title | Buffer video asset id | Status |
+|----|-------|-----------------------|--------|
+| 66 | Thirty-Seven Cents | 6b2f88f91d8c8e1d2d31e848 | scheduled on Buffer 12-27 10:00 CT TikTok (post 6b2f89042b0a87107430b1ab), **12-28 18:00 CT YouTube** (post 6b2f890520526577bbb81455, 24 h 50 min after Hurry Hard's 12-27 17:10); Instagram not linked |
+| 67 | The Food Truck | 6b2f8e55514d5c2662e47acf | scheduled on Buffer 12-27 18:00 CT TikTok only (post 6b2f8e5d1190b2fe84f8b6f2); **YouTube copy NOT scheduled** (Hurry Hard 12-27 17:10, Thirty-Seven Cents 12-28 18:00); Instagram not linked |
+
+Next free slot: 2026-12-28 10:00 CT (YouTube on 12-28 used by Thirty-Seven Cents; next YouTube no earlier than 12-29 18:50 CT). Buffer queue after this run: TikTok 4, YouTube 3 scheduled. Metricool: nothing scheduled 12-26..12-29. ElevenLabs: this run used ~2.0k credits (two voices + 10 SFX).
+Old errored YouTube posts (Hibachi, Rental Counter, Level Four, Eight Seconds) and the Doggy Bag TikTok error are still sitting in Buffer as "error"; nothing re-posted.
+YouTube backlog (never posted there): Hibachi (38), Rental Counter (43), Level Four (45), Eight Seconds (46), Rocky Road (48), You Are Here (50), Ice Fishing (52), The Doorbell Camera (54), Runaway Ramp (56), The Bouquet (60), Drop and Hook (62), Stop, Slow (65), The Food Truck (67).
