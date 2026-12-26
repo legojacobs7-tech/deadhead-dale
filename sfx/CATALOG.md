@@ -358,3 +358,21 @@ Before that day, whoosh (128 uses) and ding (122) were in almost every shot. See
 | truckstart | line of semis starting diesel engines one after another | 4 s (of 23) |
 | slowsax | cheesy romantic slow-dance saxophone | 5 s (of 15) |
 | conedrop | hundreds of plastic traffic cones dropped on asphalt, hollow thunks | 3.5 s (of 4.7) |
+
+## Added 2026-12-26 (ep 66 Thirty-Seven Cents)
+| name | sound | length |
+|------|-------|--------|
+| breadbeeps | a crowd of bread machines beeping frantically out of sync, like a fire drill | 4 s (of 6.6) |
+| footspa | electric foot spa switching on: motor hum, vibrating tub, bubbling water | 3.5 s (of 4.4) |
+| creakstairs | footsteps down creaky wooden basement stairs, eerie low drone | 5 s (of 10.2) |
+| hottubsigh | man lowering into a hot tub, sloshing water, one long satisfied sigh | 4 s (of 4.3) |
+| sweatgulp | cartoon nervous sweat drips plinking, loud anxious gulp | 2.5 s (of 3.2) |
+
+## Added 2026-12-26 (ep 67 The Food Truck)
+| name | sound | length |
+|------|-------|--------|
+| pelicangulp | pelican swallowing a paper order whole: big wet gulp, beak clack | 2.4 s |
+| windowslam | food-truck service window slamming shut + a man's yelp | 1.5 s |
+| peelout | small food truck honks twice, tires screech, engine revs away | 4 s (of 7.5) |
+| highwaywind | 70 mph highway wind roar, cloth flapping hard | 4 s (of 20) |
+| tacogrill | taco meat sizzling on a flat-top, tortillas slapped, spatula scraping | 4 s (of 14.5) |

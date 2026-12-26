@@ -1455,3 +1455,45 @@ They stay all weekend. Somebody builds a gazebo. It's the nicest damn road in Ne
 Then a real road crew pulls up, says, who the fuck put a gazebo in the road, and sets out four hundred cones.
 They hire Kevin on the spot, and they give him a brand-new sign, and it only says the two damn things.
 Dale climbs back up in his truck, still in the sequins, and Kevin looks him dead in the eye and turns it to STOP.
+
+## 2026-12-21-D — Thirty-Seven Cents
+status: approved (random pick, Bill didn't choose)
+caption share line: Tag the friend who still has a gift card with 37 cents on it.
+script:
+Dale's at a home store in Mesa, Arizona, with a gift card that's got exactly thirty-seven goddamn cents on it.
+The card is worn soft as an old sock, and it's got a tan line, because it's been in his wallet longer than his license.
+He asks the cashier, a sloth in a polo shirt, what costs thirty-seven cents, and it takes the sloth four full minutes to say, nothing, man.
+A candle in aisle three says it's three bucks, but for Dale, thirty-seven cents and a kiss, the horny little wax bastard.
+A wooden spoon says it'll go for free if Dale tells it it's pretty. He does. It wasn't worth the shit it did to his soul.
+The gift card starts sweating. It says, Dale, if you don't spend me, I expire, and if I expire, I go to the place.
+The place is the clearance aisle, and at the end of it there's a staircase going down that sure as hell wasn't there yesterday.
+Down there is every Christmas gift nobody wanted: foot spas still in the plastic, bread makers crying in a corner, ten thousand singing fish.
+One of the fish is Gary's, from the white elephant, and it starts singing Dale's name like it's been waiting all goddamn year.
+The fish says everything down here is thirty-seven cents, but nothing down here is allowed to leave, which is a hell of a business model.
+Dale grabs a foot spa and runs, and the bread makers chase him up the stairs, beeping like a fire drill from hell.
+He slams the clearance door, and the foot spa in his arms is shaking, because it has never seen a goddamn window.
+At the register, the sloth rings it up: thirty-seven cents, even. The card hits zero.
+The gift card lets out one long sigh, like a man getting into a hot tub, and dies happy, and the sloth sheds one slow-ass tear.
+Then the foot spa starts bawling for its friends down in the basement, loud as hell, right there in Dale's arms.
+So Dale carries it back to the register, returns it, and the sloth hands him his refund on a brand-new gift card.
+
+## 2026-12-19-A — The Food Truck
+status: approved (random pick, Bill didn't choose)
+caption share line: Tag the friend who'll wait forty minutes in line for one taco.
+script:
+Dale's in line at a food truck in Ocala, Florida, for one goddamn taco.
+The truck is called Lil' Ricky's, and it's alive, and it keeps revving its engine at Dale's semi across the lot like a horny little shit.
+The cook in the window is a pelican, and he takes every order in his beak and swallows it, the greedy bastard.
+The menu has one item. It says TACO, and under that, in tiny letters, PROBABLY. Real fucking confidence.
+Dale finally gets to the window, and the pelican says, we're out, pal, and slams the window shut on his mustache.
+Then Lil' Ricky honks twice and peels out of the lot with Dale still stuck in the window by his goddamn face.
+Now Dale's flapping off the side of a food truck on the interstate at seventy miles an hour, yelling every swear word he knows, and a couple brand-new ones.
+They pass Dale's own semi going the other way, and nobody's driving it, and it's chasing Lil' Ricky like a lovesick dumbass.
+Inside, the pelican flips the sign from PROBABLY to DEFINITELY and starts cooking, and it smells incredible, which pisses Dale off even more.
+At a red light in Gainesville, the window cracks open, and the pelican hands Dale a taco. Just hands it to him. While he's still stuck by the mustache.
+It's the best taco Dale has ever eaten, and he cries, a big hairy man, crying on the side of a food truck at a red light like a goddamn baby.
+The pelican says, that'll be fourteen dollars. Fourteen dollars for one taco, you feathery crook.
+Dale pays. Lil' Ricky turns around, drives back to Ocala, and parks in the exact same spot like nothing happened, the lying piece of shit.
+Dale's semi pulls in next to him, and the two trucks just idle there, not making eye contact, like a couple of exes at a damn funeral.
+The window lets go of his mustache, and Dale stands up, and he's starving again, because it was one fucking taco.
+So he walks to the back of the line.
