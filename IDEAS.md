@@ -4050,3 +4050,104 @@ He grabs the truck, and back home the clock starts ticking again by itself, out 
 The TV's still on the Norwegian canoe man, and he's nearly done, and honestly, it's a damn fine canoe.
 The smoke detector is still chirping, every forty goddamn seconds.
 And under the tree there's one more present for Dale, from his mother, the exact same shape and size as the first one.
+
+## Batch 2026-12-26
+
+Shaped by LEARNINGS.md: crowd-aimed settings are what get shared — Tarp It (trucker on the job) climbed to 17 TikTok shares over three days and Ice Fishing (hobby crowd) is at 4,629 views / 120 shares, while the very random Bouquet and at-home On Your Head sit at 0–1. So A is Dale on the job as a trucker (the ELD clock running out eight miles from home, #truckerlife) and B is a hobby crowd in season (11:15 PM beer-league hockey, beer leaguers) — experiment 8 — each with a share line naming the crowd. C (the eye doctor) and D (a self-serve car wash) are the other outings; E (Aunt Pam's fruitcake, the day after Christmas) is the at-home wildcard. Line 1 names the place in plain words, the absurd image by line 2–3, the swerve ~40–50% in and back. 16–17 short lines each, aiming under ~95 s. Freshness (Bill, 11-30): Gary only in B, the goose only in D, no horse, no cops/courts/lawyers/unions/rent, no "since 19xx"; new shapes (A: a casino behind the sleeper wall; B: a second league under the ice; C: a dilated-eyes boat ride; D: the car wash floats down a river; E: an underground city of regifted fruitcakes); new towns (Rawlins, Marquette, Bangor, Macon, Tampa); varied insults. Endings lead into line 1, never repeat it. Italic line = suggested caption share line (not voiced).
+
+### 2026-12-26-A — Out of Hours (trucking, the logbook clock runs out eight miles from home)
+_Share line: Send this to the trucker whose clock always runs out eight miles from his own house._
+Dale's on Highway 287 outside Rawlins, Wyoming, eight miles from his own house, when his goddamn logbook clock hits zero.
+The ELD on the dash is a little screen with a smug little face, and it says, that's it, cowboy, ten hours off, starting now, dumbass.
+From the shoulder he can see his porch light, and his recliner is in the front window, waving at him like a lonely bastard.
+Dale asks for personal conveyance, and the ELD says personal conveyance is for personal shit, not for missing your damn chair.
+So the recliner gets up, walks out the front door in its slippers and starts hitchhiking down 287 toward the truck.
+A moose in a pickup stops for it, then wants forty bucks gas money for eight miles, the cheap antlered prick.
+Dale rolls forward one inch to meet them halfway, and the ELD screams like a car alarm and logs a violation, you sneaky fat bastard.
+So Dale climbs into the sleeper to wait it out, and the back wall of the sleeper opens into a casino.
+It's full of truckers who ran out of hours eight miles from home, some of them years ago, the poor dumb sons of bitches, and one guy's beard is caught in a slot machine.
+The blackjack dealer is an ELD with little arms, and every card he flips just says OFF DUTY, the crooked little shithead.
+Dale bets his whole goddamn load of garden hoses on red, and it comes up SLEEPER BERTH, which isn't even a fucking color.
+He crawls back out into the cab broke, and the recliner and the moose are in the passenger seat eating his beef jerky, the freeloading assholes.
+Ten hours later the sun comes up, and the recliner's asleep with the moose's head in its lap, which is cute as shit.
+The ELD says morning, sunshine, you've got eleven hours of drive time, don't fuck it up.
+Dale drives eight miles, pulls into his driveway, and dispatch calls: hot load in Rock Springs, right goddamn now.
+The recliner climbs out at the porch, the moose keeps the seat, and Dale turns that rig right back around.
+Eleven hours later he's headed home on 287 with his porch light in sight, and the little screen starts counting: three, two, one.
+
+### 2026-12-26-B — Beer League (hobby crowd in season, 11:15 PM rec hockey, Gary)
+_Share line: Send this to the beer-league guy who celebrates every goal like he just won the Stanley Cup._
+It's beer-league hockey night at a rink in Marquette, Michigan, eleven-fifteen PM ice time, and Dale's hockey bag smells like a goddamn crime scene.
+He unzips it, and his elbow pads crawl out on their own and beg for a shower, the stinky little bastards.
+Gary's in goal, fifty-eight years old, and he naps standing up between shots like a damn flamingo.
+The other team is the Ice Holes, nine beavers in matching jerseys, and their center chirps Dale before the puck even drops: nice gut, Zamboni.
+Dale goes for a dangle, his skates go two different directions, and he does the splits like a drunk-ass ballerina.
+The ref is a snowman with a whistle who hates everybody equally, and he calls Dale for tripping over his own goddamn stick.
+The penalty box door shuts, and the whole box drops like an elevator, straight through the ice into Lake Superior.
+At the bottom there's another beer league, sturgeon playing upside down on the underside of the ice, and it's zero-zero because nobody's ever found the fucking puck.
+A sturgeon the size of a canoe gives Dale one piece of advice: go to the net and fall on something, which is the only move any beer leaguer has ever had.
+Two minutes are up, the box shoots back up through the ice, and Dale pops out soaking wet and somehow smelling worse, which shouldn't be goddamn possible.
+Last minute, tie game, Dale gets the puck, goes to the net and falls on the beaver goalie like a sack of wet laundry.
+The puck trickles in off his ass, and the goal light comes on.
+Dale celebrates so hard he slides the whole length of the ice on his belly and knocks Gary out cold, his own damn goalie.
+Gary wakes up and says that was the ugliest fucking goal he's ever seen, and he's proud as hell.
+In the handshake line every beaver calls Dale a lucky fat bastard, and the center bites his glove clean off.
+In the locker room the snowman ref cracks a Busch Light and melts into a puddle, still bragging about the time he almost played juniors.
+Dale stuffs the wet gear back in the bag, and it rides in his truck for a week with the windows up, cooking like a stew from hell, until next Thursday night.
+
+### 2026-12-26-C — One or Two (errand, the eye doctor)
+_Share line: Tag the friend who panics and just guesses at "one or two" at the eye doctor._
+Dale's at the eye doctor in Bangor, Maine, with his face jammed in that big goddamn binocular machine.
+The doctor is an owl in a lab coat, and she clicks a lens and says, one, or two, like it's a fucking hostage negotiation.
+They look exactly the same, so Dale panics and says two, and the owl writes it down like a confession.
+Click: one, or two. Dale says one, and the owl says, you said two last time, you lying sack of shit.
+The eye chart on the wall starts with a big E, and the bottom line just says DALE YOU'RE BLIND AS HELL.
+The air-puff machine blows into his eye so hard his cap flies off and his mustache parts down the middle like a damn comb-over.
+Then the owl puts in the dilating drops, and Dale's pupils get as big as two bowling balls, and the light hurts like a bitch.
+He stumbles out to the parking lot, climbs into what he's damn sure is his pickup, and it's a lobster boat.
+He steers it down the Penobscot River, honking at buoys he thinks are stop signs and flipping off a lighthouse for tailgating.
+A lobster climbs up on the dash and says he can't see shit either, his eyes are on sticks, so they navigate by yelling.
+Out in the bay a whale comes up beside the boat, opens one giant eye and says, one, or two, and Dale screams his goddamn head off.
+The owl swoops out over the water, grabs Dale by the collar and drops him back in the exam chair, dripping wet and smelling like low tide.
+Click: one, or two, and this time two is clear as goddamn day.
+She picks his frames for him, giant round ones, and now he looks like her fat-ass uncle.
+He walks out seeing everything perfectly, including a seagull shitting on his windshield in high definition.
+He sets the new glasses on the seat, sits right on them, and the owl's office calls before the crunch is even over: we can fit you in right now.
+
+### 2026-12-26-D — The Car Wash (errand, a self-serve car wash bay, goose cameo)
+_Share line: Tag the friend who keeps feeding quarters into the car wash because he's not leaving with one spot of soap on it._
+Dale pulls his pickup into a self-serve car wash in Macon, Georgia, with eleven bucks in quarters and a goddamn plan.
+It's two dollars for four minutes, and the dial has nine settings, including PRE-SOAK, TIRE CLEANER and one that just says DON'T.
+The foaming brush hangs on the wall like a drunk at a bus stop, and it says, you gonna use me or just stare at me, big boy?
+It's full of somebody else's mud and pine needles, plus a whole goose, who pokes its head out and hisses at Dale like a feathered asshole.
+With thirty seconds left the timer starts beeping, and Dale jams in quarters like a grandma at a slot machine, sweating his ass off.
+The pressure wand kicks so hard it blasts Dale backward across the bay and peels the paint off the goddamn vending machine.
+Then he turns the dial to DON'T, because what the hell.
+Foam fills the bay to the roof, and the whole car wash floats off its slab and down the Ocmulgee River like Noah's ark, with a fucking pickup inside.
+The goose steers, and it's the worst damn captain on the river.
+A heron on a dock flags them down for a rinse and pays in crawfish, the tight-fisted bastard.
+Then the timer runs out, every bubble pops at once, and the car wash lands back on its slab in Macon with a thud, like nothing ever fucking happened.
+The truck is the cleanest goddamn truck in Georgia for exactly four seconds.
+He hits SPOT-FREE RINSE, and it leaves spots, the lying little faucet.
+A dump truck full of red Georgia clay drives by and sneezes all over his hood, the dirty bastard.
+The goose climbs into the passenger seat and buckles up like it lives there now, the entitled shit.
+Dale looks at the clay, looks at his one last quarter, drives to the bank and gets eleven more bucks in quarters.
+
+### 2026-12-26-E — The Fruitcake (at home, the day after Christmas, Aunt Pam callback)
+_Share line: Tag the relative who's been regifting the same fruitcake to the whole family for years._
+It's the day after Christmas, and Dale is trying to throw out the fruitcake Aunt Pam gave him.
+It weighs nineteen pounds, it's shiny as a goddamn bowling ball, and the cherries in it blink at him.
+He drops it in the trash can, and the trash can spits it back on the kitchen floor and says, hell no, not again.
+The fruitcake doesn't dent; the floor does, the cheap-ass linoleum.
+The dog sniffs it, packs a little bag and goes to stay at the neighbor's, the disloyal little shit.
+Dale throws it in the backyard, and it comes back like a boomerang and knocks his cap off, the fruity bastard.
+He mails it to Antarctica, and three days later a penguin mails it back with a note: fuck off, Dale.
+So he digs a hole in the backyard to bury it, and eight feet down he breaks into a whole underground city of fruitcakes.
+It's every regifted fruitcake in America, thousands of them, with streets, a bowling alley and a goddamn mayor.
+The mayor is a fruitcake with a monocle, who says every one of them has been regifted thirty times and is still perfectly edible, the smug candied prick.
+They throw a parade for Dale, the first human to ever dig down that far, and then they make him eat a slice.
+It tastes like a scented candle soaked in a sailor's rum, and his teeth glue shut for three goddamn hours.
+The citizens throw raisins at him and chant his name, the sticky little shits.
+He climbs out of the hole, and the fruitcake is already sitting on his kitchen table, cherries blinking, waiting.
+So Dale gives up, wraps it back in the same damn paper and ships it to his cousin in Tampa.
+Next December twenty-sixth there's a knock, and it's on his porch with a bow on it and a note in Aunt Pam's handwriting: Merry Christmas, dumbass.
