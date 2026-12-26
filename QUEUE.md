@@ -1457,7 +1457,7 @@ They hire Kevin on the spot, and they give him a brand-new sign, and it only say
 Dale climbs back up in his truck, still in the sequins, and Kevin looks him dead in the eye and turns it to STOP.
 
 ## 2026-12-21-D — Thirty-Seven Cents
-status: approved (random pick, Bill didn't choose)
+status: scheduled 2026-12-27 10:00 CT (episode 66) (random pick, Bill didn't choose) — Buffer, TikTok 10:00 + YouTube 12-28 18:00 only
 caption share line: Tag the friend who still has a gift card with 37 cents on it.
 script:
 Dale's at a home store in Mesa, Arizona, with a gift card that's got exactly thirty-seven goddamn cents on it.
