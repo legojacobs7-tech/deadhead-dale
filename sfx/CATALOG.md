@@ -376,3 +376,21 @@ Before that day, whoosh (128 uses) and ding (122) were in almost every shot. See
 | peelout | small food truck honks twice, tires screech, engine revs away | 4 s (of 7.5) |
 | highwaywind | 70 mph highway wind roar, cloth flapping hard | 4 s (of 20) |
 | tacogrill | taco meat sizzling on a flat-top, tortillas slapped, spatula scraping | 4 s (of 14.5) |
+
+## Added 2026-12-27 (ep 68 Out of Hours)
+| name | sound | length |
+|------|-------|--------|
+| eldalarm | dashboard logging device shrieking like a car alarm, harsh electronic whoops | 2.9 s |
+| casino | casino floor: slot machines jingling, coins clattering, crowd murmur | 4 s |
+| moosegrunt | moose's deep grumpy bellowing grunt | 1.0 s |
+| reclinerwalk | leather recliner creaking along, slippers shuffling on gravel | 1.3 s |
+| carddeal | blackjack dealer snapping cards onto felt, chips clicking | 1.1 s |
+
+## Added 2026-12-27 (ep 69 Shake It)
+| name | sound | length |
+|------|-------|--------|
+| globeshake | snow globe shaken hard: water sloshing, glitter swishing in glass | 2.1 s |
+| tinymegaphone | tiny chipmunk-voiced mayor yelling through a small megaphone | 1.3 s |
+| houseshake | whole house shaking: furniture rattling, dishes clattering, thuds into the ceiling | 2.5 s |
+| giftwrap | crinkly wrapping paper folded, packing tape pulled and stuck | 2.1 s |
+| paperrip | wrapping paper torn open in one rip, then sleigh bells | 2.2 s |
