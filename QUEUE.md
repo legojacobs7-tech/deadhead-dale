@@ -1519,3 +1519,25 @@ The ELD says morning, sunshine, you've got eleven hours of drive time, don't fuc
 Dale drives eight miles, pulls into his driveway, and dispatch calls: hot load in Rock Springs, right goddamn now.
 The recliner climbs out at the porch, the moose keeps the seat, and Dale turns that rig right back around.
 Eleven hours later he's headed home on 287 with his porch light in sight, and the little screen starts counting: three, two, one.
+
+## 2026-12-24-E — Shake It
+status: scheduled 2026-12-28 18:00 CT (episode 69) (random pick, Bill didn't choose) — Buffer, TikTok only (YouTube 1 per 24 h: Thirty-Seven Cents 12-28 18:00, Out of Hours 12-29 18:50)
+caption share line: Send this to the friend who shakes every snow globe in the store.
+script:
+Gary got Dale a snow globe for Christmas, and Dale gives it one good goddamn shake.
+Inside is a tiny town with a church, a bakery and two hundred tiny people who just got blizzarded for no damn reason.
+The tiny mayor climbs on the bakery roof with a megaphone and calls Dale a fat sky bastard.
+Dale says sorry, but they can't hear him through the glass, so he writes SORRY on a sticky note, backwards, like a dumbass.
+They think it's a prophecy, and by dinner they've built a church to it, with a steeple shaped like his fucking mustache.
+Dale sets the globe on the windowsill so they get some sun, and they get a ten-year drought, the poor little bastards.
+He gives it a tiny shake to fix it, and the bakery ends up on top of the church, and the mayor ends up on top of the baker's wife, which is nobody's damn business.
+Then Dale's whole house shakes, and his recliner, his TV and his belly all hit the ceiling at once.
+When it settles, the sky outside is curved glass, and a giant eyeball is pressed against it, and the eyeball is Gary.
+Giant Gary is in a gift shop, shaking every globe on the shelf like a toddler on a sugar high, the big dumb bastard.
+So Dale and the tiny mayor both hold up sticky notes: STOP SHAKING, ASSHOLE.
+Giant Gary reads it, thinks it's adorable, and buys it.
+He wraps it in paper, and Dale's whole world goes dark and smells like tape for three goddamn weeks.
+On Christmas morning, the paper rips, and the sky is a giant Dale in a red cap, looking down with a mustache the size of Texas.
+Giant Dale says, aw hell, Gary, you shouldn't have.
+The tiny mayor looks up at Dale, and Dale looks up at giant Dale, and they both whisper, oh shit.
+Giant Dale grins and gets a real good grip on the globe.

@@ -218,4 +218,7 @@ YouTube backlog (never posted there): Hibachi (38), Rental Counter (43), Level F
 ## Production run 2026-12-27
 | Ep | Title | Buffer video asset id | Status |
 |----|-------|-----------------------|--------|
-| 68 | Out of Hours | 6b30dad5f18b2803f4db54ee | scheduled on Buffer 12-28 10:00 CT TikTok (post 6b30dae0099bea9d03f1eca5), **12-29 18:50 CT YouTube** (post 6b30dae17b4f623d925abf08, 24 h 50 min after Thirty-Seven Cents' 12-28 18:00); Instagram not linked |
+| 68 | Out of Hours | 6b30dad5f18b2803f4db54ee | scheduled on Buffer 12-28 10:00 CT TikTok (post 6b30dae0099bea9d03f1eca5), **12-29 18:50 CT YouTube** (post 6b30dae17b4f623d925abf08, 24 h 50 min after Thirty-Seven Cents' 12-28 18:00); Instagram not linked || 69 | Shake It | 6b30df522e3fff490bfae3e9 | scheduled on Buffer 12-28 18:00 CT TikTok only (post 6b30df5a3e18cd50049d07bf); **YouTube copy NOT scheduled** (Thirty-Seven Cents 12-28 18:00, Out of Hours 12-29 18:50); Instagram not linked |
+
+Next free slot: 2026-12-29 10:00 CT (YouTube on 12-29 used by Out of Hours 18:50; next YouTube no earlier than 12-30 19:40 CT). Buffer queue after this run: TikTok 4, YouTube 3 scheduled. Metricool: nothing scheduled 12-27..12-30 (December limit used up; resets 01-01). ElevenLabs: this run used ~2.0k credits (two voices + 10 SFX).
+YouTube backlog (never posted there): Hibachi (38), Rental Counter (43), Level Four (45), Eight Seconds (46), Rocky Road (48), You Are Here (50), Ice Fishing (52), The Doorbell Camera (54), Runaway Ramp (56), The Bouquet (60), Drop and Hook (62), Stop, Slow (65), The Food Truck (67), Shake It (69).
