@@ -4151,3 +4151,104 @@ The citizens throw raisins at him and chant his name, the sticky little shits.
 He climbs out of the hole, and the fruitcake is already sitting on his kitchen table, cherries blinking, waiting.
 So Dale gives up, wraps it back in the same damn paper and ships it to his cousin in Tampa.
 Next December twenty-sixth there's a knock, and it's on his porch with a bow on it and a note in Aunt Pam's handwriting: Merry Christmas, dumbass.
+
+## Batch 2026-12-27
+
+Shaped by LEARNINGS.md: the trucker-on-the-job episodes are what get shared. Tarp It is at 725 TikTok views and 17 shares, while the hobby-crowd episodes Chili Cook-Off and Hurry Hard sit at 293–294 views with 0 shares, so Ice Fishing is still the only hobby-crowd hit. So A puts Dale on the job as a trucker (the driver-facing camera, #truckerlife). B keeps experiment 8 going with a different crowd in season: a model train show (train guys and their layouts). C (the grocery express lane) and D (a shift at a New Year's fireworks tent) are the other outings. E (setting up the Christmas phone) is the at-home wildcard. Line 1 names the place in plain words, the absurd image comes by line 2–3, and the swerve lands ~40–60% in, then comes back. Each script has 16–17 short lines, aiming under ~95 s. Freshness (Bill, 11-30): Gary only in B, the goose only in E, no horse, no cops/courts/lawyers/unions/rent, no "since 19xx". New shapes: A, the cab becomes a TV hit; B, tiny train robbers rob both layouts; C, the cart's items hold roster cuts; D, a silent firework finally talks and lifts the tent off the lot; E, the old phone's funeral slideshow. New towns: Kingman, Altoona, Pocatello, Joplin. Insults are varied, and every ending leads into line 1 without repeating it. The italic line is the suggested caption share line (not voiced).
+
+### 2026-12-27-A — Eyes on the Road (trucking, the driver-facing camera)
+_Share line: Send this to the trucker whose company just stuck a camera in his face._
+Dale's company just stuck a camera in his cab, pointed right at his face, on I-40 outside Kingman, Arizona.
+It's a little black dome on the windshield, and the first thing it says is, I see you, fatass.
+He yawns, and it beeps and logs a DROWSY EVENT, the snitchy little bastard.
+He eats one Slim Jim, it logs DISTRACTED EATING, and safety calls to ask what flavor, the nosy sons of bitches.
+He scratches his nose, and that's a phone violation, because apparently his goddamn finger looks like a Samsung.
+By Flagstaff the footage is streaming live, and somehow it's the number one goddamn show in America.
+A laugh track plays every time he sighs, and a studio audience gasps when he checks his mirrors, like it's a fucking soap opera.
+A network executive, a coyote in sunglasses, climbs in at a rest area and says the ratings are dipping, so do something crazy, you boring shit.
+Dale does sixty-two in a sixty-five, and the coyote says that's the worst television he's seen in his goddamn life.
+They bring in a celebrity guest star, a cactus in a sequin jacket, who rides shotgun and pokes Dale every time he blinks.
+Then the show gets a spin-off, which is just the sleeper camera filming him snore, and it wins three Emmys, the lucky asshole.
+Fan mail floods every truck stop on I-40, and it's all marriage proposals for the camera, not Dale, the shallow bastards.
+At a truck stop in Gallup a crowd of fans begs him to do the yawn, so he does, and the camera logs it, the heartless piece of shit.
+Then he finally picks his nose, live, coast to coast, and the show gets cancelled in the middle of the goddamn episode.
+The laugh track packs up, the coyote takes the cactus, and the camera unplugs itself and hitchhikes to Hollywood, the ungrateful bitch.
+Dale drives on to Tucumcari alone, in peace, scratching whatever the hell he wants.
+Monday morning a guy from the company climbs into the cab with a drill and a brand-new little black dome.
+
+### 2026-12-27-B — The Layout (hobby crowd in season, a model train show, Gary)
+_Share line: Send this to the train guy who won't let anybody touch the layout._
+It's the model train show at the fairgrounds in Altoona, Pennsylvania, and Gary has been building his layout in the basement for nine goddamn years.
+It's a whole tiny town on two folding tables, and every tiny person in it hates Gary's guts.
+Gary's in a striped engineer cap and a vest with forty pins on it, and he slaps Dale's hand away from the layout like a goddamn mother hen.
+Across the aisle is the club president, a weasel in a conductor's hat with a layout the size of a swimming pool, the smug little prick.
+The judges are three old men with magnifying glasses who say "hm" in a way that makes Gary sweat through his shit.
+Dale leans in to look at the tiny diner, and his belly knocks over the water tower and floods half of Gary's town.
+Tiny people in tiny rowboats scream up at him and call him Godzilla, fat-ass Godzilla.
+Then tiny outlaws on tiny horses hold up Gary's freight train and steal its cargo, one crinkle fry Dale dropped, which to them is the gold of the goddamn West.
+Gary screams "my boxcars!" and dives under the table to fix the wiring, and the whole layout loses power.
+So Dale picks up the train and runs it around the track by hand going choo-choo, the most humiliating shit a grown man has ever done in Altoona.
+The weasel laughs so hard his conductor hat falls into his own tunnel, the snooty bastard.
+Then the tiny outlaws ride across the aisle and rob his train too, and his whole little Christmas village goes up in pretend smoke.
+The judges say "hm" and give Gary first place for "realistic natural disaster," which Gary pretends he planned, the lying son of a bitch.
+The weasel calls it rigged bullshit and storms out with his transformer under his arm.
+On the drive home the tiny outlaws ride along in Dale's glove box, splitting the crinkle fry and plotting their next damn job.
+Three hundred sixty-four days later, Gary's loading two folding tables into Dale's truck.
+
+### 2026-12-27-C — Ten Items or Less (store run, the grocery express lane)
+_Share line: Tag the friend who rolls into the ten-items-or-less lane with eleven and acts like nobody can count._
+Dale's in the express lane at a grocery store in Pocatello, Idaho, and the sign says TEN ITEMS OR LESS.
+He's got eleven, and the sign leans down off its pole and counts them out loud like a goddamn gym teacher.
+The guy behind him has three items and a face like he's about to call Dale's mother, the judgmental prick.
+The cashier is a ferret in a visor who just says "sir" over and over, each one meaner than the last, the sassy little shit.
+Dale says the two bananas are attached, so that's one item, and the sign says that's bullshit and you know it.
+So the items have to decide which one of them gets cut, like the last day of goddamn football camp.
+The beef jerky says he's a veteran, he's ridden in every cart Dale's ever pushed, don't you fucking dare.
+The canned beans start crying, the ketchup gives a speech about teamwork, and the toilet paper says, you need me, Dale, you know you need me, you fat bastard.
+The bananas break up rather than lose each other, which is the saddest goddamn thing anybody in Pocatello has ever seen.
+Then a bag of kale nobody remembers putting in the cart says, it's fine, I'll go, I was never really one of you.
+Dale didn't buy any kale; it's been riding in every cart in Idaho for years looking for a family, the sneaky leafy bastard.
+The whole store slow-claps as the kale walks back to produce dragging a tiny suitcase.
+The sign says fine, ten items, the ferret scans everything, and the total is forty-one eighteen for some goddamn reason.
+Then the guy behind him rolls a second cart out from behind the pie display with forty-seven more items, and the sign doesn't say one damn word, the two-faced son of a bitch.
+Out in the parking lot Dale realizes he forgot the one thing he came for, which was milk.
+He goes back in, grabs the milk, a bag of chips and nine other things, and walks straight to the express lane.
+
+### 2026-12-27-D — Big Daddy (a shift at a fireworks tent before New Year's Eve)
+_Share line: Tag the guy who drops four hundred bucks at the fireworks tent every New Year's Eve._
+Dale's working a fireworks tent on a gravel lot outside Joplin, Missouri, the day before New Year's Eve.
+The fireworks are all alive, and the Roman candles hang around the cash box gossiping like a bunch of nosy-ass bridesmaids.
+On the top shelf sits a giant cake called Big Daddy, who hasn't said one goddamn word in three years and stares at everybody.
+The first customer has a wad of cash and wants "the loudest shit you got," and Big Daddy slowly shakes his head no.
+Then a family of skunks wants sparklers, and the dad haggles like it's a goddamn used-car lot.
+The black snake pellets keep crawling out of their box and pooping ash on the counter, the nasty little bastards.
+A bottle rocket asks for the afternoon off because tomorrow's his big night, and Dale says hell no, you get one night a year like everybody else.
+At sundown a guy in a camo jacket buys every firework in the tent except Big Daddy, because Big Daddy didn't like the look of that motherfucker.
+Dale's alone in an empty tent with Big Daddy, and Big Daddy finally speaks, in a voice like a cement mixer: light me.
+Dale says not inside the goddamn tent, and Big Daddy says, do it, you chickenshit.
+Dale says no, so Big Daddy lights himself with a lighter he's apparently had this whole damn time.
+The tent lifts off the gravel like a hot-air balloon, with Dale hanging onto the cash box, and floats over Joplin raining red, white and green.
+The whole town comes outside to watch, and a crow on a power line says it's the most beautiful thing he's seen in his miserable fucking life.
+The tent drifts down into a cornfield, and Big Daddy is just a smoking cardboard box with a smile on it.
+The fireworks boss shows up with a clipboard and says that was the whole goddamn inventory, and it's coming out of Dale's paycheck.
+Dale's paycheck is nine goddamn dollars.
+So next December thirtieth he's back on the gravel lot with a new tent, and on the top shelf a brand-new Big Daddy is already staring at him.
+
+### 2026-12-27-E — New Phone (at home, setting up the Christmas phone, goose cameo)
+_Share line: Send this to the dad who still hasn't set up the phone he got for Christmas._
+Dale's at the kitchen table setting up the new phone he got for Christmas, and the old one lies next to it like a dying grandpa.
+The old phone has a cracked screen, eleven percent battery and a voice like an ashtray: don't you fucking replace me, Dale.
+The new phone is shiny and peppy and says hi, let's get started, like a goddamn camp counselor.
+It wants a password with one capital, one number, one symbol and one secret he's never told anybody, the nosy little shit.
+Then it wants his face, so he moves his head in a slow circle, and it says, that's not a face, that's a ham, try again.
+After eleven tries a goose wanders through the kitchen, glances at the phone once, and it unlocks, and from now on it only opens for the goose, the feathered asshole.
+The transfer starts, and the old phone plays a slideshow of their whole life together like a funeral, sobbing.
+Four thousand blurry photos of Dale's own thumb, nine hundred screenshots of truck-stop menus, and a three-hour video of a raccoon fighting a lawn chair, which is goddamn art.
+The progress bar says two minutes left, then four hours left, then just LOL, the lying little bitch.
+His contacts march across the table one by one into the new phone: Don Tire Guy, Do Not Answer, and Do Not Answer Two, which is his own damn mother.
+The new phone asks to update, Dale says later, it updates anyway, and every app comes back in a different place, like some asshole rearranged his kitchen.
+Meanwhile the goose is on the couch with the new phone, ordering forty pounds of bread on Dale's card.
+At last it's done, the old phone whispers "remember me" and goes dark forever, and Dale gets choked up, which is bullshit, it's a phone.
+He drops it in the junk drawer with nine other old phones, and they welcome it like a goddamn retirement home.
+The new phone buzzes: thanks for setting me up, also I'm cracked now, the goose dropped me.
+Next Christmas there's a little box under the tree with Dale's name on it, and it's the exact same goddamn size as a phone.
