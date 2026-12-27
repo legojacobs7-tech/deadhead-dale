@@ -1497,3 +1497,25 @@ Dale pays. Lil' Ricky turns around, drives back to Ocala, and parks in the exact
 Dale's semi pulls in next to him, and the two trucks just idle there, not making eye contact, like a couple of exes at a damn funeral.
 The window lets go of his mustache, and Dale stands up, and he's starving again, because it was one fucking taco.
 So he walks to the back of the line.
+
+## 2026-12-26-A — Out of Hours
+status: scheduled 2026-12-28 10:00 CT (episode 68) (random pick, Bill didn't choose) — Buffer, TikTok 10:00 + YouTube 12-29 18:50 only
+caption share line: Send this to the trucker whose clock always runs out eight miles from his own house.
+script:
+Dale's on Highway 287 outside Rawlins, Wyoming, eight miles from his own house, when his goddamn logbook clock hits zero.
+The ELD on the dash is a little screen with a smug little face, and it says, that's it, cowboy, ten hours off, starting now, dumbass.
+From the shoulder he can see his porch light, and his recliner is in the front window, waving at him like a lonely bastard.
+Dale asks for personal conveyance, and the ELD says personal conveyance is for personal shit, not for missing your damn chair.
+So the recliner gets up, walks out the front door in its slippers and starts hitchhiking down 287 toward the truck.
+A moose in a pickup stops for it, then wants forty bucks gas money for eight miles, the cheap antlered prick.
+Dale rolls forward one inch to meet them halfway, and the ELD screams like a car alarm and logs a violation, you sneaky fat bastard.
+So Dale climbs into the sleeper to wait it out, and the back wall of the sleeper opens into a casino.
+It's full of truckers who ran out of hours eight miles from home, some of them years ago, the poor dumb sons of bitches, and one guy's beard is caught in a slot machine.
+The blackjack dealer is an ELD with little arms, and every card he flips just says OFF DUTY, the crooked little shithead.
+Dale bets his whole goddamn load of garden hoses on red, and it comes up SLEEPER BERTH, which isn't even a fucking color.
+He crawls back out into the cab broke, and the recliner and the moose are in the passenger seat eating his beef jerky, the freeloading assholes.
+Ten hours later the sun comes up, and the recliner's asleep with the moose's head in its lap, which is cute as shit.
+The ELD says morning, sunshine, you've got eleven hours of drive time, don't fuck it up.
+Dale drives eight miles, pulls into his driveway, and dispatch calls: hot load in Rock Springs, right goddamn now.
+The recliner climbs out at the porch, the moose keeps the seat, and Dale turns that rig right back around.
+Eleven hours later he's headed home on 287 with his porch light in sight, and the little screen starts counting: three, two, one.

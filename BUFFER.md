@@ -214,3 +214,8 @@ YouTube backlog (never posted there): Hibachi (38), Rental Counter (43), Level F
 Next free slot: 2026-12-28 10:00 CT (YouTube on 12-28 used by Thirty-Seven Cents; next YouTube no earlier than 12-29 18:50 CT). Buffer queue after this run: TikTok 4, YouTube 3 scheduled. Metricool: nothing scheduled 12-26..12-29. ElevenLabs: this run used ~2.0k credits (two voices + 10 SFX).
 Old errored YouTube posts (Hibachi, Rental Counter, Level Four, Eight Seconds) and the Doggy Bag TikTok error are still sitting in Buffer as "error"; nothing re-posted.
 YouTube backlog (never posted there): Hibachi (38), Rental Counter (43), Level Four (45), Eight Seconds (46), Rocky Road (48), You Are Here (50), Ice Fishing (52), The Doorbell Camera (54), Runaway Ramp (56), The Bouquet (60), Drop and Hook (62), Stop, Slow (65), The Food Truck (67).
+
+## Production run 2026-12-27
+| Ep | Title | Buffer video asset id | Status |
+|----|-------|-----------------------|--------|
+| 68 | Out of Hours | 6b30dad5f18b2803f4db54ee | scheduled on Buffer 12-28 10:00 CT TikTok (post 6b30dae0099bea9d03f1eca5), **12-29 18:50 CT YouTube** (post 6b30dae17b4f623d925abf08, 24 h 50 min after Thirty-Seven Cents' 12-28 18:00); Instagram not linked |
