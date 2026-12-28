@@ -1543,7 +1543,7 @@ The tiny mayor looks up at Dale, and Dale looks up at giant Dale, and they both 
 Giant Dale grins and gets a real good grip on the globe.
 
 ## 2026-12-25-D — Night Crew
-status: approved (random pick, Bill didn't choose)
+status: scheduled 2026-12-29 10:00 CT (episode 70) (random pick, Bill didn't choose) — Buffer, TikTok 10:00 + YouTube 12-30 19:40 only
 caption share line: Tag the friend who works overnights and hasn't seen the sun since Thanksgiving.
 script:
 Dale's working overnights stocking shelves at a grocery store in Lubbock, Texas, ten PM to six AM, when the whole place gets weird as shit.

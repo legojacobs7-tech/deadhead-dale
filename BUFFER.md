@@ -222,3 +222,8 @@ YouTube backlog (never posted there): Hibachi (38), Rental Counter (43), Level F
 
 Next free slot: 2026-12-29 10:00 CT (YouTube on 12-29 used by Out of Hours 18:50; next YouTube no earlier than 12-30 19:40 CT). Buffer queue after this run: TikTok 4, YouTube 3 scheduled. Metricool: nothing scheduled 12-27..12-30 (December limit used up; resets 01-01). ElevenLabs: this run used ~2.0k credits (two voices + 10 SFX).
 YouTube backlog (never posted there): Hibachi (38), Rental Counter (43), Level Four (45), Eight Seconds (46), Rocky Road (48), You Are Here (50), Ice Fishing (52), The Doorbell Camera (54), Runaway Ramp (56), The Bouquet (60), Drop and Hook (62), Stop, Slow (65), The Food Truck (67), Shake It (69).
+
+## Production run 2026-12-28
+| Ep | Title | Buffer video asset id | Status |
+|----|-------|-----------------------|--------|
+| 70 | Night Crew | 6b322e91dfde51dd694a0acb | scheduled on Buffer 12-29 10:00 CT TikTok (post 6b322e9d292e10551fcc4549), **12-30 19:40 CT YouTube** (post 6b322e9e292e10551fcc454b, 24 h 50 min after Out of Hours' 12-29 18:50); Instagram not linked |
