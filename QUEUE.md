@@ -1565,7 +1565,7 @@ Dale drives home at seven with the sun in his eyes, pulls the blackout curtains 
 At nine-thirty PM his alarm goes off, and Ron's voice crackles out of it: aisle seven, Dale.
 
 ## 2026-12-22-C — Year, Make and Model
-status: approved (random pick, Bill didn't choose)
+status: scheduled 2026-12-29 18:00 CT (episode 71) (random pick, Bill didn't choose) — Buffer, TikTok only (YouTube 1 per 24 h: Out of Hours 12-29 18:50, Night Crew 12-30 19:40)
 caption share line: Tag the friend who walks into the parts store with no idea what year his truck is.
 script:
 Dale walks into an auto parts store in Lafayette, Louisiana, for one goddamn windshield wiper.
