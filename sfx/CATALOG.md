@@ -394,3 +394,21 @@ Before that day, whoosh (128 uses) and ding (122) were in almost every shot. See
 | houseshake | whole house shaking: furniture rattling, dishes clattering, thuds into the ceiling | 2.5 s |
 | giftwrap | crinkly wrapping paper folded, packing tape pulled and stuck | 2.1 s |
 | paperrip | wrapping paper torn open in one rip, then sleigh bells | 2.2 s |
+
+## Added 2026-12-28 (ep 70 Night Crew)
+| name | sound | length |
+|------|-------|--------|
+| turkeyjog | frozen turkeys jogging on store tile: rubbery slapping footsteps, little huffs | 3.5 s (of 10) |
+| intercom | store overhead intercom: click, crackly static, two-tone PA chime, feedback | 2.5 s (of 6) |
+| floorscrubber | slow industrial floor scrubber humming, wet brushes swishing on tile | 4 s (of 15) |
+| soupfight | soup cans clanking and banging into each other, a stack toppling and rolling | 3 s (of 6) |
+| vampscream | cartoon creatures screaming and hissing at sunlight, sizzle, hatch slam | 3.5 s (of 8) |
+
+## Added 2026-12-28 (ep 71 Year, Make and Model)
+| name | sound | length |
+|------|-------|--------|
+| pccough | old desktop computer with a raspy smoker's cough, fan rattle, sick error beep | 2.5 s |
+| swamp | bayou ambience: frogs croaking, insects, boots sloshing through water | 4 s |
+| swordpull | magic sword pulled from a stone: metallic shing, choir swell, shimmer | 2.5 s |
+| wipersnap | windshield wiper blade snapped off with a plastic click and pop | 1.5 s |
+| downpour | sudden heavy rain on a truck roof and windshield, thunder rumble | 4 s |

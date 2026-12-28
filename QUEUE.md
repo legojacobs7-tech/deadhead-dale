@@ -1541,3 +1541,47 @@ On Christmas morning, the paper rips, and the sky is a giant Dale in a red cap, 
 Giant Dale says, aw hell, Gary, you shouldn't have.
 The tiny mayor looks up at Dale, and Dale looks up at giant Dale, and they both whisper, oh shit.
 Giant Dale grins and gets a real good grip on the globe.
+
+## 2026-12-25-D — Night Crew
+status: approved (random pick, Bill didn't choose)
+caption share line: Tag the friend who works overnights and hasn't seen the sun since Thanksgiving.
+script:
+Dale's working overnights stocking shelves at a grocery store in Lubbock, Texas, ten PM to six AM, when the whole place gets weird as shit.
+The second the doors lock, the frozen turkeys climb out of the case and jog laps around the store to stay warm, the naked little bastards.
+Dale's boss is Ron, who nobody has ever seen, and who only talks through the intercom, like a goddamn burning bush.
+Ron says aisle seven, and the soup won't stack, because the chicken noodle and the cream of mushroom hate each other, the salty canned assholes.
+The floor-scrubber guy is a hermit crab in a hard hat doing two miles an hour, and he's still the fastest damn thing on the night crew.
+At three AM, a lady in a bathrobe bangs on the locked door for one lime, then just stares at Dale through the glass, the stubborn old bat.
+Dale gets sick of the intercom, climbs the shelves in the cereal aisle and goes up into the ceiling to find Ron, the faceless jerk.
+He crawls across the whole damn store in the drop ceiling, past three Frisbees and a family of bats watching the security cameras like it's reality TV.
+Over the deli is a little room with a microphone, and Ron is a parrot in a manager's tie who has never once seen the sun, the pale feathered son of a bitch.
+Ron says he's worked overnights so long, he thinks daylight is a rumor corporate made up.
+So at a quarter to six, Dale takes Ron, the turkeys, the soup and the hermit crab up the roof ladder to watch the sun come up over Lubbock.
+The sun comes up, and every one of them screams and covers their eyes like goddamn vampires.
+Ron says it's overrated and goes right back down the hatch, and the turkeys start thawing and panic like hell.
+Down below, the day shift unlocks the doors, and the lady in the bathrobe buys her one lime with a hundred-dollar bill, the cold-blooded menace.
+Aisle seven is a war zone of soup, and the day manager writes Dale up, the chipper little prick.
+Dale drives home at seven with the sun in his eyes, pulls the blackout curtains and sleeps like a rock in a coffin.
+At nine-thirty PM his alarm goes off, and Ron's voice crackles out of it: aisle seven, Dale.
+
+## 2026-12-22-C — Year, Make and Model
+status: approved (random pick, Bill didn't choose)
+caption share line: Tag the friend who walks into the parts store with no idea what year his truck is.
+script:
+Dale walks into an auto parts store in Lafayette, Louisiana, for one goddamn windshield wiper.
+The guy behind the counter is a crawfish in a mechanic's shirt that says RANDY, and Randy doesn't even look up.
+Randy says, year, make and model, and Dale has no fucking idea.
+Dale says, it's red. Randy says, everything's red, dumbass. I'm red.
+The computer on the counter has a smoker's cough and wants the VIN, the nosy plastic prick.
+Dale goes out to read the VIN off the dash, and the truck covers it with its sun visor like it's hiding a bad tattoo.
+Back inside, a pine-tree air freshener on the rack begs Dale to take it home, because it's smelled like New Car for six years and has never once seen a goddamn new car.
+Randy says wipers are in aisle nine. Aisle nine isn't an aisle. It's a swamp.
+Dale wades in past a gator in a lawn chair selling motor oil out of a canoe, who says he can do you a real good deal, big boy, the slippery bastard.
+There's a goose back there stealing spark plugs and honking at anybody who looks at him, and Dale decides that's none of his damn business.
+At the very back of the swamp, one wiper hangs from a cypress tree, glowing, like the sword in the goddamn stone.
+Dale pulls it free, and every crawdad in the swamp stands up and claps.
+Back at the counter, Randy says, wrong size, chief, and Dale says some things to a crawfish he's not proud of.
+Randy reaches under the counter and pulls out the right one, which was sitting there the whole fucking time.
+Out in the lot, Dale can't get the old wiper off, so Randy walks out, pops it off in one second and walks back in without a word, which is so much worse.
+Dale drives home on brand-new wipers, and it's sunny for forty days straight, which is just his shit luck.
+On day forty-one, it pours, the new wipers snap clean off, and Dale turns the truck around.
