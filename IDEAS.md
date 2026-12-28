@@ -4252,3 +4252,103 @@ At last it's done, the old phone whispers "remember me" and goes dark forever, a
 He drops it in the junk drawer with nine other old phones, and they welcome it like a goddamn retirement home.
 The new phone buzzes: thanks for setting me up, also I'm cracked now, the goose dropped me.
 Next Christmas there's a little box under the tree with Dale's name on it, and it's the exact same goddamn size as a phone.
+
+## Batch 2026-12-28
+
+Shaped by LEARNINGS.md: the trucker-on-the-job and in-season hobby-crowd episodes are the ones that get shared — Tarp It 17 TikTok shares, Hurry Hard (curling league night) jumped to 613 views and 11 shares at ~32 h, while the out-of-season Chili Cook-Off has 0. So A puts Dale on the job as a trucker (sliding the tandems at the big Walcott truck stop, the crowd of drivers who come to watch) and B is a winter hobby crowd in season (ice racing on Lake Winnebago, studded tires, with Gary — the one rival-and-underdog idea of the batch). C (airport security in holiday travel), D (a lifeguard shift at an indoor waterpark over winter break) and E (the restaurant pager on a Friday night) are the other outings. Line 1 names the place in plain words, the absurd image comes by line 2–3, the swerve lands ~40–50% in and comes back. 16–17 short lines each, aiming under ~95 s. Freshness (Bill, 11-30): Gary only in B, the goose only in E, no horse, TSA is the one authority idea, the "since 2014" gag only in E. New shapes: A, a stuck part draws a crowd and elopes; B, underwater race spectators; C, a city inside the X-ray machine; D, the wave pool carries the lifeguard chair into the mountains; E, the pager drags Dale to a sinkhole. New towns: Walcott, Oshkosh, Omaha, Pigeon Forge, Bowling Green. Insults varied; every ending leads into line 1 without repeating it. The italic line is the suggested caption share line (not voiced).
+
+### 2026-12-28-A — Slide the Tandems (trucking, a stuck tandem pin at the big Walcott truck stop)
+_Share line: Send this to the trucker who's been fighting the same stuck tandem pin all winter._
+Dale's at the big truck stop in Walcott, Iowa, and he's got to slide his goddamn tandems.
+He yanks the release handle, and the pins don't move, because they're asleep in there like two little old men.
+One of them opens an eye and says, it's nine degrees, Dale, go fuck yourself.
+He whacks them with a hammer, and they put on tiny earmuffs, the lazy little bastards.
+Then the drivers start showing up, because nothing on God's earth draws truckers like a stuck tandem pin.
+First a guy from Tennessee who says spray some WD-40 on it, then just stands there eating a corn dog, the useless prick.
+Then a lady driver says bounce the trailer, a bald guy says that's bullshit, rock it, and they scream at each other for an hour.
+By noon there are two hundred truckers in folding chairs, and some asshole is selling programs.
+Meanwhile the pins sneak out the back of the trailer in tiny bathrobes and get a couples massage on Dale's goddamn fuel card.
+Dale finds them in the truck stop chapel, getting married, and the dentist from upstairs is doing the ceremony.
+He stands up and objects, and the whole chapel turns around and calls him a heartless piece of shit.
+So he walks them both back to the trailer, crying a little, like a goddamn father of the bride.
+They climb back in holding hands, and the tandems slide forty-one holes in one smooth, beautiful motion.
+Two hundred truckers stand up and cheer, and the corn-dog guy says, told you, WD-40, the know-it-all dick.
+Dale pulls back onto the scale for the honeymoon weigh-in.
+The ticket says he's eight hundred goddamn pounds over on his drives, and from deep in the trailer, somebody snores.
+
+### 2026-12-28-B — Studs (hobby crowd in season, ice racing on a frozen lake, Gary, screw callback)
+_Share line: Tag the guy who put nine hundred screws in his tires and calls it a hobby._
+Dale and Gary are at the ice races on Lake Winnebago outside Oshkosh, Wisconsin, and Gary's tires have nine hundred goddamn screws in them.
+It's a '96 Buick with a dented hood and a number 7 spray-painted on the door like a ransom note.
+Every screw in those tires is alive and screaming like a student section, and one of them is cousins with the screw from the hardware store, small fucking world.
+Gary's in a snowmobile suit and a hockey helmet, and he says Dale's riding along for weight, which is a hell of a thing to say to a man's face.
+The rival is a walleye named Duane in a jacked-up Jeep with a bait-shop decal, the stuck-up, slimy prick.
+A guy in a blaze-orange snowsuit drops the flag, and the Buick does a full doughnut before it moves one damn inch forward.
+Turn one, they spin into a snowbank and get dug out by two old men with an ice auger and a cooler, who charge them a beer each, the greedy bastards.
+Then the ice cracks, and the Buick drops straight through the lake.
+Down there is a whole town of fish with bleachers and a concession stand, who've been watching the races from below like a goddamn skybox.
+The walleyes are all betting on Duane, the traitorous scaly shits.
+A huge old sturgeon says the Buick's got heart, then shoves it back up through the hole with his face.
+They pop out of the ice in second place, dripping, with a perch on the windshield wiper screaming, fuck yeah.
+Last lap, Duane's half a mile ahead, so Gary yells, tell the screws, tell the goddamn screws!
+Nine hundred screws dig in at once like an angry church choir, and Dale's cheeks flap like a flag.
+They pass Duane on the last turn, and Duane gets so pissed his whole Jeep fogs up.
+Gary wins a trophy shaped like an ice auger and cries like a little bitch, and all night in the garage the screws are too wired to sleep, chanting, one more race.
+Next Saturday, five a.m., Gary's honking in Dale's driveway, and the tires are already chanting.
+
+### 2026-12-28-C — Random Screening (errand, airport security in holiday travel)
+_Share line: Send this to the friend who gets pulled aside at airport security every single time._
+Dale's in the security line at the airport in Omaha, Nebraska, holding his boots in his goddamn hands.
+The line is four hundred people long, and it moves like a constipated snake.
+The agent at the front is an owl in a blue uniform who turns her head all the way around to stare at Dale, the creepy-ass bird.
+He puts his belt, his wallet, his keys and a can of chew in a gray bin, and the bin whispers, nice wallet, did it come with a Happy Meal, you cheap shit?
+Then the bin rolls into the X-ray machine and doesn't come out.
+On the screen, the X-ray guy watches Dale's stuff wander around in there like it's a goddamn nature documentary.
+Dale steps into the body scanner with his hands up, and it beeps, and it keeps beeping, like he owes it fucking money.
+The owl pats him down and finds a Slim Jim, a rest-area map, and a second, smaller Slim Jim, and she says, sir, what the hell.
+So Dale crawls into the X-ray machine after his bin, and inside is a glowing green city where all the confiscated shampoo in America lives.
+Two hundred full-size shampoos are running a casino, and the mayor is a confiscated pocketknife with one eye, a real hard-ass.
+His wallet is at the craps table losing all his goddamn money, and his belt just married a curling iron.
+Dale says get in the bin, and his keys say, we're not going to Phoenix with you, you boring bastard.
+The owl reaches in with one wing and drags Dale out by the ankle in front of four hundred people.
+The whole line gives him a slow clap, like a bunch of assholes.
+His bin comes out the other end: belt, wallet, keys, and no chew, because the chew stayed in there, the traitorous little shit.
+Dale sits down at the gate, boots still in his hands, and the speaker says, passenger Dale, please return to security for random screening.
+
+### 2026-12-28-D — Winter Break (a shift as a lifeguard at an indoor waterpark)
+_Share line: Tag the dad who swears he's too old for the big slide, then rides it nine times._
+Dale's working a shift as a lifeguard at an indoor waterpark in Pigeon Forge, Tennessee, on the busiest goddamn day of winter break.
+He's got a red tank top two sizes too small, a whistle, and a tall white chair it took three teenagers to push him up into.
+The wave pool is alive, and every ten minutes it gets bored and throws a bunch of screaming dads at the snack bar like a pissed-off bouncer.
+The lazy river is so lazy it just stops and lies there watching TV, the worthless bastard.
+A grown man goes down the big slide in blue jeans, the jeans fill up with water, and now he weighs four hundred damn pounds.
+Dale blows his whistle, and the whistle blows back, harder, the mouthy little shit.
+The big funnel slide has a deep voice and keeps saying, flush, flush, like a goddamn threat.
+At two o'clock the wave pool makes one huge wave, and it carries Dale's chair out the emergency exit, down the parkway, and up into the Smoky Mountains.
+He floats past a black bear on a pool noodle, who looks at the tank top and says, oh honey, no.
+The wave drops him on a ski hill, where a family in snow tubes asks if this is the line for the funnel slide, the dumbasses.
+Dale paddles the chair back down the mountain with the whistle, which bitches the whole damn way.
+He surfs back in the front doors and lands in the wave pool, and four hundred people cheer like he's the goddamn Coast Guard.
+The jeans guy is still stuck at the bottom of the slide, so Dale does one real rescue, and it takes a rope, both hands and a forklift.
+The manager, a pelican in khakis, says that's the worst shift he's ever seen, and Dale's employee of the month, because nobody else showed up, the cheap son of a gun.
+At six Dale takes off the whistle, and the whistle says, see you tomorrow, fatass.
+Next morning, three teenagers are waiting by the tall white chair, ready to push.
+
+### 2026-12-28-E — Forty-Five Minutes (food outing, the restaurant pager on a Friday night, goose cameo)
+_Share line: Send this to the friend who says "it's only forty-five minutes" every single Friday._
+It's Friday night at a chain restaurant in Bowling Green, Kentucky, and the hostess says forty-five minutes and hands Dale a pager.
+It's a black plastic coaster with little red lights, and it looks him dead in the eye and says, don't you fucking leave this building.
+The lobby is packed: a bachelorette party, a family of nine, and a raccoon in a cardigan doing a crossword, the smug little bastard.
+Everybody's pager flashes except Dale's, and his pager just shrugs.
+Forty-five minutes later, the hostess says forty-five minutes, with a straight goddamn face.
+Dale goes to the bar for one beer, and the pager screams across the room like a jealous goddamn girlfriend.
+A goose walks in with no pager and no reservation and gets seated right away in the big round booth, the cocky feathered prick.
+An hour in, the pager starts buzzing so hard it walks off the bench, out the door and down the highway, and Dale has to chase it.
+It leads him into the big sinkhole under the Corvette museum, where eight old Corvettes are sitting at a table, waiting on their goddamn appetizers.
+Their pagers buzzed in 2014, and they're still too polite to say shit.
+Dale climbs out of the hole, and the pager is lit up like a Christmas tree, screaming your table is ready, you dumb ass.
+He sprints back down the highway belly first and hits the hostess stand the exact second the lights go out.
+She says sorry, they gave his table to the goose's cousins, eleven more geese, the honking freeloaders.
+Dale sits on the bench, and the pager holds his hand and says, I'm sorry, buddy, I'm so goddamn sorry.
+The raccoon finishes his crossword, his pager goes off, and he walks to his table without saying one damn word.
+Next Friday, Dale walks right back in, belly first, and says, just one, please, how long's the wait?
