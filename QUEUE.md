@@ -1607,3 +1607,24 @@ The turtle's still scratching. The sun goes down. The cashier's beard reaches th
 Dale finally looks at his ticket, and it says WINNER, five thousand bucks.
 But the little cowboy on the front is gone, and so is the money, the lying little shit.
 So Dale gets back in line to complain, behind the turtle, who just bought forty more tickets.
+
+## 2026-12-22-A — Engine Brake
+status: scheduled 2026-12-30 18:00 CT (episode 73) (random pick, Bill didn't choose) — Buffer, TikTok only (YouTube 1 per 24 h: Night Crew 12-30 19:40, Two Dollar Ticket 12-31 20:30)
+caption share line: Send this to the trucker who's woken up a whole town with his Jake brake.
+script:
+Dale's coming down a hill into Chama, New Mexico, at two in the morning with forty thousand pounds of goddamn drywall.
+The sign at the town line says NO ENGINE BRAKES, and under it, in crayon: we are sleeping, don't you fucking dare.
+Dale's Jake brake is named Jake, and Jake lives under the hood with a bullhorn, and he's been waiting all damn night for this hill.
+Dale whispers, Jake, buddy, not here. Jake says, I've got one job, you plaid coward.
+Every house in town is dark except one, where an old lady in curlers sits on her porch with a slingshot and a bag of hard candy, waiting for some asshole to try it.
+Jake starts humming. Low. Brap. The old lady's porch light clicks on.
+Then Jake lets it rip, BRAAAAP, and the whole town of Chama sits straight up in bed at the same goddamn time.
+It bounces off the mountains so hard it wakes up a volcano that's been asleep for nine thousand years, and it is cranky as hell.
+The volcano wants to know who the fuck is making that racket, and every finger in town points at Dale.
+Dale says it was the truck behind him. There is no truck behind him. There's a llama on a moped, and the llama is pissed too.
+So Dale hikes up the volcano in cowboy boots with a thermos of coffee and a sleeve of Fig Newtons to say sorry, which is a long-ass walk.
+The volcano eats the Fig Newtons, burps a little lava, and says, eh, I was up anyway, and goes back to sleep for another nine thousand years.
+Back in town, the old lady makes the whole street pancakes on Dale's hood, because the engine's still hot as shit.
+Jake is signing autographs for kids in pajamas, like a smug little rock star who did fuck-all.
+At sunrise, Dale rolls out the far side of town quiet as a church mouse, and the old lady waves him off with the slingshot.
+Then dispatch calls with his next load: drywall, back the other way, over the hill, at two in the morning.

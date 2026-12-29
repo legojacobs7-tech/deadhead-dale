@@ -237,3 +237,9 @@ YouTube backlog (never posted there): Hibachi (38), Rental Counter (43), Level F
 | Ep | Title | Buffer video asset id | Status |
 |----|-------|-----------------------|--------|
 | 72 | Two Dollar Ticket | 6b337d8738c905d7d84ad6c0 | scheduled on Buffer 12-30 10:00 CT TikTok (post 6b337d927ea0379e222f7788), **12-31 20:30 CT YouTube** (post 6b337d9328d8733306fbfe21, 24 h 50 min after Night Crew's 12-30 19:40); Instagram not linked |
+| 73 | Engine Brake | 6b33841e720ff4eb2bf19235 | scheduled on Buffer 12-30 18:00 CT TikTok only (post 6b338425540cfa94439a26bc); **YouTube copy NOT scheduled** (Night Crew 12-30 19:40, Two Dollar Ticket 12-31 20:30); Instagram not linked |
+
+Next free slot: 2026-12-31 10:00 CT (next YouTube no earlier than 01-01 21:20 CT). Buffer queue after this run: TikTok 4, YouTube 3 scheduled. Metricool: nothing scheduled 12-29..01-01 except the old Shower #47 draft (December limit used up; resets 01-01). ElevenLabs: this run used ~2.0k credits (two voices + 10 SFX).
+Note: Buffer's URL upload for ep 73 failed twice with 503 right after the push (raw URL already returned 200); worked on the 3rd try a minute later. Direct file upload (uploads.buffer.com) is blocked by this environment's network allowlist. An unused "processing" asset 6b3383d94fa709dd83890131 was left from that attempt.
+QUEUE.md has no approved scripts left (both picks this run were random).
+YouTube backlog (never posted there): Hibachi (38), Rental Counter (43), Level Four (45), Eight Seconds (46), Rocky Road (48), You Are Here (50), Ice Fishing (52), The Doorbell Camera (54), Runaway Ramp (56), The Bouquet (60), Drop and Hook (62), Stop, Slow (65), The Food Truck (67), Shake It (69), Year, Make and Model (71), Engine Brake (73).
