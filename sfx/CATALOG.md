@@ -412,3 +412,21 @@ Before that day, whoosh (128 uses) and ding (122) were in almost every shot. See
 | swordpull | magic sword pulled from a stone: metallic shing, choir swell, shimmer | 2.5 s |
 | wipersnap | windshield wiper blade snapped off with a plastic click and pop | 1.5 s |
 | downpour | sudden heavy rain on a truck roof and windshield, thunder rumble | 4 s |
+
+## Added 2026-12-29 (ep 72 Two Dollar Ticket)
+| name | sound | length |
+|------|-------|--------|
+| scratchoff | fingernail scratching a lottery scratch-off ticket, quick dry strokes | 1.8 s |
+| youlose | tiny tinny slot-machine losing jingle, sad descending bloops | 1.3 s |
+| sanddig | shovel scooping dry sand, faint desert wind | 2.7 s |
+| toycar | tiny toy sports car revving and zooming past, squeaky horn | 1.7 s |
+| skyscrape | giant fingernail scraping across the sky: huge metallic scrape + rumble | 2.2 s |
+
+## Added 2026-12-29 (ep 73 Engine Brake)
+| name | sound | length |
+|------|-------|--------|
+| jakebrake | semi Jake engine brake ripping, deep machine-gun BRAAAP echoing off mountains | 3 s |
+| mountainwake | giant mountain waking up grumpy: huge groaning yawn, rocks rumbling | 2.4 s |
+| mopedllama | small moped putt-putting, then an angry llama spit and grunt | 2.3 s |
+| slingshot | slingshot band snapped, hard candy pinging off metal | 1.2 s |
+| dispatchradio | truck dispatch radio squelch, static crackle, short beep | 1.7 s |
