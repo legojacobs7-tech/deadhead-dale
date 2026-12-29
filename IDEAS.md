@@ -4355,3 +4355,103 @@ She says sorry, they gave his table to the goose's cousins, eleven more geese, t
 Dale sits on the bench, and the pager holds his hand and says, I'm sorry, buddy, I'm so goddamn sorry.
 The raccoon finishes his crossword, his pager goes off, and he walks to his table without saying one damn word.
 Next Friday, Dale walks right back in, belly first, and says, just one, please, how long's the wait?
+
+## Batch 2026-12-29
+
+Shaped by LEARNINGS.md: the most-shared non-breakouts are a real trucker gripe (Tarp It, 34 TikTok shares and still climbing on day 5) and an in-season winter crowd (Hurry Hard, curling league, 766 / 14). So A is a trucker gripe on the job (setting out reflective triangles on the shoulder in Wyoming wind) and B is a crowd doing its thing this month (a playoff tailgate in a frozen stadium lot, with Gary, the batch's one smug-rival idea). C (two dollars of air at a gas-station air pump), D (a Saturday shift at a bowling alley shoe counter) and E (defrosting the chest freezer in the garage) are the other outings and the one at-home idea. Line 1 names the place in plain words, the absurd image by line 2–3, the swerve ~40–50% in and back. 16–17 short lines each, aiming under ~95 s. Freshness (Bill, 11-30): Gary only in B, geese only in C, no horse, no cops/courts/lawyers, the "since 19xx" gag only in E. New shapes: A, the triangles scatter across the state and Dale collects them; B, the whole parking lot floats off onto Lake Erie; C, the tire inflates and Dale floats over Dothan; D, the ball return drops Dale behind the pins; E, a mammoth thaws out. New towns: Rock Springs/Laramie, Buffalo, Dothan, Fort Wayne. Insults varied; every ending leads into line 1 without repeating it. The italic line is the suggested caption share line (not voiced).
+
+### 2026-12-29-A — Triangles (trucking, setting out reflective triangles on the shoulder in Wyoming wind)
+_Share line: Send this to the trucker who's chased his triangles halfway across Wyoming._
+Dale's broke down on the shoulder of I-80 outside Rock Springs, Wyoming, at midnight, and he's got to set out his goddamn triangles.
+He opens the box, and the three reflective triangles are lying in there smoking, like a band that hates each other.
+The first one says ten feet is fine, but the other two can kiss its reflective ass.
+Dale sets it ten feet back, and it falls flat on its face like a drunk at a wedding before the wind even touches it.
+The second one marches out to a hundred feet and starts directing traffic with a tiny flashlight, the power-hungry little prick.
+The third one won't go two hundred feet, because there's a coyote out there, and the coyote's been talking shit all night.
+Dale walks it out himself, and the coyote says, nice triangle, did your mommy fold it for you, dumbass?
+Then a sixty-mile-an-hour gust picks up all three triangles and blows them clean out of the goddamn county.
+Dale chases them across the prairie in his house slippers, past a herd of antelope filming the whole thing on their phones, the nosy shits.
+He finds the third triangle in Laramie, at the chalkboard in a high school geometry class, sweating, being asked to prove it's isosceles.
+It can't, the whole class laughs, and it calls the teacher a hypotenuse, which isn't even a swear, but it's the worst goddamn word it knows.
+The first triangle is face down in a ditch outside Wamsutter, still drunk as shit.
+The second one got itself elected mayor of a truck stop, and it won't come home, the crooked little bastard.
+Dale gets all three back in the box by three a.m. and slams the lid, and not one of them says a goddamn word.
+Road service finally shows up, and it's the coyote in a tow truck, who fixes it in two minutes with a zip tie and charges him nine hundred bucks, the furry son of a bitch.
+Dale pulls back onto the interstate, and five miles later the dash lights up like a casino, the truck coughs, and it dies again.
+
+### 2026-12-29-B — Lot C (hobby crowd in season, a playoff tailgate in a frozen stadium parking lot, Gary)
+_Share line: Tag the friend who gets to the tailgate at 6 AM and never actually goes in the stadium._
+Dale and Gary are tailgating in a frozen stadium parking lot in Buffalo, New York, at six in the goddamn morning, for a game at four.
+Gary's got a pop-up tent, a generator, and a smoker shaped like a pig, and the pig is wide awake and furious about the whole situation.
+The beer's buried in a snowbank, and every time Dale reaches in, the snowbank bites him, the greedy frozen bitch.
+The next spot over is a guy in nothing but body paint and a cape, at nine degrees, who has never once been cold in his fucking life.
+Gary sets up cornhole, and the beanbags won't go in the hole because they're scared of the dark, the gutless little shits.
+The tailgate across the aisle is a family of moose with a bigger tent, a bigger TV and a hot tub, the show-off sons of bitches.
+Gary says he's going to out-tailgate a moose if it fucking kills him.
+He cranks the pig smoker so hot it melts the snow, the lot floods, and all of Lot C floats off toward Lake Erie like a goddamn cruise ship.
+Out on the lake they drift past the ice fishermen, who don't even look up, because they've seen weirder shit than this.
+A walleye climbs aboard, eats a bratwurst, and says this is the best damn tailgate on the Great Lakes.
+The moose hot tub floats by frozen solid, with the moose stuck in it up to their necks, the poor dumb bastards.
+Gary throws them a rope, and the moose climb onto the pig, and everybody's crying and eating brisket.
+The wind blows the whole lot back into the stadium parking lot at 3:58, two minutes to kickoff.
+Gary says, should we go in, and Dale looks at the pig, the moose, the walleye and the body-paint guy, and says, hell no.
+They watch the whole game on Gary's TV, forty feet from the stadium, and not one goddamn person asks why.
+After the game, the body-paint guy says, quietly, that he's a little chilly, and it's the saddest shit anybody's ever heard.
+Gary's already folding up the tent and saying, same spot next week, six a.m., bring the pig.
+
+### 2026-12-29-C — Two Dollars of Air (errand, the air pump at a gas station, goose cameo)
+_Share line: Send this to the friend who's been driving on the tire light since summer._
+Dale pulls into a gas station in Dothan, Alabama, to put air in one goddamn tire.
+The air machine costs two dollars, quarters only, and it's got a little face that smirks at him like a carnival game.
+He goes inside for quarters, and the cashier, a bulldog in a visor, says quarters are for customers, and Dale says what the fuck am I, then?
+He feeds in eight quarters, and the machine starts a timer and screams, FOUR MINUTES, like it's a goddamn bomb.
+The valve cap won't come off, because it's real comfortable where it is, thanks, and it calls Dale a pushy asshole.
+The hose is tied in a knot, and it says it's been run over by every jackass in Houston County and it's not uncoiling for him.
+He finally jams it on, and the gauge says four psi, then ninety, then says, honestly, buddy, I just make this shit up.
+The tire keeps filling and won't stop, and it swells up big as a hot-air balloon.
+It lifts the whole pickup off the ground with Dale hanging off the hose, and floats him out over the peanut fields.
+A flock of geese pulls up alongside in a V, and the lead goose says, you know there's a light on the dash for that, genius?
+They drift over the big peanut statue downtown, and the peanut gives him the finger, the salty little shit.
+Down on the ground, the air machine is yelling up at him, two minutes left, like a goddamn soccer mom.
+Dale lets the air out with his thumbnail, and the truck floats down slow and lands back at pump three like a feather.
+Twelve seconds left, he checks the other three tires, and they're all low, and they're all grinning at him, the smug bastards.
+The timer hits zero, and the hose goes limp and says, that'll be two more dollars, big boy.
+Dale's pulling out of the lot when the tire light comes on again, right there on the dash, smug as shit.
+
+### 2026-12-29-D — Shoe Counter (a Saturday-night shift at the bowling alley shoe counter)
+_Share line: Tag the friend who bowls in shoes two sizes too small because they won't walk back to the counter._
+Dale's working the shoe counter at a bowling alley in Fort Wayne, Indiana, on a packed Saturday night.
+Behind him are four hundred pairs of rental shoes, and they all talk, and they all smell like a goddamn locker room in July.
+A guy asks for a thirteen, and the thirteens hide behind the eights, because the last guy who wore them had feet like a damn swamp.
+Dale sprays them with the disinfectant, and the can coughs and says, buddy, I'm not a fucking miracle worker.
+A lady asks for a seven, and the left one goes, but the right one won't leave the cubby, the clingy little shit.
+A kid wants the bumpers up, and the bumpers say they're not doing a goddamn thing for a kid with that attitude.
+A pair of tens comes back from lane twelve screaming about a guy named Curtis who doesn't wear socks, the barefoot bastard.
+Then the ball return eats a whole bowling ball, burps, and asks for another one.
+Dale crawls into the ball return to get it back, and it shoots him down a tunnel under the lanes, straight into the pinsetter.
+Back there behind the pins is a whole little world, and the pins are drinking and smoking, all bruised up like a bunch of retired boxers.
+Every time a ball comes, they fall down on purpose for tips, and a big metal claw stands them back up, and they're sick as shit of it.
+The headpin hands Dale a beer and says, every night, forty years, and not one son of a bitch has ever said thank you.
+Dale says thank you, all ten pins cry, and then a ball comes down lane nine and knocks him flat on his ass, strike.
+The claw picks Dale up with the pins and sets him back on the lane, and the whole place cheers like he's a goddamn rodeo clown.
+He walks back up the gutter to the counter wearing one bowling shoe he didn't come in with, and four hundred pairs of shoes call him a thief.
+Then the manager taps him on the shoulder and says, get your ass back on the counter, Saturday night's just getting started.
+
+### 2026-12-29-E — Freezer Burn (at home, defrosting the chest freezer in the garage)
+_Share line: Send this to the friend whose chest freezer has meat in it older than their kids._
+Dale's defrosting the chest freezer in his garage, because the lid won't close for all the goddamn ice.
+He chips in with a screwdriver, and the first thing he finds is a pork chop frozen mid-scream, with a tag on it that says 1997.
+Under that is a bag of peas that still hasn't forgiven him for the night he iced his bruised ass with them.
+A box of fish sticks says they were fish once, and they had dreams, you selfish prick.
+A frozen pizza says it's not a pizza anymore, it's a fossil, and it belongs in a museum, you uncultured slob.
+The hair dryer he's using on the ice gets bored and starts blow-drying the peas, and the peas are screaming bloody murder.
+At the bottom the ice turns blue, and there's a woolly mammoth down there, looking up at Dale like he cut it off in traffic.
+The mammoth thaws out, shakes off, and says it's been holding its pee for ten thousand fucking years.
+It walks out of the garage and pees on the neighbor's mailbox for eleven minutes, and the neighbor calls it a disgusting son of a bitch from his porch.
+Then it takes Dale's truck to the grocery store and buys forty bags of ice, because it's homesick, the big hairy baby.
+Meanwhile the pork chop and the peas start a garage band called Freezer Burn, and they're shit, but they're loud as hell.
+A man from the museum shows up for the pizza, puts it in a glass case, and says it's the oldest goddamn pizza in the state.
+The mammoth comes back, climbs into the freezer with all forty bags of ice, and says, this is home now, you can visit on Sundays.
+Dale shoves the fish sticks and the whole band back in around it and slams the lid like a goddamn magician.
+The motor kicks on, and the mammoth starts snoring through the vent.
+Two weeks later, the lid's sitting four inches open on a brand-new hump of ice, and something in there is humming.
