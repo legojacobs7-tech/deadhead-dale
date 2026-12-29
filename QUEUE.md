@@ -1585,3 +1585,25 @@ Randy reaches under the counter and pulls out the right one, which was sitting t
 Out in the lot, Dale can't get the old wiper off, so Randy walks out, pops it off in one second and walks back in without a word, which is so much worse.
 Dale drives home on brand-new wipers, and it's sunny for forty days straight, which is just his shit luck.
 On day forty-one, it pours, the new wipers snap clean off, and Dale turns the truck around.
+
+## 2026-12-23-C — Two Dollar Ticket
+status: scheduled 2026-12-30 10:00 CT (episode 72) (random pick, Bill didn't choose) — Buffer, TikTok 10:00 + YouTube 12-31 20:30 only
+caption share line: Tag the friend who scratches all their lottery tickets right at the counter while the line waits.
+script:
+Dale's in line at a gas station in Bakersfield behind a guy scratching forty goddamn lottery tickets at the counter.
+The guy's a turtle in a tank top, and he scratches every ticket with one long toenail, slow as shit.
+Each ticket yells YOU LOSE in a little casino voice, and the turtle says, thank you, sweetheart, every damn time.
+Behind Dale, the line's out the door: a trucker, a bride in full gown, and a hot dog that got sick of the roller grill and wants to buy its own damn ticket.
+The turtle wins two dollars and cashes it in for two more tickets, the shell-backed degenerate.
+The cashier is a teenager who's grown a full beard waiting, and he's too damn tired to care.
+Dale buys one ticket just to keep the line moving, Desert Millionaire, with a little cowboy on the front who winks.
+Dale scratches it, and he's sucked straight into the ticket, standing in a desert of silver scratch-off dust, and the little cowboy hands him a shovel.
+The cowboy says every ticket's a gold mine, but all the money got dug out years ago by some asshole with a nickel.
+Dale digs for three days with a shovel and a Slim Jim, and finds one bottle cap and a dead man's sunglasses, which is just his shit luck.
+Then a giant toenail comes over the dunes, scraping the whole sky silver, and it's the goddamn turtle, scratching.
+The toenail scrapes Dale right out of the ticket and back onto the counter, covered in silver dust, holding a Slim Jim.
+Back in line, the hot dog won a hundred bucks, bought a tiny sports car and ran over the bride's foot, the greasy little showoff.
+The turtle's still scratching. The sun goes down. The cashier's beard reaches the floor.
+Dale finally looks at his ticket, and it says WINNER, five thousand bucks.
+But the little cowboy on the front is gone, and so is the money, the lying little shit.
+So Dale gets back in line to complain, behind the turtle, who just bought forty more tickets.
