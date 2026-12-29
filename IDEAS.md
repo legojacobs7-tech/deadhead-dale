@@ -2,6 +2,9 @@
 
 Five new ideas are added daily. Bill picks which ones go into QUEUE.md. Never reuse a premise that's already here or in EPISODES.md.
 
+**Radio tower seeds (for the ideas run; use once, then strike through):**
+- 2026-12-29 (radio, from deals): Dale hauls a retired donut robot — a restaurant's donut-making machine, used a few times, then left in storage for years. Invent all names and places.
+
 ## Batch 2026-11-23
 
 ### 2026-11-23-A — Shower #47 (trucking)
