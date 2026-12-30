@@ -1630,7 +1630,7 @@ At sunrise, Dale rolls out the far side of town quiet as a church mouse, and the
 Then dispatch calls with his next load: drywall, back the other way, over the hill, at two in the morning.
 
 ## 2026-12-28-A — Slide the Tandems
-status: approved (random pick, Bill didn't choose)
+status: scheduled 2026-12-31 10:00 CT (episode 74) (random pick, Bill didn't choose) — Buffer, TikTok only (Buffer refused YouTube: automatic YouTube publishing no longer available on the free plan)
 caption share line: Send this to the trucker who's been fighting the same stuck tandem pin all winter.
 script:
 Dale's at the big truck stop in Walcott, Iowa, and he's got to slide his goddamn tandems.

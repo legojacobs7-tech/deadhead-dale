@@ -243,3 +243,10 @@ Next free slot: 2026-12-31 10:00 CT (next YouTube no earlier than 01-01 21:20 CT
 Note: Buffer's URL upload for ep 73 failed twice with 503 right after the push (raw URL already returned 200); worked on the 3rd try a minute later. Direct file upload (uploads.buffer.com) is blocked by this environment's network allowlist. An unused "processing" asset 6b3383d94fa709dd83890131 was left from that attempt.
 QUEUE.md has no approved scripts left (both picks this run were random).
 YouTube backlog (never posted there): Hibachi (38), Rental Counter (43), Level Four (45), Eight Seconds (46), Rocky Road (48), You Are Here (50), Ice Fishing (52), The Doorbell Camera (54), Runaway Ramp (56), The Bouquet (60), Drop and Hook (62), Stop, Slow (65), The Food Truck (67), Shake It (69), Year, Make and Model (71), Engine Brake (73).
+
+## Production run 2026-12-30
+**NEW: Buffer refused YouTube at scheduling time:** "Automatic publishing to YouTube is not available on the Free plan right now. Use notification scheduling (Notify Me) instead, or upgrade your plan." So no YouTube copy can be auto-scheduled through Buffer any more (Night Crew YT 12-30 19:40 and Two Dollar Ticket YT 12-31 20:30, created earlier, are still "scheduled" — check whether they go out). Out of Hours YT (12-29 18:50) shows error: "daily posting limit". Bill decides: upgrade Buffer, use Notify Me (he posts by hand), or move YouTube back to Metricool when its limit resets 01-01.
+
+| Ep | Title | Buffer video asset id | Status |
+|----|-------|-----------------------|--------|
+| 74 | Slide the Tandems | 6b34cf4e18d990040cb3ac8c | scheduled on Buffer 12-31 10:00 CT TikTok only (post 6b34cf5cea7c68aecb0d7efe); YouTube refused (free plan); Instagram not linked |
