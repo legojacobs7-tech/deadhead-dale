@@ -430,3 +430,12 @@ Before that day, whoosh (128 uses) and ding (122) were in almost every shot. See
 | mopedllama | small moped putt-putting, then an angry llama spit and grunt | 2.3 s |
 | slingshot | slingshot band snapped, hard candy pinging off metal | 1.2 s |
 | dispatchradio | truck dispatch radio squelch, static crackle, short beep | 1.7 s |
+
+## Added 2026-12-30 (ep 74 Slide the Tandems)
+| name | sound | length |
+|------|-------|--------|
+| pinhandle | rusty trailer tandem release handle yanked, heavy metal clunk, nothing moves | 2.0 s |
+| hammerclang | hammer whacking a steel pin, metallic clangs ringing in cold air | 2.2 s |
+| truckerargue | two people screaming at each other in a parking lot, crowd murmuring | 3.5 s |
+| chapelgasp | small church congregation gasps, disapproving murmurs, echoey | 3.0 s |
+| scaleticket | truck scale beep, dot-matrix printer buzzing out a ticket | 2.2 s |

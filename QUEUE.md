@@ -1628,3 +1628,45 @@ Back in town, the old lady makes the whole street pancakes on Dale's hood, becau
 Jake is signing autographs for kids in pajamas, like a smug little rock star who did fuck-all.
 At sunrise, Dale rolls out the far side of town quiet as a church mouse, and the old lady waves him off with the slingshot.
 Then dispatch calls with his next load: drywall, back the other way, over the hill, at two in the morning.
+
+## 2026-12-28-A — Slide the Tandems
+status: approved (random pick, Bill didn't choose)
+caption share line: Send this to the trucker who's been fighting the same stuck tandem pin all winter.
+script:
+Dale's at the big truck stop in Walcott, Iowa, and he's got to slide his goddamn tandems.
+He yanks the release handle, and the pins don't move, because they're asleep in there like two little old men.
+One of them opens an eye and says, it's nine degrees, Dale, go fuck yourself.
+He whacks them with a hammer, and they put on tiny earmuffs, the lazy little bastards.
+Then the drivers start showing up, because nothing on God's earth draws truckers like a stuck tandem pin.
+First a guy from Tennessee who says spray some WD-40 on it, then just stands there eating a corn dog, the useless prick.
+Then a lady driver says bounce the trailer, a bald guy says that's bullshit, rock it, and they scream at each other for an hour.
+By noon there are two hundred truckers in folding chairs, and some asshole is selling programs.
+Meanwhile the pins sneak out the back of the trailer in tiny bathrobes and get a couples massage on Dale's goddamn fuel card.
+Dale finds them in the truck stop chapel, getting married, and the dentist from upstairs is doing the ceremony.
+He stands up and objects, and the whole chapel turns around and calls him a heartless piece of shit.
+So he walks them both back to the trailer, crying a little, like a goddamn father of the bride.
+They climb back in holding hands, and the tandems slide forty-one holes in one smooth, beautiful motion.
+Two hundred truckers stand up and cheer, and the corn-dog guy says, told you, WD-40, the know-it-all dick.
+Dale pulls back onto the scale for the honeymoon weigh-in.
+The ticket says he's eight hundred goddamn pounds over on his drives, and from deep in the trailer, somebody snores.
+
+## 2026-12-27-C — Ten Items or Less
+status: approved (random pick, Bill didn't choose)
+caption share line: Tag the friend who rolls into the ten-items-or-less lane with eleven and acts like nobody can count.
+script:
+Dale's in the express lane at a grocery store in Pocatello, Idaho, and the sign says TEN ITEMS OR LESS.
+He's got eleven, and the sign leans down off its pole and counts them out loud like a goddamn gym teacher.
+The guy behind him has three items and a face like he's about to call Dale's mother, the judgmental prick.
+The cashier is a ferret in a visor who just says "sir" over and over, each one meaner than the last, the sassy little shit.
+Dale says the two bananas are attached, so that's one item, and the sign says that's bullshit and you know it.
+So the items have to decide which one of them gets cut, like the last day of goddamn football camp.
+The beef jerky says he's a veteran, he's ridden in every cart Dale's ever pushed, don't you fucking dare.
+The canned beans start crying, the ketchup gives a speech about teamwork, and the toilet paper says, you need me, Dale, you know you need me, you fat bastard.
+The bananas break up rather than lose each other, which is the saddest goddamn thing anybody in Pocatello has ever seen.
+Then a bag of kale nobody remembers putting in the cart says, it's fine, I'll go, I was never really one of you.
+Dale didn't buy any kale; it's been riding in every cart in Idaho for years looking for a family, the sneaky leafy bastard.
+The whole store slow-claps as the kale walks back to produce dragging a tiny suitcase.
+The sign says fine, ten items, the ferret scans everything, and the total is forty-one eighteen for some goddamn reason.
+Then the guy behind him rolls a second cart out from behind the pie display with forty-seven more items, and the sign doesn't say one damn word, the two-faced son of a bitch.
+Out in the parking lot Dale realizes he forgot the one thing he came for, which was milk.
+He goes back in, grabs the milk, a bag of chips and nine other things, and walks straight to the express lane.
