@@ -250,3 +250,7 @@ YouTube backlog (never posted there): Hibachi (38), Rental Counter (43), Level F
 | Ep | Title | Buffer video asset id | Status |
 |----|-------|-----------------------|--------|
 | 74 | Slide the Tandems | 6b34cf4e18d990040cb3ac8c | scheduled on Buffer 12-31 10:00 CT TikTok only (post 6b34cf5cea7c68aecb0d7efe); YouTube refused (free plan); Instagram not linked |
+| 75 | Ten Items or Less | 6b34d8ce18d990040cb3bd17 | scheduled on Buffer 12-31 18:00 CT TikTok only (post 6b34d8d883506ddadd34ad45); no YouTube (free plan); Instagram not linked |
+
+Next free slot: 2027-01-01 10:00 CT. QUEUE.md has no approved scripts left (both picks this run were random). ElevenLabs: this run used ~1.85k credits (two voices + 9 SFX).
+YouTube backlog (never posted there) now also includes Out of Hours (68, failed), Slide the Tandems (74), Ten Items or Less (75).

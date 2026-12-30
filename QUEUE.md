@@ -1651,7 +1651,7 @@ Dale pulls back onto the scale for the honeymoon weigh-in.
 The ticket says he's eight hundred goddamn pounds over on his drives, and from deep in the trailer, somebody snores.
 
 ## 2026-12-27-C — Ten Items or Less
-status: approved (random pick, Bill didn't choose)
+status: scheduled 2026-12-31 18:00 CT (episode 75) (random pick, Bill didn't choose) — Buffer, TikTok only (YouTube auto-publish refused on Buffer free plan)
 caption share line: Tag the friend who rolls into the ten-items-or-less lane with eleven and acts like nobody can count.
 script:
 Dale's in the express lane at a grocery store in Pocatello, Idaho, and the sign says TEN ITEMS OR LESS.
