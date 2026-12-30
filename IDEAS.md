@@ -4455,3 +4455,105 @@ The mammoth comes back, climbs into the freezer with all forty bags of ice, and 
 Dale shoves the fish sticks and the whole band back in around it and slams the lid like a goddamn magician.
 The motor kicks on, and the mammoth starts snoring through the vent.
 Two weeks later, the lid's sitting four inches open on a brand-new hump of ice, and something in there is humming.
+
+## Batch 2026-12-30
+
+Shaped by LEARNINGS.md: 7 of the last 9 trucker-on-the-road episodes got 4–37 TikTok shares, and the two misses (Drop and Hook, Out of Hours) were about the driver's own paperwork; the sharers had a big visible problem other drivers know. So A is a real winter gripe on the job (diesel gels at thirty-one below in Williston, with the whole lot watching). B is a crowd doing its hobby this month (a pond hockey tournament on a frozen lake, Gary, the batch's one smug-rival-and-underdog idea), like the in-season hits Ice Fishing and Hurry Hard. C (a store pickup locker), D (a shift at a winter-ball coat check) and E (the breaker box at 6 AM, the one at-home idea) are the other outings. Line 1 names the place in plain words, the absurd image by line 2–3, the swerve ~40–50% in and back. 16–17 short lines each, aiming under ~95 s. Freshness (Bill, 11-30): Gary only in B, the goose only in C, no horse, no cops/courts/lawyers/unions, the "since 19xx" gag only in D. New shapes: A, the fuel walks into the truck stop and has to be sweet-talked home; B, the puck runs off to a bar and the rivals lose by forfeit; C, the locker tower walks off to see the mountains; D, a lost town of unclaimed coats behind the rack; E, a secret control room behind the DON'T breaker that's been stealing Dale's power. New towns: Williston, Eagle River, Asheville, Lexington. Insults varied; every ending leads into line 1 without repeating it. The italic line is the suggested caption share line (not voiced).
+
+### 2026-12-30-A — Gelled (trucking, diesel gels at thirty-one below at a Williston truck stop)
+_Share line: Send this to the trucker who swears he doesn't need anti-gel._
+Dale's at a truck stop in Williston, North Dakota, it's thirty-one below, and his goddamn diesel just gelled.
+He opens the fuel cap, and the tank is full of something that looks like grape jelly and smells like a dead tractor.
+The jelly looks up at him and says, you skipped the anti-gel in Billings, you cheap-ass moron.
+He pours in a whole bottle, and the jelly knocks it back like a shot of whiskey and asks for a goddamn chaser.
+Every driver in the lot is idling with the heat cranked, watching him through the windshield like it's the fucking Super Bowl.
+A guy in shorts hauling oranges from Florida asks what gelled means, and forty truckers laugh at him over the CB, the poor sunburned bastard.
+Dale pulls the fuel filter, and it's packed solid with wax, and it says it's been begging for a change since Spokane, you neglectful prick.
+Then the jelly climbs out of the tank, wobbling, and walks into the truck stop for a coffee.
+It sits at the counter next to a waitress who's been there forty years, and she doesn't even blink, because she's seen weirder shit at four a.m.
+It orders toast, and then the sticky little genius lies down on the toast.
+Dale chases it through the showers, the laundry room and the chrome shop, slipping on his ass in his own fuel.
+He corners it in the arcade, where it's beating a guy from Fargo at air hockey and talking all kinds of shit.
+Dale says please come home, it's thirty-one below and I've got a load of frozen pizzas due in Minneapolis, goddamn it.
+The jelly says fine, but only if he plugs in the block heater and tells it it's beautiful.
+So he carries it out to the truck like a bride, plugs in, and tells it it's the most beautiful damn diesel in North Dakota.
+It slides back into the tank, warm and runny, and the truck fires on the first try, the drama queen.
+A mile down the road the dash says forty below, the jelly whispers that it's cold again, and Dale limps into the next truck stop, real goddamn slow.
+
+### 2026-12-30-B — Sticks in the Middle (hobby crowd in season, a pond hockey tournament on a frozen lake, Gary)
+_Share line: Tag the guy who shows up to pond hockey in figure skates._
+Dale and Gary are at a pond hockey tournament on a frozen lake outside Eagle River, Wisconsin, and first they've got to shovel the goddamn rink.
+Gary's shovel is older than Gary, and it hates him, and it keeps flinging the snow right back in his stupid face.
+They throw their sticks in the middle to pick teams, and Dale's stick crawls out of the pile and joins the other team, the traitorous little shit.
+The other team is four muskrats in matching jerseys who've won this thing eleven years running, the smug slippery bastards.
+The nets are a foot tall, there's no goalie, and the boards are snowbanks, so the muskrats keep shooting under them like furry fucking torpedoes.
+Gary showed up in figure skates because they were on sale, so he can only go in circles, and every lap he screams, I hate these goddamn things.
+Down nine to nothing, Dale winds up a slap shot, and the puck sails over the snowbank and into the woods.
+They chase it through the pines, past a deer who says it went thataway, you blind assholes.
+Out past the woods, the puck's at a little bar by the boat launch, playing pull-tabs, and it says it's not going back to that shitty pond.
+It says the muskrats butter their bellies before every game, and every damn person on that lake knows it.
+Gary buys the puck a brandy old fashioned, and it agrees to come back for one more shift, but that's fucking it.
+Back on the ice, the muskrats are already doing a little victory dance, the cocky little turds.
+Gary spins in his figure skates so fast he drills a hole straight down through two feet of ice.
+The muskrats see a walleye down the hole and dive in after it, because they're muskrats, and they can't help their goddamn selves.
+Dale slides the puck into the empty foot-tall net, and the muskrats lose by forfeit, so Dale and Gary win the whole damn tournament, nine to one.
+The trophy is a dented shovel, and Gary cries on it like it's the Stanley Cup.
+That night it snows eight goddamn inches, and at sunrise Gary's standing at the edge of the lake with the trophy, handing Dale the other shovel.
+
+### 2026-12-30-C — Locker 14 (errand, the pickup locker at a grocery store, goose cameo)
+_Share line: Send this to the friend who drives to the store to pick up the one thing they could've just bought in the store._
+Dale's at a grocery store in Asheville, North Carolina, to grab one goddamn package from the pickup locker.
+The locker tower is twelve feet tall and bright orange, and it hums like it's thinking about something nasty.
+He types in his code, and the screen says, wrong, fat-ass, try again.
+He types it again, and locker 14 pops open, and there's a goose inside, sitting on his package like it's an egg, and she's not taking any shit today.
+Locker 13 has a whole birthday party in it, balloons and cake and eleven hamsters in party hats, and they tell him shut the door, it's drafty, you rude asshole.
+Locker 22 is a tiny motel, and a moth in a bathrobe asks for one more night, the freeloading bastard.
+Then the whole tower stands up on little legs, says it's sick of this goddamn store, and walks out through the automatic doors.
+Dale chases it up the Blue Ridge Parkway on foot, sweating like a pig in a sauna and cussing every damn mile.
+It stops at a scenic overlook, looks out at the mountains, and says it just wanted to see something besides the fucking self-checkout.
+The goose pokes her head out of 14 and says, you happy now, you big orange dumbass?
+The hamsters pour out of 13 and start a conga line along the guardrail, drunk as shit on frosting.
+Dale sits down next to the tower and says he gets it, he's spent thirty years staring at the inside of a goddamn truck.
+The tower cries a little, and it sounds like a fax machine, and the moth hands it a tissue.
+They walk back down the mountain, and the tower plugs itself back in by the carts like nothing ever happened, the moody piece of shit.
+The goose finally gets off the package, and it's one single shower-curtain ring, which he ordered three goddamn weeks ago.
+He gets home, it's the wrong size, so he orders another one, free store pickup, because shipping is for suckers.
+
+### 2026-12-30-D — Coat Check (a shift at the coat check of a country-club winter ball)
+_Share line: Tag the friend who loses their coat-check ticket every single time._
+Dale's working the coat check at a fancy winter ball at a country club in Lexington, Kentucky.
+Two hundred coats come in, and the second they hit the hangers they start talking shit about each other's linings.
+A fur coat says it used to be three raccoons, and it's still pissed about it, mostly at the lady wearing it.
+A puffy jacket sheds feathers every time somebody insults it, and the fur coat calls it a garbage bag with goddamn sleeves.
+An old man checks a coat with a live chinchilla in the sleeve, and the chinchilla demands hook number one, the entitled little turd.
+The paper tickets keep swapping hooks when Dale's not looking, and giggling, because they think it's the funniest shit in the world.
+At midnight, two hundred drunk rich people line up at once, all holding the wrong goddamn ticket.
+Dale goes in the back for coat 117, and the rack just keeps going, a quarter mile, back into the dark.
+Way back there are coats nobody ever picked up, from every party since 1983, and they've built a little town with a leather jacket for mayor.
+The mayor says nobody ever comes back for them, and frankly they're sick of that shit.
+They've got a church made of umbrellas and a bar where the scarves get hammered, and a tweed blazer behind the bar calls Dale a sweaty peasant.
+Coat 117 is a camel-hair overcoat, and it won't go home, because its owner eats chicken wings in it, the sloppy jackass.
+Dale works out a deal: the overcoat goes home, but the guy has to take it to dinner once a month somewhere with no goddamn wings.
+He comes back out with two hundred coats in his arms, hands them out by smell, and gets every damn one right.
+By one a.m. everybody's gone except the chinchilla, who's already calling dibs on hook one for next year, the pushy little bastard.
+Then the door swings open, a blast of cold comes in, and somebody hands Dale a fur coat that's already bitching about the drive.
+
+### 2026-12-30-E — DON'T (at home, the breaker box at 6 AM)
+_Share line: Send this to the friend whose breaker box is labeled "misc."_
+Dale's in his kitchen at six in the morning, and he turns on the space heater and the coffee maker at the same goddamn time.
+The whole house goes black, and somewhere down in the basement, something laughs.
+He goes down with a flashlight, and every breaker in the box was labeled by the guy who built the house, who was clearly drunk as shit.
+One says KITCHEN, one says MISC, one says DON'T, and one just says GOD HELP YOU.
+He flips KITCHEN, and across the street the neighbor's garage door opens, and the neighbor flips him off in his bathrobe.
+He flips MISC, and the furnace starts singing opera, loud as hell, in Italian.
+He flips the next one, and the dryer gets up and wanders around the basement, banging into the water heater like a drunk dumbass.
+Then he flips the one that says DON'T.
+The basement wall slides open, and there's a hallway strung with Christmas lights, leading somewhere warm as hell.
+At the end is a control room, where a porcupine in a hard hat is running the power for the whole goddamn block off one big switchboard.
+He says he's been stealing Dale's electricity for years to run a hot tub, and he's not one bit sorry, you cheap bastard.
+The hot tub is full of ducks in shower caps, and they all wave, and one of them yells for somebody to bring some fucking towels.
+Dale says that's why his electric bill is four hundred bucks, and the porcupine says, that and the space heater, genius.
+They shake on it, carefully: the porcupine keeps the hot tub, and Dale gets coffee rights every morning from six to six-fifteen, no bullshit.
+On his way back up, he flips GOD HELP YOU, and every light, fan and appliance in the house turns on at once, screaming.
+The coffee maker brews the best damn cup of his life, and he sits at the table drinking it, shivering.
+It's still cold as shit in the kitchen, so he drags the space heater over and plugs it in right next to the coffee maker.
