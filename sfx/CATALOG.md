@@ -439,3 +439,11 @@ Before that day, whoosh (128 uses) and ding (122) were in almost every shot. See
 | truckerargue | two people screaming at each other in a parking lot, crowd murmuring | 3.5 s |
 | chapelgasp | small church congregation gasps, disapproving murmurs, echoey | 3.0 s |
 | scaleticket | truck scale beep, dot-matrix printer buzzing out a ticket | 2.2 s |
+
+## Added 2026-12-30 (ep 75 Ten Items or Less)
+| name | sound | length |
+|------|-------|--------|
+| signbend | metal store sign on a pole creaking and bending down, groaning metal | 2.2 s |
+| ferretchitter | small ferret making sassy, annoyed chittering and dooking | 2.0 s |
+| bananarip | two bananas pulled apart, soft peel tear, then one sad violin note | 3.0 s |
+| tinysuitcase | tiny rolling suitcase wheels clacking across store tile, walking away | 3.0 s |
