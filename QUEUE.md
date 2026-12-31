@@ -1670,3 +1670,26 @@ The sign says fine, ten items, the ferret scans everything, and the total is for
 Then the guy behind him rolls a second cart out from behind the pie display with forty-seven more items, and the sign doesn't say one damn word, the two-faced son of a bitch.
 Out in the parking lot Dale realizes he forgot the one thing he came for, which was milk.
 He goes back in, grabs the milk, a bag of chips and nine other things, and walks straight to the express lane.
+
+## 2026-12-24-B — The Bird Count
+status: scheduled 2027-01-01 10:00 CT (episode 76) (random pick, Bill didn't choose) — Metricool, Instagram + TikTok + YouTube + Facebook (first Metricool post of January)
+caption share line: Send this to the birder who'll slam on the brakes on the interstate for a hawk.
+script:
+Dale's at the Christmas bird count at a wildlife refuge outside Socorro, New Mexico, at five in the goddamn morning, with a clipboard and borrowed binoculars.
+The team leader is Bev, who has four-thousand-dollar binoculars and a life list longer than the damn phone book.
+Fifty thousand sandhill cranes lift off the pond at once, and every one of them looks Dale dead in the eye and says, don't you fucking dare count me, fatso.
+Dale counts them anyway, one at a time, and at crane four thousand and six, one of them swaps hats with another one, the cheating little shit.
+Then Bev hears a rustle in the bushes, whispers "lifer," and nearly passes out from pure goddamn joy.
+It's a tiny yellow bird nobody's seen in New Mexico in a hundred years, and it's wearing sunglasses, like it's too damn cool to be counted.
+The bird says, you saw nothing, pal, and tucks a twenty in Dale's pocket, the bribing little bastard.
+A rival team from Albuquerque rolls up in matching vests with a spotting scope the size of a cannon, the smug khaki pricks.
+Bev cracks her knuckles and says this bird is ours, and the Albuquerque guy says over my dead body, and Bev says, fine.
+Then the cranes grab Dale by the plaid and haul him two hundred miles south, honking like assholes the whole way.
+They drop him in a field in Mexico where the birds are doing their own count, and the birds are counting people.
+A heron with a clipboard writes it down: one large trucker, red cap, mustache, dumb as shit, first one ever seen here.
+Every bird in the field loses its damn mind, and a roadrunner takes forty pictures of Dale's belly.
+The yellow bird in sunglasses flies down and carries Dale home by the cap, because the son of a gun owes him for that twenty.
+Back at the refuge, the final tally goes in: fifty thousand cranes, one yellow bird in sunglasses, and Bev with a black eye and a smile.
+The bird-count committee rejects the yellow bird because nobody got a photo, the paperwork-loving bastards.
+Bev cries into her binoculars, and fifty thousand cranes laugh at her like a stadium of dickheads.
+Next December, Bev calls at 4:30 AM and says, grab the clipboard, Dale, the cranes are back on the pond.

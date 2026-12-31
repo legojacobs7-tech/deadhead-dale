@@ -254,3 +254,9 @@ YouTube backlog (never posted there): Hibachi (38), Rental Counter (43), Level F
 
 Next free slot: 2027-01-01 10:00 CT. QUEUE.md has no approved scripts left (both picks this run were random). ElevenLabs: this run used ~1.85k credits (two voices + 9 SFX).
 YouTube backlog (never posted there) now also includes Out of Hours (68, failed), Slide the Tandems (74), Ten Items or Less (75).
+
+## Production run 2026-12-31
+**Metricool's monthly limit resets 01-01, so per Bill's rotation rule episodes alternate Metricool / Buffer again** (Metricool: 4 network posts per episode, 20/month = 5 episodes in January).
+- Ep 76 The Bird Count -> **Metricool** 2027-01-01 10:00 CT, Instagram + TikTok + YouTube + Facebook (post 495817947). January Metricool count after it goes out: 4 of 20.
+- Buffer YouTube errors since last run: Night Crew's Short (12-30 19:40) failed "daily posting limit". Two Dollar Ticket's Short (12-31 20:30) still "scheduled".
+
