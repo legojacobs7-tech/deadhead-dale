@@ -1693,3 +1693,24 @@ Back at the refuge, the final tally goes in: fifty thousand cranes, one yellow b
 The bird-count committee rejects the yellow bird because nobody got a photo, the paperwork-loving bastards.
 Bev cries into her binoculars, and fifty thousand cranes laugh at her like a stadium of dickheads.
 Next December, Bev calls at 4:30 AM and says, grab the clipboard, Dale, the cranes are back on the pond.
+
+## 2026-12-30-D — Coat Check
+status: scheduled 2027-01-01 18:00 CT (episode 77) (random pick, Bill didn't choose) — Buffer, TikTok only (rotation: Metricool had ep 76; Instagram/Facebook not on Buffer, YouTube auto-publish refused on Buffer free plan)
+caption share line: Tag the friend who loses their coat-check ticket every single time.
+script:
+Dale's working the coat check at a fancy winter ball at a country club in Lexington, Kentucky.
+Two hundred coats come in, and the second they hit the hangers they start talking shit about each other's linings.
+A fur coat says it used to be three raccoons, and it's still pissed about it, mostly at the lady wearing it.
+A puffy jacket sheds feathers every time somebody insults it, and the fur coat calls it a garbage bag with goddamn sleeves.
+An old man checks a coat with a live chinchilla in the sleeve, and the chinchilla demands hook number one, the entitled little turd.
+The paper tickets keep swapping hooks when Dale's not looking, and giggling, because they think it's the funniest shit in the world.
+At midnight, two hundred drunk rich people line up at once, all holding the wrong goddamn ticket.
+Dale goes in the back for coat 117, and the rack just keeps going, a quarter mile, back into the dark.
+Way back there are coats nobody ever picked up, from every party since 1983, and they've built a little town with a leather jacket for mayor.
+The mayor says nobody ever comes back for them, and frankly they're sick of that shit.
+They've got a church made of umbrellas and a bar where the scarves get hammered, and a tweed blazer behind the bar calls Dale a sweaty peasant.
+Coat 117 is a camel-hair overcoat, and it won't go home, because its owner eats chicken wings in it, the sloppy jackass.
+Dale works out a deal: the overcoat goes home, but the guy has to take it to dinner once a month somewhere with no goddamn wings.
+He comes back out with two hundred coats in his arms, hands them out by smell, and gets every damn one right.
+By one a.m. everybody's gone except the chinchilla, who's already calling dibs on hook one for next year, the pushy little bastard.
+Then the door swings open, a blast of cold comes in, and somebody hands Dale a fur coat that's already bitching about the drive.

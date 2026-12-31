@@ -260,3 +260,9 @@ YouTube backlog (never posted there) now also includes Out of Hours (68, failed)
 - Ep 76 The Bird Count -> **Metricool** 2027-01-01 10:00 CT, Instagram + TikTok + YouTube + Facebook (post 495817947). January Metricool count after it goes out: 4 of 20.
 - Buffer YouTube errors since last run: Night Crew's Short (12-30 19:40) failed "daily posting limit". Two Dollar Ticket's Short (12-31 20:30) still "scheduled".
 
+| Ep | Title | Buffer video asset id | Status |
+|----|-------|-----------------------|--------|
+| 77 | Coat Check | 6b362876d4a4df948b05e3c7 | scheduled on Buffer 2027-01-01 18:00 CT TikTok only (post 6b36287e1ce30ac4b7669a47); rotation episode (Metricool had ep 76) |
+
+Next free slot: 2027-01-02 10:00 CT (next in rotation: Metricool). QUEUE.md has no approved scripts left (both picks this run were random). ElevenLabs: this run used ~2.15k credits (two voices + 10 SFX).
+
