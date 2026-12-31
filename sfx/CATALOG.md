@@ -447,3 +447,21 @@ Before that day, whoosh (128 uses) and ding (122) were in almost every shot. See
 | ferretchitter | small ferret making sassy, annoyed chittering and dooking | 2.0 s |
 | bananarip | two bananas pulled apart, soft peel tear, then one sad violin note | 3.0 s |
 | tinysuitcase | tiny rolling suitcase wheels clacking across store tile, walking away | 3.0 s |
+
+## Added 2026-12-31 (ep 76 The Bird Count)
+| name | sound | length |
+|------|-------|--------|
+| craneflock | thousands of sandhill cranes taking off: rolling bugle calls, big wingbeats, splashing | 4 s |
+| tallyclick | handheld metal tally counter clicking fast | 2.2 s |
+| bushchirp | dry bushes rustling, then one tiny bright songbird chirp | 3 s |
+| photoburst | rapid-fire camera shutter clicks with an excited little bird cooing | 3 s |
+| cranelaugh | huge flock of cranes cackling like a stadium crowd laughing | 4 s |
+
+## Added 2026-12-31 (ep 77 Coat Check)
+| name | sound | length |
+|------|-------|--------|
+| hangerslide | coats on metal hangers sliding and clinking along a rack rail | 3 s |
+| chinchilla | small chinchilla squeaking and chattering demandingly | 2.2 s |
+| ticketgiggle | tiny high-pitched mischievous giggles with paper rustling | 2.5 s |
+| featherpoof | puffy down jacket bursting, a poof of feathers fluttering | 2.2 s |
+| coldblast | heavy door swings open to a howling blast of winter wind | 3 s |
