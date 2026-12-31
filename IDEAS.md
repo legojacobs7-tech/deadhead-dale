@@ -4557,3 +4557,106 @@ They shake on it, carefully: the porcupine keeps the hot tub, and Dale gets coff
 On his way back up, he flips GOD HELP YOU, and every light, fan and appliance in the house turns on at once, screaming.
 The coffee maker brews the best damn cup of his life, and he sits at the table drinking it, shivering.
 It's still cold as shit in the kitchen, so he drags the space heater over and plugs it in right next to the coffee maker.
+
+## Batch 2026-12-31
+
+Shaped by LEARNINGS.md: the trucker episodes that got shared had a big visible problem other drivers know (Tarp It is up to 40 shares), and the two misses were paperwork, so A is the low railroad bridge and the car GPS, with the whole town watching. B is a crowd doing its hobby this month (a January sled dog race on the North Shore, with a smug rival and an underdog win), like the in-season hits Ice Fishing and Hurry Hard. Year, Make and Model got 12 shares because its caption named a specific, teasable habit, so C (the friend who hoards cans all year), D (the friend who waits for the first snow to put on winter tires) and E (the friend who still hasn't written their thank-you notes) each aim the share line at a habit like that. Line 1 names the place in plain words, the absurd image comes by line 2–3, and the swerve lands ~40% in, then comes back. 16–17 short lines each, aiming under ~95 s. Freshness (Bill, 11-30): Gary only in E, the goose only in C, no horse, no cops/courts/lawyers/unions, no "since 19xx" gag. Shapes differ from the last batch, which had three hidden worlds behind a wall: A is a crowd-and-a-trick standoff, B a detour that wins the race, C a runaway disaster, D a customer stuck 300 feet up, E an escalating thank-you war. New towns: Lock Haven, Grand Marais, Saginaw, Bangor. Insults varied, and every ending leads into line 1 without repeating it. The italic line is the suggested caption share line (not voiced).
+
+### 2026-12-31-A — Eleven Foot Eight (trucking, a low railroad bridge and a car GPS in Lock Haven)
+_Share line: Send this to the trucker who still trusts the car GPS._
+Dale's GPS sends him down a side street in Lock Haven, Pennsylvania, straight at a railroad bridge marked eleven foot eight, and his trailer is thirteen-six, goddamn it.
+The bridge has a face carved in the stone, grinning, with strips of peeled-off truck roof stuck in its teeth like spinach.
+It says, come on in, big boy, I've opened up nicer trucks than this rusty piece of shit.
+The GPS says, in a sweet lady voice, continue straight, and Dale tells it to shut up, you lying bitch.
+He can't back up, because a minivan, a school bus and a hearse are lined up behind him, laying on their horns like assholes.
+Half the town comes out with lawn chairs and popcorn, because this bridge eats a truck every Tuesday, and it's goddamn Tuesday.
+A possum is selling T-shirts that say I SAW THE BRIDGE WIN, and he's already sold out of Dale's size, the rude little shit.
+Dale calls dispatch, and dispatch asks if he can just kind of squeeze, which is the dumbest fucking thing anybody's said to him all year.
+He walks across the street to the diner, and the waitress is a little covered bridge from Vermont, and it turns out she's the bridge's ex-wife.
+She pours him a coffee and says that stone bastard was never any good with trucks, but he's ticklish as hell, right under the third arch.
+A freight train stops on top of the bridge so the crew can watch, and the engineer yells down, twenty bucks says he scalps it.
+Dale lets the air out of all eighteen tires, which every trucker knows buys you about three damn inches, and it's still not enough.
+So he climbs up on the trailer with a feather duster from the diner and goes to work under the third arch.
+The bridge giggles, then snorts, then laughs so hard it arches up like a cat, with the whole damn freight train bouncing on top.
+Dale jumps in the cab and creeps through at four miles an hour, the roof scraping one long squeal, and the whole town holding its goddamn breath.
+He pops out the other side with his roof still on, and the town boos like hell, because the possum's stuck with three hundred T-shirts.
+Two blocks later the GPS says, recalculating, turn left, and Dale, like a goddamn idiot, turns left.
+
+### 2026-12-31-B — Darlene (hobby crowd in season, a January sled dog race outside Grand Marais)
+_Share line: Tag the friend whose dog is clearly the one in charge._
+Dale's at the starting chute of a sled dog race outside Grand Marais, Minnesota, filling in for a musher who broke his goddamn ankle.
+He's got eight huskies on the gangline, and every one of them turns around and looks at him like he's a bag of dog shit in a snowsuit.
+The lead dog, Darlene, says she's run this race nine times, and she's not taking orders from some fat-ass trucker in borrowed bunny boots.
+The vet checks every dog's feet, then checks Dale's, and says those are the worst goddamn paws she's seen all day.
+The gun goes off, Dale yells hike, and the dogs sit down and argue about who has to run next to Kevin, because Kevin farts like a broken muffler.
+The smug rival is a moose pulling his own sled, alone, sipping cocoa from a thermos, and he waves going by, the antlered jackass.
+Finally Darlene says fine, but we're doing this her way, and they rip off at thirty miles an hour with Dale dragging behind on his belly like a goddamn tarp.
+He yells gee and they go haw, he yells haw and they go gee, and Darlene yells back, learn your left from your right, dumbass.
+At the first checkpoint the dogs hang a hard left off the damn trail, through the woods and in the back door of a casino.
+Kevin hits the buffet, two of the dogs open a blackjack table, and Darlene plays the slots with Dale's whole fucking paycheck.
+A wolf in a tux runs the poker room, and he says no mushers allowed, it's dogs only, you mouth-breathing dipshit.
+Darlene hits eleven thousand bucks on a machine called Lucky Lumberjack and buys every dog new booties and a goddamn steak.
+Back on the trail, the moose is way out ahead, but he's stopped to lick a salt pile on the highway, the dumb shit.
+The dogs fly past him on full bellies, and Kevin farts right in his face going by, the happiest moment of Dale's whole life.
+They cross the finish line first, at three in the morning, with Dale frozen to the sled like a damn popsicle stick.
+At the banquet the trophy goes to Darlene, and she gives a forty-minute speech and doesn't thank Dale one goddamn time.
+Next morning the musher with the broken ankle calls to ask if Dale can fill in for one more race, and Dale, like a dumbass, says sure.
+
+### 2026-12-31-C — Ten Cents (errand, the bottle-return machines at a grocery store in Saginaw, goose cameo)
+_Share line: Send this to the friend who saves cans in the garage for a whole year._
+Dale's at the bottle-return machines at a grocery store in Saginaw, Michigan, with a whole year of goddamn cans in garbage bags.
+The bags are leaking something brown and sticky, and a fruit fly the size of a sparrow is riding on top like a goddamn rodeo cowboy.
+He feeds in the first can, and the machine burps, spits it back in his face, and says, rinse your shit first, you animal.
+The next machine takes it, crunches it, and moans like it's eating a steak dinner, which is creepy as hell.
+Behind him a goose is waiting with forty Faygo bottles in a wheelbarrow, hissing at him to hurry the fuck up.
+Every third can comes back out with a note that says, this is an Ohio can, nice try, dipshit.
+A crushed Mountain Dew can rolls out of the slot and says it went to a Lions game once, and now look at it, flat as a goddamn pancake.
+Dale says that's rough, buddy, and pats it, and the machine sees that and gets jealous as shit.
+It starts eating cans faster and faster, out of his bags, out of the goose's wheelbarrow, out of people's hands in the cereal aisle.
+It eats a shopping cart, it eats the lottery machine, it eats the manager's toupee right off his head, and he screams like a little bitch.
+Then the back room's so full the wall bursts, and a tidal wave of thirty years of cans comes roaring down aisle seven.
+Dale surfs it out the front door on a sheet cake from the bakery, with the goose on his shoulders, honking like hell.
+Every can in Saginaw ends up in the parking lot, two stories deep, and the whole town shows up with garbage bags, because that's a shitload of dimes.
+The machine, totally empty, burps once and prints Dale's slip.
+It's for eleven dollars and ninety cents, for a whole year of hauling that sticky shit.
+He spends it on a twelve-pack, drinks one on the drive home, and drops the empty into a brand-new garbage bag in the garage.
+Eleven months later the garage smells like a frat house, and he loads the bags into the truck.
+
+### 2026-12-31-D — I Meant to Do This in October (a shift at a tire shop the morning after a snowstorm, Bangor)
+_Share line: Tag the friend who waits for the first snow to put on winter tires._
+Dale's working the counter at a tire shop in Bangor, Maine, the morning after a big snowstorm, and the line's out the door and around the goddamn block.
+Every single dumbass in it says the same thing: I meant to do this in October.
+The first customer's tires are so bald she's using one as a mirror to put on her lipstick, right there at the counter.
+The second customer is a snowman who drove here in a convertible, and nobody in the shop wants to fucking talk about it.
+The third guy wants studs, chains and a plow on a Prius, done by lunch, the delusional prick.
+The impact gun fires like a machine gun every time anybody says the word estimate, and the whole waiting room hits the deck.
+The waiting-room TV only plays the weather channel, and the weather guy keeps leaning out of the screen to say more snow's coming, the smug bastard.
+Dale puts a minivan up on the lift, and the lift won't stop, it goes right up through the roof, three hundred feet over Bangor.
+The lady's still inside eating Funyuns, and she yells down that she's not coming down till she gets ten percent off, the stubborn old bat.
+A bald eagle lands on the hood and asks for a Funyun, and she tells it to buy its own goddamn Funyuns.
+Dale climbs the lift in the wind with four tires around his neck, cussing at every single rung.
+He changes all four up there in a blizzard, with the eagle holding the lug nuts in its beak, and the dumbass swallows one.
+Down below the whole line is chanting his name, and the snowman's crying, which is real bad news for a snowman.
+He rides back down and gives her ten percent off, plus the eagle, which won't leave now, so that's her goddamn problem.
+By noon the line's gone, and the owner says Dale did more tires in one morning than this whole shit-show did all of November.
+Then it snows two more feet overnight, and at seven a.m. Dale unlocks the door and looks out at the lot.
+
+### 2026-12-31-E — Thank You for the Thank You (at home, Christmas thank-you notes, Gary and Aunt Pam callbacks)
+_Share line: Send this to the friend who still hasn't written their Christmas thank-you notes._
+Dale's at his kitchen table with a stack of blank cards, because his mom says he has to write his goddamn Christmas thank-you notes.
+The cards are fancy, with gold edges, and the first one opens up and says, don't you dare write "thanks for the gift" in me, you lazy asshole.
+The pen only writes in cursive, which Dale hasn't done since fourth grade, so every note looks like a seismograph in a goddamn earthquake.
+The first note is for Gary, who gave him the snow globe, and the tiny mayor inside is reading over his shoulder, fixing his shitty spelling.
+The second is for Aunt Pam, who gave him a sweater with her own face on it, and the sweater is sitting at the table, staring at him, the creepy bitch.
+The third is for his neighbor, who gave him a bag of gas-station jerky that was already open, the cheap bastard.
+He licks the envelopes, and they taste like a goddamn ashtray.
+Before he can stamp them, there's a knock, and it's Gary, holding a thank-you note for Dale's gift, forty pages long, bound, with a fucking table of contents.
+So Dale has to write Gary a thank-you note for the thank-you note, and Gary waits on the porch, breathing on the damn glass.
+Gary reads it, nods, and writes a thank-you note for the thank-you note for the thank-you note, right there on the porch, the competitive jackass.
+By noon there's a mariachi band in the yard singing Dale's thanks, and Gary answers with a skywriter that spells THANK U DALE over the whole damn county.
+Dale rents a billboard on the interstate, Gary hires a blimp, and the neighbors call it the worst goddamn Saturday of their lives.
+The mailman says he's carried four thousand letters between these two houses today, and his back is fucked.
+Then he hands them each a thank-you note, for the business, and Dale and Gary look at each other in pure horror.
+They shake on a truce: no more goddamn thank-you notes, ever, between them, so help them God.
+Gary goes home, and Dale kicks back on the couch, thank-you notes done forever, and cracks open the jerky.
+Then his phone buzzes, and it's his mom, asking if he's written his thank-you notes yet.
