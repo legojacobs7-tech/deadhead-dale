@@ -1716,7 +1716,7 @@ By one a.m. everybody's gone except the chinchilla, who's already calling dibs o
 Then the door swings open, a blast of cold comes in, and somebody hands Dale a fur coat that's already bitching about the drive.
 
 ## 2026-12-28-D — Winter Break
-status: approved (random pick, Bill didn't choose)
+status: scheduled 2027-01-02 10:00 CT (episode 78) (random pick, Bill didn't choose) — Metricool, Instagram + TikTok + YouTube + Facebook (post 497461233)
 caption share line: Tag the dad who swears he's too old for the big slide, then rides it nine times.
 script:
 Dale's working a shift as a lifeguard at an indoor waterpark in Pigeon Forge, Tennessee, on the busiest goddamn day of winter break.

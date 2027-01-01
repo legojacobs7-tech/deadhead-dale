@@ -266,3 +266,6 @@ YouTube backlog (never posted there) now also includes Out of Hours (68, failed)
 
 Next free slot: 2027-01-02 10:00 CT (next in rotation: Metricool). QUEUE.md has no approved scripts left (both picks this run were random). ElevenLabs: this run used ~2.15k credits (two voices + 10 SFX).
 
+## Production run 2027-01-01
+- Ep 78 Winter Break -> **Metricool** 2027-01-02 10:00 CT, Instagram + TikTok + YouTube + Facebook (post 497461233). January Metricool count once it goes out: 8 of 20 (Bird Count 4 + this 4).
+- Buffer YouTube errors since last run: Two Dollar Ticket's Short (12-31 20:30) failed "daily posting limit" — never on YouTube.
