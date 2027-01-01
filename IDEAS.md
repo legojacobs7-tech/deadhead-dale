@@ -4660,3 +4660,106 @@ Then he hands them each a thank-you note, for the business, and Dale and Gary lo
 They shake on a truce: no more goddamn thank-you notes, ever, between them, so help them God.
 Gary goes home, and Dale kicks back on the couch, thank-you notes done forever, and cracks open the jerky.
 Then his phone buzzes, and it's his mom, asking if he's written his thank-you notes yet.
+
+## Batch 2027-01-01
+
+Shaped by LEARNINGS.md: shares follow relatable outings and a caption aimed at a specific friend, so four of five start from an outing the viewer has done (A a trucker's ice-storm morning, C the mall parking lot, D a shift as a crossing guard, B a race day) and E is the at-home one, timed for New Year's. Trucker episodes get shared when the problem is big and visible and other drivers know it (Tarp It), so A is brakes frozen to the drums after an ice storm, fixed with a hammer. The two in-season hobby hits were winter sports this month (Ice Fishing, Hurry Hard), so B is a January cross-country ski race, with the wax crowd's real gripes and a smug rival plus an underdog win. Line 1 names the place in plain words, the absurd image comes by line 2–3, the swerve lands ~40% in, then comes back. 16–17 short lines each, aiming under ~95 s. Freshness (Bill, 11-30): Gary only in E, no geese, no horse, no cops/courts/lawyers/unions, no "since 19xx" gag. Shapes differ: A an accidental band that tours and comes back, B a secret cave that wins the race, C a survival tribe in a parking lot, D a mustache standoff, E resolutions quitting one by one. New towns: Springfield (MO), Cable (WI), Council Bluffs (IA), Great Falls (MT). Insults varied, and every ending leads into line 1 without repeating it. The italic line is the suggested caption share line (not voiced).
+
+### 2027-01-01-A — Glazed (trucking, brakes frozen to the drums after an ice storm in Springfield, Missouri)
+_Share line: Send this to the trucker who's beaten his brakes loose with a hammer at 5 AM._
+Dale wakes up in his sleeper at a truck stop in Springfield, Missouri, after an ice storm, and the whole goddamn truck is glazed like a donut.
+The door's frozen shut, so he climbs out the bunk window in his long johns, and the cold slaps him right across his fat face.
+In the truck next to him, a driver is frozen solid mid-yawn, still holding a burrito, the poor bastard.
+Dale chips at his air lines with a spatula, and the glad hands tell him to fuck off, they're sleeping in.
+He pulls forward and nothing moves, because the brakes are frozen to the drums, same as every damn January.
+So he crawls under with a four-pound hammer and whacks a drum, and it rings like a church bell, and so does the next one, a different note, the show-offs.
+Thirty other drivers crawl under their trucks with hammers, and by total accident the whole lot is playing Amazing Grace.
+A conductor in a tux walks out of the Waffle House, taps his baton on a diesel pump, and says you're all flat, you tone-deaf goddamn hammer monkeys.
+He makes them start over, and by the second verse the icicles on the fuel island start weeping.
+By noon a man from Nashville has signed all thirty of them, and they're opening at the Grand Ole Opry, still in their shitty long johns.
+Dale plays a brake-drum solo, and the crowd loses its damn mind, and somebody's grandma throws her bra.
+Then his phone buzzes, and it's dispatch, asking where the fuck his load of ceiling fans is.
+The ceiling fans were due in Memphis at eight, and it is eight.
+So the whole band drives back to Springfield overnight, and every truck is still frozen in the lot, right where they left the sorry things.
+Dale taps his drums one last time, soft, like a lullaby, and the brakes let go with a little sigh.
+Fourteen miles later the interstate is a goddamn skating rink, so he creeps back into the same truck stop, crawls in the bunk, and listens to the sleet tick on the glass.
+
+### 2027-01-01-B — Klister (hobby crowd in season, a January cross-country ski race in Cable, Wisconsin)
+_Share line: Tag the friend who talks about ski wax like it's a religion._
+Dale's at the start of a cross-country ski race in Cable, Wisconsin, in borrowed spandex so tight you can read his goddamn mind.
+Every skier around him is ironing wax onto their skis and sniffing it like fine wine, the weird little freaks.
+A lady in a headlamp asks what wax he's on, and Dale says Turtle Wax, and the whole crowd gasps like he pissed in the holy water.
+Even his skis are embarrassed, and the left one says it wants a divorce, the bitchy little plank.
+The gun goes off, three thousand skinny people glide away like swans, and Dale falls straight down on his ass.
+His rival is a mink in a racing suit, skating backwards past him, sipping a kale smoothie, the smug furry prick.
+Dale double-poles up the first hill and slides right back down it, nine times, cussing louder every goddamn time.
+On the tenth slide he goes off the trail, through a snowbank, and lands in a cave where three gnomes in lab coats make all the ski wax in the world.
+They have a wax for every temperature, every kind of snow, every mood, and one jar locked in a glass case labeled DO NOT, for shit's sake.
+The head gnome says that's klister, the stickiest shit on God's earth, and Dale smears the whole damn jar on his skis.
+He bursts out of the snowbank and runs straight up the hill like a goddamn mountain goat.
+On the way he picks up a pinecone, a mitten, two squirrels and a snowmobile, all stuck to the bottom of his skis.
+He passes the mink on the last hill, and the mink's smoothie freezes mid-sip, and he yells that's cheating, you sticky asshole.
+Dale crosses the finish line first, with the snowmobile still revving on his left ski.
+Nobody congratulates him, they just crowd around his skis asking what wax, what wax, what fucking wax.
+He never tells them, and the two squirrels live on his skis now, and they're pissed about it.
+Next December the race people mail him an entry form and a new pair of spandex, two sizes smaller, the sadistic bastards.
+
+### 2027-01-01-C — Row G (errand, lost his car in a mall parking lot in Council Bluffs)
+_Share line: Send this to the friend who never remembers where they parked._
+Dale walks out of the mall in Council Bluffs, Iowa, with one bag of socks, and he has no goddamn idea where he parked.
+There are eleven thousand cars, every single one a gray SUV, and they're all staring at him.
+He clicks his key fob, and forty cars honk back at once, like a choir of assholes.
+He's sure it was Row G, but Row G is just a lamppost, and a hedgehog in a reflective vest says Row G got towed to Nebraska, dipshit.
+He walks for an hour, and his knees start popping like a goddamn popcorn machine.
+A lady in a minivan is following him at two miles an hour with her blinker on, because she wants his spot, and he doesn't even have a spot.
+He tells her that, and she just keeps following him, blinker ticking, for six fucking hours.
+Night falls, the lot gets its own weather, and Dale's caught in a blizzard somewhere between Row Q and Row Pretzel.
+He stumbles into a tribe of shoppers who've been lost out here since Black Friday, living in a ring of shopping carts around a fire made of receipts.
+Their chief is a mall Santa nobody ever came to pick up, and he says grab a cart, you poor dumb bastard, this is home now.
+They trade the seagulls for Cinnabon, and every time a car alarm goes off, the whole tribe howls at the moon like goddamn wolves.
+Dale sleeps by the receipt fire, and at sunrise the minivan lady is still there, blinker still ticking, the crazy-eyed stalker.
+So he climbs on her roof, looks out over eleven thousand cars, and there's his truck, first spot by the front door, where he parked like a goddamn genius.
+He pulls out, she slides into the spot, and she sobs with joy and honks twice, the lunatic.
+The hedgehog waves, and the whole cart tribe salutes him with a churro.
+Halfway home he realizes he left his bag of socks by the receipt fire, goddamn it to hell.
+So he drives back to the mall, pulls into the lot, parks wherever, and doesn't even look.
+
+### 2027-01-01-D — Stop Means Stop (a shift as a school crossing guard, first week back after winter break, Great Falls)
+_Share line: Tag the friend who'd go mad with power holding a stop sign._
+Dale's working as the crossing guard at an elementary school in Great Falls, Montana, first week back after winter break, and the kids are wild as hell.
+They give him a neon vest, a whistle and a stop sign on a stick that has clearly seen some shit.
+The stop sign talks, low and gravelly, and says it has stopped eleven thousand cars and one tank, and it's not scared of a goddamn thing.
+The first kid across is pulling a wagon full of Christmas presents to show his friends, and it's mostly a drum set.
+A dad in a pickup creeps into the crosswalk on his phone, and the stop sign says hold me higher, Dale, let that asshole see my face.
+Dale blows the whistle so hard three crows fall out of a tree and a lady's wig blows off in the drop-off lane.
+Then a kindergartner in a snowsuit so puffy her arms stick straight out, a fourth-grader walking a lobster, and the principal on a Segway, like a damn idiot.
+The ground shakes, and forty snowplows come barreling down the street, blades down, late for the state snowplow convention.
+Dale steps into the middle of the road, and the stop sign says this is it, Dale, this is what we trained for, goddamn it.
+Forty plows skid to a stop an inch from his belly, and the lead driver is an elk with a mustache bigger than Dale's, and he's pissed.
+They stare each other down, two mustaches, for eleven minutes, while every kid in Great Falls crosses behind Dale's fat ass.
+Finally the elk nods with respect and honks, all forty plows honk, and every window in the school shatters.
+The kids throw Dale up in the air like he won the Super Bowl, and he pulls every goddamn muscle in his back.
+At three o'clock the principal hands him a plaque that says WORLD'S OKAYEST CROSSING GUARD, and the stop sign weeps like a little bitch.
+The plows roll back by, and the elk tosses Dale a cough drop, the classy bastard.
+That night Dale can't sleep, because the stop sign's on his nightstand, whispering about tomorrow.
+At 7:14 the next morning the stop sign is on the porch, tapping on the door with its stick, ready to fucking go.
+
+### 2027-01-01-E — Resolutions (at home on New Year's Day, Gary)
+_Share line: Send this to the friend whose New Year's resolution lasted till lunch._
+It's New Year's Day, and Dale's at his kitchen table writing his resolutions on the back of a goddamn pizza box.
+Lose twenty pounds, quit cussing, call Mom more, and the pizza box reads the list and laughs its cardboard ass off.
+Each resolution peels off the box and stands up as a tiny guy in a sweatband, ready to fix Dale's shitty life.
+Lose Twenty Pounds throws out every snack in the house, and the Doritos crawl out of the trash and hide under the fridge like rats.
+Quit Cussing puts a jar on the counter, a dollar a swear, and Dale owes eleven bucks before he finishes his damn coffee, so twelve.
+Call Mom dials her, and she asks why he never calls, and he says I'm calling right now, Ma, for shit's sake, so thirteen.
+Then Gary kicks open the back door with his own resolution, a tiny guy named Learn the Bagpipes, and Gary's been at it since midnight, the tone-deaf lunatic.
+It sounds like a cow falling down a staircase, and the kitchen windows fog up from the inside.
+The neighbors come out in their bathrobes throwing shoes, and Lose Twenty Pounds jogs off after a shoe and never comes back.
+By ten the Doritos crawl out from under the fridge, and Dale eats them in the dark like a goddamn raccoon.
+At eleven Quit Cussing hands in his sweatband, because the jar's at forty-one dollars and he can't take this shit anymore.
+At noon Call Mom is still on the phone with Dale's mother, three hours in, and now he calls her Mom too, the little traitor.
+Learn the Bagpipes catches fire mid-note, somehow, and Gary keeps playing, because he's a goddamn professional now.
+By one o'clock every resolution is gone, and the pizza box is just a box again, the judgy piece of cardboard.
+Dale spends the forty-one bucks from the jar on a pizza, and Gary eats the crusts, the freeloading asshole.
+The new pizza comes in a clean box, the back totally blank.
+Dale stares at it, picks up a pen, and waits three hundred and sixty-four days.
