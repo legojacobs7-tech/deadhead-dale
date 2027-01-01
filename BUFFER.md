@@ -269,3 +269,9 @@ Next free slot: 2027-01-02 10:00 CT (next in rotation: Metricool). QUEUE.md has 
 ## Production run 2027-01-01
 - Ep 78 Winter Break -> **Metricool** 2027-01-02 10:00 CT, Instagram + TikTok + YouTube + Facebook (post 497461233). January Metricool count once it goes out: 8 of 20 (Bird Count 4 + this 4).
 - Buffer YouTube errors since last run: Two Dollar Ticket's Short (12-31 20:30) failed "daily posting limit" — never on YouTube.
+
+| Ep | Title | Buffer video asset id | Status |
+|----|-------|-----------------------|--------|
+| 79 | I Meant to Do This in October | 6b37762372f9a1108d00e7ec | scheduled on Buffer 2027-01-02 18:00 CT TikTok only (post 6b37762b5871fb99d555c1d7); rotation episode (Metricool had ep 78) |
+
+Next free slot: 2027-01-03 10:00 CT (next in rotation: Metricool). QUEUE.md has no approved scripts left (both picks this run were random). ElevenLabs: this run used ~3.98k credits (two voices ~3.8k + 10 SFX).

@@ -1737,7 +1737,7 @@ At six Dale takes off the whistle, and the whistle says, see you tomorrow, fatas
 Next morning, three teenagers are waiting by the tall white chair, ready to push.
 
 ## 2026-12-31-D — I Meant to Do This in October
-status: approved (random pick, Bill didn't choose)
+status: scheduled 2027-01-02 18:00 CT (episode 79) (random pick, Bill didn't choose) — Buffer, TikTok only (rotation: Metricool had ep 78; Instagram/Facebook not on Buffer, YouTube auto-publish refused on Buffer free plan)
 caption share line: Tag the friend who waits for the first snow to put on winter tires.
 script:
 Dale's working the counter at a tire shop in Bangor, Maine, the morning after a big snowstorm, and the line's out the door and around the goddamn block.
