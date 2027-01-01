@@ -1714,3 +1714,45 @@ Dale works out a deal: the overcoat goes home, but the guy has to take it to din
 He comes back out with two hundred coats in his arms, hands them out by smell, and gets every damn one right.
 By one a.m. everybody's gone except the chinchilla, who's already calling dibs on hook one for next year, the pushy little bastard.
 Then the door swings open, a blast of cold comes in, and somebody hands Dale a fur coat that's already bitching about the drive.
+
+## 2026-12-28-D — Winter Break
+status: approved (random pick, Bill didn't choose)
+caption share line: Tag the dad who swears he's too old for the big slide, then rides it nine times.
+script:
+Dale's working a shift as a lifeguard at an indoor waterpark in Pigeon Forge, Tennessee, on the busiest goddamn day of winter break.
+He's got a red tank top two sizes too small, a whistle, and a tall white chair it took three teenagers to push him up into.
+The wave pool is alive, and every ten minutes it gets bored and throws a bunch of screaming dads at the snack bar like a pissed-off bouncer.
+The lazy river is so lazy it just stops and lies there watching TV, the worthless bastard.
+A grown man goes down the big slide in blue jeans, the jeans fill up with water, and now he weighs four hundred damn pounds.
+Dale blows his whistle, and the whistle blows back, harder, the mouthy little shit.
+The big funnel slide has a deep voice and keeps saying, flush, flush, like a goddamn threat.
+At two o'clock the wave pool makes one huge wave, and it carries Dale's chair out the emergency exit, down the parkway, and up into the Smoky Mountains.
+He floats past a black bear on a pool noodle, who looks at the tank top and says, oh honey, no.
+The wave drops him on a ski hill, where a family in snow tubes asks if this is the line for the funnel slide, the dumbasses.
+Dale paddles the chair back down the mountain with the whistle, which bitches the whole damn way.
+He surfs back in the front doors and lands in the wave pool, and four hundred people cheer like he's the goddamn Coast Guard.
+The jeans guy is still stuck at the bottom of the slide, so Dale does one real rescue, and it takes a rope, both hands and a forklift.
+The manager, a pelican in khakis, says that's the worst shift he's ever seen, and Dale's employee of the month, because nobody else showed up, the cheap son of a gun.
+At six Dale takes off the whistle, and the whistle says, see you tomorrow, fatass.
+Next morning, three teenagers are waiting by the tall white chair, ready to push.
+
+## 2026-12-31-D — I Meant to Do This in October
+status: approved (random pick, Bill didn't choose)
+caption share line: Tag the friend who waits for the first snow to put on winter tires.
+script:
+Dale's working the counter at a tire shop in Bangor, Maine, the morning after a big snowstorm, and the line's out the door and around the goddamn block.
+Every single dumbass in it says the same thing: I meant to do this in October.
+The first customer's tires are so bald she's using one as a mirror to put on her lipstick, right there at the counter.
+The second customer is a snowman who drove here in a convertible, and nobody in the shop wants to fucking talk about it.
+The third guy wants studs, chains and a plow on a Prius, done by lunch, the delusional prick.
+The impact gun fires like a machine gun every time anybody says the word estimate, and the whole waiting room hits the deck.
+The waiting-room TV only plays the weather channel, and the weather guy keeps leaning out of the screen to say more snow's coming, the smug bastard.
+Dale puts a minivan up on the lift, and the lift won't stop, it goes right up through the roof, three hundred feet over Bangor.
+The lady's still inside eating Funyuns, and she yells down that she's not coming down till she gets ten percent off, the stubborn old bat.
+A bald eagle lands on the hood and asks for a Funyun, and she tells it to buy its own goddamn Funyuns.
+Dale climbs the lift in the wind with four tires around his neck, cussing at every single rung.
+He changes all four up there in a blizzard, with the eagle holding the lug nuts in its beak, and the dumbass swallows one.
+Down below the whole line is chanting his name, and the snowman's crying, which is real bad news for a snowman.
+He rides back down and gives her ten percent off, plus the eagle, which won't leave now, so that's her goddamn problem.
+By noon the line's gone, and the owner says Dale did more tires in one morning than this whole shit-show did all of November.
+Then it snows two more feet overnight, and at seven a.m. Dale unlocks the door and looks out at the lot.

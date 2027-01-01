@@ -465,3 +465,21 @@ Before that day, whoosh (128 uses) and ding (122) were in almost every shot. See
 | ticketgiggle | tiny high-pitched mischievous giggles with paper rustling | 2.5 s |
 | featherpoof | puffy down jacket bursting, a poof of feathers fluttering | 2.2 s |
 | coldblast | heavy door swings open to a howling blast of winter wind | 3 s |
+
+## Added 2027-01-01 (ep 78 Winter Break)
+| name | sound | length |
+|------|-------|--------|
+| whistleback | one short lifeguard whistle tweet, then a louder, ruder whistle blowing back | 3.5 s |
+| wavesurge | indoor wave pool surge: big wave whooshes and crashes, grown men screaming, tiled echo | 4.5 s |
+| funnelflush | giant echoing toilet flush swirling down a water-slide funnel, deep gurgle | 4 s |
+| wetjeans | waterlogged blue jeans squelching and sloshing, water pouring out | 3 s |
+| waterpark | busy indoor waterpark ambience: kids shrieking, splashing, tiled echo | 6 s |
+
+## Added 2027-01-01 (ep 79 I Meant to Do This in October)
+| name | sound | length |
+|------|-------|--------|
+| impactgun | pneumatic impact wrench firing rapid bursts like a machine gun, lug nuts spinning | 3 s |
+| liftroof | hydraulic car lift whining higher and higher, then crashing up through a roof | 4.5 s |
+| eaglechip | bald eagle screech, then loud crunchy chip munching | 3.5 s |
+| dalechant | crowd outside in the snow chanting DALE, DALE, DALE, muffled by wind | 4 s |
+| blizzardwind | howling blizzard wind up high, snow hissing, metal ladder rattling | 5 s |
