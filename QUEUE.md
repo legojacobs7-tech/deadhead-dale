@@ -1756,3 +1756,48 @@ Down below the whole line is chanting his name, and the snowman's crying, which 
 He rides back down and gives her ten percent off, plus the eagle, which won't leave now, so that's her goddamn problem.
 By noon the line's gone, and the owner says Dale did more tires in one morning than this whole shit-show did all of November.
 Then it snows two more feet overnight, and at seven a.m. Dale unlocks the door and looks out at the lot.
+
+## 2026-12-30-B — Sticks in the Middle
+status: approved (random pick, Bill didn't choose)
+caption share line: Tag the guy who shows up to pond hockey in figure skates.
+script:
+Dale and Gary are at a pond hockey tournament on a frozen lake outside Eagle River, Wisconsin, and first they've got to shovel the goddamn rink.
+Gary's shovel is older than Gary, and it hates him, and it keeps flinging the snow right back in his stupid face.
+They throw their sticks in the middle to pick teams, and Dale's stick crawls out of the pile and joins the other team, the traitorous little shit.
+The other team is four muskrats in matching jerseys who've won this thing eleven years running, the smug slippery bastards.
+The nets are a foot tall, there's no goalie, and the boards are snowbanks, so the muskrats keep shooting under them like furry fucking torpedoes.
+Gary showed up in figure skates because they were on sale, so he can only go in circles, and every lap he screams, I hate these goddamn things.
+Down nine to nothing, Dale winds up a slap shot, and the puck sails over the snowbank and into the woods.
+They chase it through the pines, past a deer who says it went thataway, you blind assholes.
+Out past the woods, the puck's at a little bar by the boat launch, playing pull-tabs, and it says it's not going back to that shitty pond.
+It says the muskrats butter their bellies before every game, and every damn person on that lake knows it.
+Gary buys the puck a brandy old fashioned, and it agrees to come back for one more shift, but that's fucking it.
+Back on the ice, the muskrats are already doing a little victory dance, the cocky little turds.
+Gary spins in his figure skates so fast he drills a hole straight down through two feet of ice.
+The muskrats see a walleye down the hole and dive in after it, because they're muskrats, and they can't help their goddamn selves.
+Dale slides the puck into the empty foot-tall net, and the muskrats lose by forfeit, so Dale and Gary win the whole damn tournament, nine to one.
+The trophy is a dented shovel, and Gary cries on it like it's the Stanley Cup.
+That night it snows eight goddamn inches, and at sunrise Gary's standing at the edge of the lake with the trophy, handing Dale the other shovel.
+
+## 2026-12-31-A — Eleven Foot Eight
+status: approved (random pick, Bill didn't choose)
+caption share line: Send this to the trucker who still trusts the car GPS.
+script:
+Dale's GPS sends him down a side street in Lock Haven, Pennsylvania, straight at a railroad bridge marked eleven foot eight, and his trailer is thirteen-six, goddamn it.
+The bridge has a face carved in the stone, grinning, with strips of peeled-off truck roof stuck in its teeth like spinach.
+It says, come on in, big boy, I've opened up nicer trucks than this rusty piece of shit.
+The GPS says, in a sweet lady voice, continue straight, and Dale tells it to shut up, you lying bitch.
+He can't back up, because a minivan, a school bus and a hearse are lined up behind him, laying on their horns like assholes.
+Half the town comes out with lawn chairs and popcorn, because this bridge eats a truck every Tuesday, and it's goddamn Tuesday.
+A possum is selling T-shirts that say I SAW THE BRIDGE WIN, and he's already sold out of Dale's size, the rude little shit.
+Dale calls dispatch, and dispatch asks if he can just kind of squeeze, which is the dumbest fucking thing anybody's said to him all year.
+He walks across the street to the diner, and the waitress is a little covered bridge from Vermont, and it turns out she's the bridge's ex-wife.
+She pours him a coffee and says that stone bastard was never any good with trucks, but he's ticklish as hell, right under the third arch.
+A freight train stops on top of the bridge so the crew can watch, and the engineer yells down, twenty bucks says he scalps it.
+Dale lets the air out of all eighteen tires, which every trucker knows buys you about three damn inches, and it's still not enough.
+So he climbs up on the trailer with a feather duster from the diner and goes to work under the third arch.
+The bridge giggles, then snorts, then laughs so hard it arches up like a cat, with the whole damn freight train bouncing on top.
+Dale jumps in the cab and creeps through at four miles an hour, the roof scraping one long squeal, and the whole town holding its goddamn breath.
+He pops out the other side with his roof still on, and the town boos like hell, because the possum's stuck with three hundred T-shirts.
+Two blocks later the GPS says, recalculating, turn left, and Dale, like a goddamn idiot, turns left.
+

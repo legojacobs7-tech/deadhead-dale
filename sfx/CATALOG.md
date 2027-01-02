@@ -483,3 +483,19 @@ Before that day, whoosh (128 uses) and ding (122) were in almost every shot. See
 | eaglechip | bald eagle screech, then loud crunchy chip munching | 3.5 s |
 | dalechant | crowd outside in the snow chanting DALE, DALE, DALE, muffled by wind | 4 s |
 | blizzardwind | howling blizzard wind up high, snow hissing, metal ladder rattling | 5 s |
+
+## Added 2027-01-02 (ep 80 Sticks in the Middle)
+| name | sound | length |
+|------|-------|--------|
+| shovelfling | snow shovel scraping lake ice, a clump of snow flung back splatting into a man's face, sputter | 3.5 s |
+| muskrats | a gang of muskrats chattering and squeaking smugly, tiny squeaky victory cheer | 4 s |
+| skatedrill | ice skate blades carving circles faster and faster into a grinding drill through ice, crack + splash | 5 s |
+| pulltabs | northwoods tavern: pull-tab tickets ripping, ice in a glass, quiet polka jukebox, murmur | 6 s |
+
+## Added 2027-01-02 (ep 81 Eleven Foot Eight)
+| name | sound | length |
+|------|-------|--------|
+| bridgelaugh | giant stone bridge giggling, snorting, booming belly laugh, rocks grinding, freight cars rattling | 5 s |
+| roofsqueal | semi trailer roof scraping slowly under a low stone bridge, one long high metal squeal | 5 s |
+| tirehiss | air hissing out of big truck tires one after another, the truck sagging with a creak | 4 s |
+| townboo | small-town street crowd booing and grumbling, lawn chairs folding | 4.5 s |
