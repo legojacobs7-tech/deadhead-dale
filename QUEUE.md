@@ -1780,7 +1780,7 @@ The trophy is a dented shovel, and Gary cries on it like it's the Stanley Cup.
 That night it snows eight goddamn inches, and at sunrise Gary's standing at the edge of the lake with the trophy, handing Dale the other shovel.
 
 ## 2026-12-31-A — Eleven Foot Eight
-status: approved (random pick, Bill didn't choose)
+status: scheduled 2027-01-03 18:00 CT (episode 81) (random pick, Bill didn't choose) — Buffer, TikTok only (rotation: Metricool had ep 80; Instagram/Facebook not on Buffer, YouTube auto-publish refused on Buffer free plan)
 caption share line: Send this to the trucker who still trusts the car GPS.
 script:
 Dale's GPS sends him down a side street in Lock Haven, Pennsylvania, straight at a railroad bridge marked eleven foot eight, and his trailer is thirteen-six, goddamn it.

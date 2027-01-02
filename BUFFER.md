@@ -278,3 +278,9 @@ Next free slot: 2027-01-03 10:00 CT (next in rotation: Metricool). QUEUE.md has 
 
 ## Production run 2027-01-02
 - Ep 80 Sticks in the Middle -> **Metricool** 2027-01-03 10:00 CT, Instagram + TikTok + YouTube + Facebook (post 499145927). January Metricool count once it goes out: 12 of 20 (Bird Count, Winter Break, this).
+
+| Ep | Title | Buffer video asset id | Status |
+|----|-------|-----------------------|--------|
+| 81 | Eleven Foot Eight | 6b38cafb8396a525d2aee197 | scheduled on Buffer 2027-01-03 18:00 CT TikTok only (post 6b38cb036f411e80c7faa0ad); rotation episode (Metricool had ep 80) |
+
+Next free slot: 2027-01-04 10:00 CT (next in rotation: Metricool; 8 of 20 left for January after ep 80). QUEUE.md has no approved scripts left (both picks this run were random). ElevenLabs: this run used ~4.4k credits (two voices ~4.3k + 8 SFX).
