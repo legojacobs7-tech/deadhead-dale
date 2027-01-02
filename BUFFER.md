@@ -275,3 +275,6 @@ Next free slot: 2027-01-02 10:00 CT (next in rotation: Metricool). QUEUE.md has 
 | 79 | I Meant to Do This in October | 6b37762372f9a1108d00e7ec | scheduled on Buffer 2027-01-02 18:00 CT TikTok only (post 6b37762b5871fb99d555c1d7); rotation episode (Metricool had ep 78) |
 
 Next free slot: 2027-01-03 10:00 CT (next in rotation: Metricool). QUEUE.md has no approved scripts left (both picks this run were random). ElevenLabs: this run used ~3.98k credits (two voices ~3.8k + 10 SFX).
+
+## Production run 2027-01-02
+- Ep 80 Sticks in the Middle -> **Metricool** 2027-01-03 10:00 CT, Instagram + TikTok + YouTube + Facebook (post 499145927). January Metricool count once it goes out: 12 of 20 (Bird Count, Winter Break, this).

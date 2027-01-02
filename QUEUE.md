@@ -1758,7 +1758,7 @@ By noon the line's gone, and the owner says Dale did more tires in one morning t
 Then it snows two more feet overnight, and at seven a.m. Dale unlocks the door and looks out at the lot.
 
 ## 2026-12-30-B — Sticks in the Middle
-status: approved (random pick, Bill didn't choose)
+status: scheduled 2027-01-03 10:00 CT (episode 80) (random pick, Bill didn't choose) — Metricool, Instagram + TikTok + YouTube + Facebook (post 499145927)
 caption share line: Tag the guy who shows up to pond hockey in figure skates.
 script:
 Dale and Gary are at a pond hockey tournament on a frozen lake outside Eagle River, Wisconsin, and first they've got to shovel the goddamn rink.
